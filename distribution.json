@@ -11,7 +11,7 @@
       "id": "FarLands-1.0",
       "name": "FarLands",
       "description": "Christmas Edition",
-      "icon": https://github.com/REALReczU/FarLandsLauncher/blob/main/icon.png,
+      "icon": "https://github.com/REALReczU/FarLandsLauncher/blob/main/icon.png",
       "version": "1.0.0",
       "address": "localhost:25565",
       "minecraftVersion": "26.3",

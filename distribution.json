@@ -7,6 +7,7 @@
       "name": "FarLands",
       "description": "Christmas Edition",
       "icon": "https://realreczu.github.io/FarLandsLauncher/icon.png",
+
       "version": "1.0.0",
       "address": "localhost:25565",
       "minecraftVersion": "26.3",

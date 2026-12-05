@@ -15,11 +15,6 @@
       "version": "1.0.0",
       "address": "localhost:25565",
       "minecraftVersion": "26.3",
-      "discord": {
-        "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
-        "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
-        "largeImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
-      },
       "mainServer": true,
       "autoconnect": true,
       "modules": [

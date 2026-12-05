@@ -1,17 +1,17 @@
 #Allowed Values: IMMERSIVE, IMMERSIVE_TOON, INSANE, INSANE_TOON, ENHANCED, ENHANCED_TOON, VANILLA_PLUS, VANILLA_PLUS_TOON, CUSTOM
 preset = "CUSTOM"
-customValues = "smoothBlockPlace=true;torchLight=true;moddedBiomes=true;particleRate=MAXIMUM;fogRenderingMode=IMMERSIVE;skyMode=REALISTIC;snowAndSandParticleStyle=VANILLA;fireflies=true;groundMist=true;weatherMist=true;specks=true;windGusts=true;leaves=true;shootingStars=true;cloudRendering=FANCY;cloudFormation=MODERN;customSkies=true;lightRays=true;underwaterLightRays=true;underwaterCaustics=true;shoreFoam=false;lavaFoam=true;waterfallMist=true;waterLeaves=true;naturalFoliageColors=true;movingGrass=true;movingPlants=true;movingLeaves=true;gpuGrass=true;gpuGrassDensity=3;gpuGrassHeight=100;gpuGrassDistance=32;atmosphericFog=true;dungeonsFire=true;enhancedLight=true;coloredLightEngine=true;coloredLightIntensity=100;coloredLightRadius=100;bloom=true;bloomIntensity=100;atmosphericFogStrength=100;dynamicFog=true;underwaterShadows=true;underwaterDepthBlur=true;underwaterGlint=true;terrainGlint=true;glintSmoothness=15;dynamicColorGrading=true;waterColors=REALISTIC;multiCloudLayers=false;doubleClouds=false;endColorGrading=true;endAura=true;endDistanceFog=true;endParticles=true;waterColorMapping=true;waterReflections=true;iceReflections=true;reflectionQuality=NORMAL;reflectionAmount=100;blockOutlines=false;blockOutlineThickness=2;mobOutlines=false;mobOutlineThickness=2;enchantmentOutlines=true;dynamicItemOutlines=true;enchantmentOutlineIntensity=100;enchantmentOutlineSize=10;enchantmentOutlineHueShift=0;enchantmentOutlineSaturation=80;shadows=true;shadowMode=ENHANCED;shadowResolution=HIGH;shadowDistance=256;shadowStrength=100;shadowBoost=75;shadowVibrancy=100;mobShadows=true;depthCalculation=true;smoothShadowMovement=true;pollenAndSpores=true;lowLyingFog=true;lightRayIntensity=170;underwaterLightRayIntensity=150;weatherVisuals=CUSTOM;auroraBorealis=true;meteorShower=true;sandWind=true;sandStorm=true;alwaysWinter=true;fireworks=true"
+customValues = "smoothBlockPlace=true;torchLight=true;moddedBiomes=true;particleRate=MAXIMUM;fogRenderingMode=IMMERSIVE_EXTENDED;skyMode=REALISTIC;snowAndSandParticleStyle=HD;fireflies=true;groundMist=true;weatherMist=true;specks=true;windGusts=true;leaves=true;shootingStars=true;cloudRendering=FANCY;cloudFormation=MODERN;customSkies=true;lightRays=true;underwaterLightRays=true;underwaterCaustics=true;shoreFoam=true;lavaFoam=true;waterfallMist=true;waterLeaves=true;naturalFoliageColors=true;movingGrass=false;movingPlants=false;movingLeaves=false;gpuGrass=true;gpuGrassDensity=3;gpuGrassHeight=100;gpuGrassDistance=32;atmosphericFog=true;dungeonsFire=true;enhancedLight=true;coloredLightEngine=false;coloredLightIntensity=50;coloredLightRadius=75;bloom=true;bloomIntensity=100;atmosphericFogStrength=100;dynamicFog=true;underwaterShadows=true;underwaterDepthBlur=true;underwaterGlint=true;terrainGlint=true;glintSmoothness=15;dynamicColorGrading=true;waterColors=REALISTIC;multiCloudLayers=false;doubleClouds=false;endColorGrading=true;endAura=true;endDistanceFog=true;endParticles=true;waterColorMapping=true;waterReflections=true;iceReflections=true;reflectionQuality=NORMAL;reflectionAmount=100;blockOutlines=false;blockOutlineThickness=2;mobOutlines=false;mobOutlineThickness=2;enchantmentOutlines=true;dynamicItemOutlines=true;enchantmentOutlineIntensity=100;enchantmentOutlineSize=10;enchantmentOutlineHueShift=0;enchantmentOutlineSaturation=80;shadows=true;shadowMode=ENHANCED;shadowResolution=LOW;shadowDistance=256;shadowStrength=100;shadowBoost=75;shadowVibrancy=100;mobShadows=true;depthCalculation=false;smoothShadowMovement=true;pollenAndSpores=true;lowLyingFog=true;lightRayIntensity=170;underwaterLightRayIntensity=150;weatherVisuals=CUSTOM;auroraBorealis=true;meteorShower=true;sandWind=true;sandStorm=true;alwaysWinter=true;fireworks=true"
 smoothBlockPlace = true
 torchLight = true
 moddedBiomes = true
 #Allowed Values: MAXIMUM, REDUCED, NONE
 particleRate = "MAXIMUM"
 #Allowed Values: IMMERSIVE, IMMERSIVE_EXTENDED, CHUNK_DISTANCE, OFF
-fogRenderingMode = "IMMERSIVE"
+fogRenderingMode = "IMMERSIVE_EXTENDED"
 #Allowed Values: VANILLA, REALISTIC
 skyMode = "REALISTIC"
 #Allowed Values: HD, VANILLA
-snowAndSandParticleStyle = "VANILLA"
+snowAndSandParticleStyle = "HD"
 fireflies = true
 groundMist = true
 weatherMist = true
@@ -35,10 +35,10 @@ customSkies = true
 lightRays = true
 underwaterLightRays = true
 underwaterCaustics = true
-shoreFoam = false
+shoreFoam = true
 lavaFoam = true
 waterfallMist = true
-useIrisShaders = true
+useIrisShaders = false
 waterLeaves = true
 naturalFoliageColors = true
 atmosphericFog = true
@@ -56,9 +56,9 @@ dynamicColorGrading = true
 glintSmoothness = 15
 #Allowed Values: VANILLA, REALISTIC
 waterColors = "REALISTIC"
-movingGrass = true
-movingPlants = true
-movingLeaves = true
+movingGrass = false
+movingPlants = false
+movingLeaves = false
 gpuGrass = true
 # Default: 3
 # Range: 1 ~ 6
@@ -75,13 +75,13 @@ bloom = true
 bloomIntensity = 100
 dungeonsFire = true
 enhancedLight = true
-coloredLightEngine = true
+coloredLightEngine = false
 # Default: 50
 # Range: 0 ~ 200
-coloredLightIntensity = 100
+coloredLightIntensity = 50
 # Default: 75
 # Range: 25 ~ 200
-coloredLightRadius = 100
+coloredLightRadius = 75
 endColorGrading = true
 endAura = true
 endDistanceFog = true
@@ -137,7 +137,7 @@ shadowMode = "ENHANCED"
 # Range: 32 ~ 512
 shadowDistance = 256
 #Allowed Values: POTATO, LOW, MEDIUM, HIGH
-shadowResolution = "HIGH"
+shadowResolution = "LOW"
 # Default: 100
 # Range: 0 ~ 100
 shadowStrength = 100
@@ -148,7 +148,7 @@ shadowBoost = 75
 # Range: 100 ~ 200
 shadowVibrancy = 100
 mobShadows = true
-depthCalculation = true
+depthCalculation = false
 smoothShadowMovement = true
 lessShadowTaps = false
 pollenAndSpores = true

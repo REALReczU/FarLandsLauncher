@@ -1,6 +1,6 @@
 {
-  "fullscreenMode": "BORDERLESS",
-  "preferredFullscreenMode": "BORDERLESS",
+  "fullscreenMode": "WINDOWED",
+  "preferredFullscreenMode": "WINDOWED",
   "pauseOnLostFocusDuringMultiplayer": false,
   "linux": {
     "preferredFullscreenMode": "BORDERLESS"

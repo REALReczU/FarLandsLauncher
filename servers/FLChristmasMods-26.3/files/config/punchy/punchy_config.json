@@ -1,9 +1,9 @@
 {
   "renderArmorArmsFP": true,
-  "interactiveStuffCompat": true,
+  "interactiveStuffCompat": false,
   "spatialGuiCompat": true,
-  "bettercombatCompat": true,
-  "swordBlockingCompat": true,
+  "bettercombatCompat": false,
+  "swordBlockingCompat": false,
   "animationSpeed": 5.5,
   "enableMod": true,
   "enableTuning": false,
@@ -20,7 +20,6 @@
   "enableClimbAnimation": true,
   "enableSwimAnimation": true,
   "enableElytraFlightAnimation": true,
-  "enableCameraAnimations": true,
   "disableNewKeyframeMoves": true,
   "enableCustomWalk": true,
   "enableSprintArmSwing": true,
@@ -41,6 +40,5 @@
   "blacklistApplyDualHanded": {},
   "animationPackSelections": {},
   "animationPackTypeSelections": {},
-  "mixSpecificForceOverride": {},
-  "compatDefaults": true
+  "mixSpecificForceOverride": {}
 }

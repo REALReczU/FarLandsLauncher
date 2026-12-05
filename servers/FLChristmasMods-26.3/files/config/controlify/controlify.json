@@ -17,12 +17,5 @@
     "seen_servers": [],
     "show_splitscreen_ad": true
   },
-  "devices": {
-    "326cd75673394c450fcfe815e0ddd3bd": {
-      "name": "Xbox Controller",
-      "last_seen": 1795968339486,
-      "controller_type": "controlify:xbox_one",
-      "gyro_calibration": {}
-    }
-  }
+  "devices": {}
 }

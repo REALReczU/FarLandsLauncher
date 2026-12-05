@@ -8,9 +8,9 @@
   },
   "servers": [
     {
-      "id": "FLChristmasMods-26.3",
-      "name": "FLChristmasMods (Minecraft 26.3)",
-      "description": "FLChristmasMods Running Minecraft 26.3 (Fabric v0.20.1)",
+      "id": "FarLands-26.3",
+      "name": "FarLands (Minecraft 26.3)",
+      "description": "FarLands Running Minecraft 26.3",
       "icon": null,
       "version": "1.0.0",
       "address": "localhost:25565",
@@ -20,934 +20,16 @@
         "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
         "largeImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
       },
-      "mainServer": true,
-      "autoconnect": true,
+      "mainServer": false,
+      "autoconnect": false,
       "modules": [
-        {
-          "id": "net.fabricmc:fabric-loader:0.20.1",
-          "name": "Fabric (fabric-loader)",
-          "type": "Fabric",
-          "artifact": {
-            "size": 1988880,
-            "MD5": "2e3dc8eebfde75fc8078c931090cd46f",
-            "url": "https://realreczu.github.io/FarLandsLauncher/repo/lib/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar"
-          },
-          "subModules": [
-            {
-              "id": "26.3-fabric-0.20.1",
-              "name": "Fabric (version.json)",
-              "type": "VersionManifest",
-              "artifact": {
-                "size": 2838,
-                "MD5": "3abf7720221760b7781a8657facc8721",
-                "url": "https://realreczu.github.io/FarLandsLauncher/repo/versions/26.3-fabric-0.20.1/26.3-fabric-0.20.1.json"
-              }
-            },
-            {
-              "id": "org.ow2.asm:asm:9.10.1",
-              "name": "Fabric (asm)",
-              "type": "Library",
-              "artifact": {
-                "size": 126151,
-                "MD5": "9cb72080438acf27f2607002e1444a7b",
-                "url": "https://realreczu.github.io/FarLandsLauncher/repo/lib/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
-              }
-            },
-            {
-              "id": "org.ow2.asm:asm-analysis:9.10.1",
-              "name": "Fabric (asm-analysis)",
-              "type": "Library",
-              "artifact": {
-                "size": 35140,
-                "MD5": "6dd9011ec87f65e4b2e14e938c4118e4",
-                "url": "https://realreczu.github.io/FarLandsLauncher/repo/lib/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
-              }
-            },
-            {
-              "id": "org.ow2.asm:asm-commons:9.10.1",
-              "name": "Fabric (asm-commons)",
-              "type": "Library",
-              "artifact": {
-                "size": 74840,
-                "MD5": "8eee0b1bdd046baf472eb83dd5e6bb44",
-                "url": "https://realreczu.github.io/FarLandsLauncher/repo/lib/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
-              }
-            },
-            {
-              "id": "org.ow2.asm:asm-tree:9.10.1",
-              "name": "Fabric (asm-tree)",
-              "type": "Library",
-              "artifact": {
-                "size": 51958,
-                "MD5": "62541e1dc62331408ef31317555bf4fa",
-                "url": "https://realreczu.github.io/FarLandsLauncher/repo/lib/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
-              }
-            },
-            {
-              "id": "org.ow2.asm:asm-util:9.10.1",
-              "name": "Fabric (asm-util)",
-              "type": "Library",
-              "artifact": {
-                "size": 95628,
-                "MD5": "d0892ecb209867805e7d2418e5dc6c42",
-                "url": "https://realreczu.github.io/FarLandsLauncher/repo/lib/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
-              }
-            },
-            {
-              "id": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
-              "name": "Fabric (sponge-mixin)",
-              "type": "Library",
-              "artifact": {
-                "size": 1551593,
-                "MD5": "5fd69fb11801c52d88a854ffe05eb839",
-                "url": "https://realreczu.github.io/FarLandsLauncher/repo/lib/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar"
-              }
-            }
-          ]
-        },
-        {
-          "id": "io.github.foundationgames.animatica.loaders:animatica:0.7.0+beta.3+26.3-fabric@jar",
-          "name": "Animatica Refabricated",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 124415,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/animatica-0.7.0+beta.3+26.3-fabric.jar",
-            "MD5": "c8191750f935b0ef8a4448ddb06a07ac"
-          }
-        },
-        {
-          "id": "dev.architectury.utils:architectury:22.0.6@jar",
-          "name": "Architectury",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 622575,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/architectury-fabric-22.0.6.jar",
-            "MD5": "63fbf8246386536d6f0ea8c0fc36587d"
-          }
-        },
-        {
-          "id": "betterblockentities:betterblockentities:1.4.0+mc26.3@jar",
-          "name": "BBE",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 207605,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/bbe-fabric-1.4.0+mc26.3-mod.jar",
-            "MD5": "fe7694549a1a028ac5fe8b94dca91276"
-          }
-        },
-        {
-          "id": "ar.betterlanterns:better_lanterns:1.0.0@jar",
-          "name": "Punchy Moves Unofficial Add-on: Better Lanterns",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 137221,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/better_lanterns-1_0_0-mc26_3.jar",
-            "MD5": "e5d55cc886206aef19f9aac5efbe6b74"
-          }
-        },
-        {
-          "id": "generated.fabricmod:bettergrassify:1.8.8+fabric.26.3@jar",
-          "name": "BetterGrassify",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 89214,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/BetterGrassify-1.8.8+fabric.26.3.jar",
-            "MD5": "c1c160ed83955ab9f306b0535e29d4a5"
-          }
-        },
-        {
-          "id": "generated.fabricmod:bettermounthud:1.3.1@jar",
-          "name": "Better Mount HUD",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 20780,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/bettermounthud-1.3.1.jar",
-            "MD5": "22c665b2e8ea22d26368cb20116ea8c1"
-          }
-        },
-        {
-          "id": "net.litetex.capes:cape-provider:6.0.0@jar",
-          "name": "Cape Provider",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 229038,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/cape-provider-6.0.0.jar",
-            "MD5": "c5f082e466c1cc89ebac52d2c30e1d79"
-          }
-        },
-        {
-          "id": "com.thepoupybuters:christmasmusicdiscs:2.0.0@jar",
-          "name": "Christmas Music Discs",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 27906197,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/christmasmusicdiscs-2.0.0-fabric-26.3.jar",
-            "MD5": "e0d237a79f2f247a51a8a86e4d378d57"
-          }
-        },
-        {
-          "id": "me.shedaniel.autoconfig.example:cloth-config:26.3.159@jar",
-          "name": "Cloth Config v26.3",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1135009,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/cloth-config-fabric-26.3.159.jar",
-            "MD5": "ad876761ca3b7ace3b026bc901dd493e"
-          }
-        },
-        {
-          "id": "generated.fabricmod:clumps:26.3.2@jar",
-          "name": "Clumps",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 20154,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/Clumps-fabric-26.3-26.3.2.jar",
-            "MD5": "ee7ecb188801b1e506dadeee26d01a37"
-          }
-        },
-        {
-          "id": "io.github.thebossmagnus.mods:config_manager:1.1.3@jar",
-          "name": "Config Manager",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 88871,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/ConfigManager-fabric-26.1_26.2-1.1.3.jar",
-            "MD5": "5862ad81db0908b8fb10d1d6b430648a"
-          }
-        },
-        {
-          "id": "me.pepperbell:continuity:3.0.1+26.3@jar",
-          "name": "Continuity",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1002033,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/continuity-3.0.1+26.3.jar",
-            "MD5": "fc9ba23f0b9a2ff6ed2c8e906091a0ab"
-          }
-        },
-        {
-          "id": "dev.isxander:controlify:3.5.3+mc26.3@jar",
-          "name": "Controlify",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 6410187,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/controlify-3.5.3+mc26.3-universal.jar",
-            "MD5": "d154a0a385a5c2468881cd2e3b3862f2"
-          }
-        },
-        {
-          "id": "dev.kostromdan.mods:crash_assistant:1.11.14@jar",
-          "name": "Crash Assistant",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 3464190,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/CrashAssistant-fabric-26.2-26.3-1.11.14.jar",
-            "MD5": "166e5bb1f534912b5698a384bd749083"
-          }
-        },
-        {
-          "id": "generated.fabricmod:cwb:5.0.0+26.3@jar",
-          "name": "Cubes Without Borders",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 95121,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/cwb-5.0.0+26.3.jar",
-            "MD5": "cab2c085fef24ef8b157c15ddadf4f70"
-          }
-        },
-        {
-          "id": "dev.isxander:debugify:26.3.0.0@jar",
-          "name": "Debugify",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 355344,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/debugify-26.3.0.0.jar",
-            "MD5": "9d98eb24230affde9e4a82f030519681"
-          }
-        },
-        {
-          "id": "dev.mam:decorationx_christmas:1.2.0@jar",
-          "name": "DecorationX: Christmas",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 4684818,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/decorationx_christmas-1.2.0-fabric-26.3.jar",
-            "MD5": "3aed9dbe7fe3bdf0e3e58f7092dfc3eb"
-          }
-        },
-        {
-          "id": "com.seibel:distanthorizons:3.3.4@jar",
-          "name": "Distant Horizons",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 28476894,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/optionalon/DistantHorizons-3.3.4-26.3-fabric-neoforge.jar",
-            "MD5": "ea69fb5251e970288ec4162acf0298a3"
-          },
-          "required": {
-            "value": false
-          }
-        },
-        {
-          "id": "com.pedro:dominotrees:1.2.0@jar",
-          "name": "Domino Trees",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 18991,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/dominotrees-fabric-26.3-1.2.0.jar",
-            "MD5": "115247eb8b06e78e5ef2e233e456e64f"
-          }
-        },
-        {
-          "id": "de.keksuccino:drippyloadingscreen:3.1.6@jar",
-          "name": "Drippy Loading Screen",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 745364,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/drippyloadingscreen_fabric_3.1.6_MC_26.3.jar",
-            "MD5": "e3388296120acc559cac2de39c2c585b"
-          }
-        },
-        {
-          "id": "net.lostluma.dynamic_fps.impl.fabric.compat:dynamic_fps:3.11.10@jar",
-          "name": "Dynamic FPS",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 189474,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/dynamic-fps-3.11.10+minecraft-26.3.0-fabric.jar",
-            "MD5": "0b5600c4d6825890c9cc9a2b9727c5f9"
-          }
-        },
-        {
-          "id": "link.e4mc:e4mc:6.2.3+modern@jar",
-          "name": "E4mc",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 663905,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/e4mc-fabric-6.2.3-modern.jar",
-            "MD5": "fb0196432e5924f0474b43f6f0bcf79e"
-          }
-        },
-        {
-          "id": "generated.fabricmod:entity_model_features:3.3.12-26.3-fabric@jar",
-          "name": "Entity_model_features",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 665386,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/entity_model_features-3.3.12-26.3-fabric.jar",
-            "MD5": "92e72c097bce4031b2ee69072ca3dddc"
-          }
-        },
-        {
-          "id": "generated.fabricmod:entity_texture_features:7.2.7-26.3-fabric@jar",
-          "name": "Entity_texture_features",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 798322,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/entity_texture_features-7.2.7-26.3-fabric.jar",
-            "MD5": "97f05848a4ed5d2e938fc45c30a53ae0"
-          }
-        },
-        {
-          "id": "dev.tr7zw:entityculling:1.12.1@jar",
-          "name": "EntityCulling",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1522184,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/entityculling-fabric-1.12.1-mc26.3.jar",
-            "MD5": "435f8c6c00a748086c2e96a8094678e9"
-          }
-        },
-        {
-          "id": "generated.fabricmod:fabric-api:0.166.2+26.3@jar",
-          "name": "Fabric API",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1797523,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/fabric-api-0.166.2-26.3.jar",
-            "MD5": "6e761f94379e46dc0fe03b49b063a386"
-          }
-        },
-        {
-          "id": "generated.fabricmod:fabric-language-kotlin:1.14.2+kotlin.2.4.21@jar",
-          "name": "Fabric Language Kotlin",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 8142878,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
-            "MD5": "08b201c7d0e80ba7a3d77cca0b2d3d3f"
-          }
-        },
-        {
-          "id": "de.keksuccino:fancymenu:3.11.0@jar",
-          "name": "FancyMenu",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 38723199,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/fancymenu_fabric_3.11.0_MC_26.3.jar",
-            "MD5": "57bfb8af2d6b79ecc5e7d8801eb9dfdf"
-          }
-        },
-        {
-          "id": "me.contaria:fastquit:3.1.5+mc26.2@jar",
-          "name": "FastQuit",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 63310,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/fastquit-3.1.5+mc26.2.jar",
-            "MD5": "485f105d47952e6423ac472267d134f7"
-          }
-        },
-        {
-          "id": "generated.fabricmod:ferritecore:9.0.0@jar",
-          "name": "FerriteCore",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 72677,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/ferritecore-9.0.0-fabric.jar",
-            "MD5": "9d96f643cfd220b75f47c94ea56ebc2a"
-          }
-        },
-        {
-          "id": "fuzs.forgeconfigapiport.fabric.impl:forgeconfigapiport:26.3.1@jar",
-          "name": "Forge Config API Port",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 609574,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar",
-            "MD5": "a16f7b8b0f57d3f2fb2fb9d4adab070c"
-          }
-        },
-        {
-          "id": "generated.fabricmod:immediatelyfast:1.17.1+26.3@jar",
-          "name": "ImmediatelyFast",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 99586,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/ImmediatelyFast-Fabric-1.17.1+26.3.jar",
-            "MD5": "72773f07e9918a16f1f058c7e3aa8dea"
-          }
-        },
-        {
-          "id": "com.shinyflvres:immersivevfx:2.3.3@jar",
-          "name": "ImmersiveVFX",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 4471796,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/optionalon/ImmersiveVFX-2.3.3-fabric.jar",
-            "MD5": "f432fa04621a6e59ae4c5a5880fc5860"
-          },
-          "required": {
-            "value": false
-          }
-        },
-        {
-          "id": "generated.fabricmod:iris:1.11.7+mc26.3@jar",
-          "name": "Iris",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 2850938,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/iris-fabric-1.11.7+mc26.3.jar",
-            "MD5": "6e390346ffb4f04e670d7f0ffc04887f"
-          }
-        },
-        {
-          "id": "me.decce:ixeris:4.6.11+26.3-fabric@jar",
-          "name": "Ixeris",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 769078,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/Ixeris-4.6.11-26.3-fabric.jar",
-            "MD5": "c0694302aec54ddb27f33dfdc1b09ada"
-          }
-        },
-        {
-          "id": "mezz.jei:jei:31.24.0.132@jar",
-          "name": "Just Enough Items",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 7142239,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/jei-26.3-fabric-31.24.0.132.jar",
-            "MD5": "4f2c436e18b5db9d9e958d2768789676"
-          }
-        },
-        {
-          "id": "com.example:keybindatlas:3.0.0@jar",
-          "name": "Keybind Atlas",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1307834,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/KeybindAtlas-v3.0.0-mc26.3-fabric.jar",
-            "MD5": "6f59f8074689a21975d25fdd8d6686b5"
-          }
-        },
-        {
-          "id": "de.keksuccino:konkrete:1.11.1@jar",
-          "name": "Konkrete",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1214374,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/konkrete_fabric_1.11.1_MC_26.3.jar",
-            "MD5": "2597957c5a4b09a8c369c86517aeb16f"
-          }
-        },
-        {
-          "id": "generated.fabricmod:lambdynlights:4.13.0+26.3@jar",
-          "name": "LambDynamicLights",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1345715,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/lambdynamiclights-4.13.0+26.3.jar",
-            "MD5": "613e6680a71a0eae85446413367485c7"
-          }
-        },
-        {
-          "id": "jerozgen.languagereload:languagereload:1.7.8+26.3@jar",
-          "name": "Language Reload",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 79325,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/language-reload-1.7.8+26.3.jar",
-            "MD5": "dc6c71b2ba9e1000824c7b9c17e12922"
-          }
-        },
-        {
-          "id": "net.caffeinemc.mods:lithium:0.26.3+mc26.3@jar",
-          "name": "Lithium",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 919892,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/lithium-fabric-0.26.3-mc26.3.jar",
-            "MD5": "76f9def9d097bd27248b5e5cd2e7542c"
-          }
-        },
-        {
-          "id": "dev.worldgen.lithostitched.impl.platform:lithostitched:2.0.6@jar",
-          "name": "Lithostitched",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 997092,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/lithostitched-2.0.6-fabric-26.3.jar",
-            "MD5": "dfb5aaab741fdeb7d01f68f968384b71"
-          }
-        },
-        {
-          "id": "dev.isxander.mainmenucredits:main_menu_credits:1.4.0+26.2@jar",
-          "name": "Main Menu Credits",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 31011,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/main-menu-credits-1.4.0+26.2-universal.jar",
-            "MD5": "b0193613f9b437d91c0e3ec5e1b8a17d"
-          }
-        },
-        {
-          "id": "de.keksuccino:melody:1.0.17@jar",
-          "name": "Melody",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 681316,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/melody_fabric_1.0.17_MC_26.3.jar",
-            "MD5": "7200a654b7cd034666a491957c97a645"
-          }
-        },
-        {
-          "id": "net.mezzdev.config:mezz_config:0.7.1@jar",
-          "name": "MezzConfig",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 390537,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/mezz_config-26.3-fabric-0.7.1.jar",
-            "MD5": "ec6cf126fe5609975f9161ea3967d743"
-          }
-        },
-        {
-          "id": "generated.fabricmod:mixintrace:1.0@jar",
-          "name": "MixinTrace Reborn",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 7167,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/mixintrace-1.0-26.1-universal.jar",
-            "MD5": "de87dd33ae556863cce8c6f815133bf9"
-          }
-        },
-        {
-          "id": "org.embeddedt:modernfix:5.27.20-build.2@jar",
-          "name": "ModernFix",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1168784,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/modernfix-5.27.20-build.2.jar",
-            "MD5": "be050737ccdbee7e458bb02b46b7940b"
-          }
-        },
-        {
-          "id": "com.terraformersmc:modmenu:21.0.1@jar",
-          "name": "Mod Menu",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 862761,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/modmenu-21.0.1.jar",
-            "MD5": "144978805a3c9d97652d3e20a3671014"
-          }
-        },
-        {
-          "id": "generated.fabricmod:morechathistory:2.0.0@jar",
-          "name": "More Chat History",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 3773,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/morechathistory-2.0.0.jar",
-            "MD5": "89baaf10d39c96e70460765738afb201"
-          }
-        },
-        {
-          "id": "ca.fxco:moreculling:1.9.1@jar",
-          "name": "More Culling",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 297173,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/moreculling-fabric-26.3-1.9.1.jar",
-            "MD5": "d35884d689967644ed4a9c4b347cd016"
-          }
-        },
-        {
-          "id": "yalter.mousetweaks:mousetweaks:2.31@jar",
-          "name": "Mouse Tweaks",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 74569,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/MouseTweaks-fabric-mc26.3-2.31.jar",
-            "MD5": "1ca140350930efc65fa6e8bd8177a16f"
-          }
-        },
-        {
-          "id": "com.nemonotfound.nemos.vertical.slabs:nemos_vertical_slabs:26.3-2.4@jar",
-          "name": "Nemo's Vertical Slabs",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1527390,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/nemos_vertical_slabs-Fabric-26.3-2.4.jar",
-            "MD5": "5f7116c4bc9de8973c11a83ffd2ca28c"
-          }
-        },
-        {
-          "id": "com.ogcore.loader:ogcore:1.3.0@jar",
-          "name": "OG Core",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 88679,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/ogcore-fabric-26.3-1.3.0.jar",
-            "MD5": "17b5229bfb4d73cbf7906e1c01e946b0"
-          }
-        },
-        {
-          "id": "opekope2.optigui:optigui:2.3.0-beta.11+26.3@jar",
-          "name": "OptiGUI",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 609584,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/optigui-2.3.0-beta.11-26.3.jar",
-            "MD5": "ff8b167ade90189272fec391b6abbfc2"
-          }
-        },
-        {
-          "id": "de.dafuqs:paginatedadvancements:2.9.0+26.3@jar",
-          "name": "Paginated Advancements",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 84102,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/paginatedadvancements-2.9.0-26.3.jar",
-            "MD5": "59e41875d229f2786a0f1d73c048daea"
-          }
-        },
-        {
-          "id": "generated.fabricmod:placeholder-api:3.1.0-beta.1+26.2@jar",
-          "name": "Placeholder API",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 254973,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/placeholder-api-3.1.0-beta.1+26.2.jar",
-            "MD5": "2acee95d87c4e626781880017e3ee03d"
-          }
-        },
-        {
-          "id": "net.mehvahdjukaar.polytone.platform:polytone:26.3-6.8.6@jar",
-          "name": "Polytone",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1681327,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/polytone-26.3-6.8.6-fabric.jar",
-            "MD5": "cb5445cba075b1344d3503baef31e21a"
-          }
-        },
-        {
-          "id": "punchy:punchy:2.8g@jar",
-          "name": "Punchy",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 2657033,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/punchy-2.8g-fabric-26.3.jar",
-            "MD5": "46f5443a58dbc489e4b4143b81c0557c"
-          }
-        },
-        {
-          "id": "punchymoves:punchy_moves:1.0.9-b@jar",
-          "name": "Punchy Moves",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1879880,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/punchy-moves-1.0.9b-fabric-26.3.jar",
-            "MD5": "3e11e6ef7d2dfe036910a5407b6919b1"
-          }
-        },
-        {
-          "id": "net.puzzlemc.core:puzzle:2.3.1@jar",
-          "name": "Puzzle",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 97291,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/puzzle-fabric-2.3.1+26.3.jar",
-            "MD5": "2b860d1b0f82027301ed08d878d00a97"
-          }
-        },
-        {
-          "id": "generated.fabricmod:reeses-sodium-options:2.2.5+mc26.3@jar",
-          "name": "Reese's Sodium Options",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 258082,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/reeses-sodium-options-fabric-2.2.5+mc26.3.jar",
-            "MD5": "0cff517075a0499c6b9780d7eafd28a5"
-          }
-        },
-        {
-          "id": "me.wechirok.reniceshot:renice-shot:1.2.1+mc26.3@jar",
-          "name": "Renice Shot",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 51804,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/renice-shot-1.2.1+mc26.3.jar",
-            "MD5": "d4f200902b71a17f954743ceaffd5f7a"
-          }
-        },
-        {
-          "id": "org.redlance.dima_dencep.mods:rrls:5.2.8+mc.26.3@jar",
-          "name": "Remove Reloading Screen",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 117764,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/rrls-5.2.8+mc.26.3.jar",
-            "MD5": "713978b6026c2e31772ba862eb3447c1"
-          }
-        },
-        {
-          "id": "fonnymunkey.simplehats:simplehats:0.4.1@jar",
-          "name": "SimpleHats",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1529831,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/simplehats-fabric-26.3-0.4.1.jar",
-            "MD5": "2b3494824e6c75a4ad815529b0cfbe15"
-          }
-        },
-        {
-          "id": "dev.tr7zw.skinlayers:skinlayers3d:1.11.4@jar",
-          "name": "3d-Skin-Layers",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1892299,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/skinlayers3d-fabric-1.11.4-mc26.3.jar",
-            "MD5": "5d945de18a641031110acf84c578a513"
-          }
-        },
-        {
-          "id": "btw.lowercase:skyboxify:3.4@jar",
-          "name": "Skyboxify",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 306236,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/skyboxify-3.4+26.3-fabric.jar",
-            "MD5": "ed82dc780441b011be675b0659494d75"
-          }
-        },
-        {
-          "id": "de.kj.snowifyV2:snowify-v2:1.0@jar",
-          "name": "Snowify: Eternal Snow",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 333875,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/snowify-v2-1.0-26.3.jar",
-            "MD5": "5a80ad69b18ec634f6839ab0e64e3ecc"
-          }
-        },
-        {
-          "id": "bl4ckscor3.mod:snowundertrees:1.7@jar",
-          "name": "Snow Under Trees",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 252799,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/snowundertrees-fabric-26.3-1.7.jar",
-            "MD5": "f411be415c8ee33527626d093faf7c25"
-          }
-        },
-        {
-          "id": "com.wario:snowy_tents:1.0.0@jar",
-          "name": "Snowy Tents",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 18827,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/snowy_tents-1.0.0%20Fabric%2026.3.jar",
-            "MD5": "f79370d6b73c763d2ac6d01d5829b8b9"
-          }
-        },
-        {
-          "id": "zhuravelMod.snow:snow:1.0@jar",
-          "name": "Snow",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 15976,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/Snowy-Inventory26.3.jar",
-            "MD5": "f494b8a39a2be22bf604939b2baa6cda"
-          }
-        },
-        {
-          "id": "me.flashyreese.mods.sodiumextra:sodium-extra:0.9.5+mc26.3@jar",
-          "name": "Sodium Extra",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 481973,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/sodium-extra-fabric-0.9.5+mc26.3.jar",
-            "MD5": "9f78ce0d3d203c5504854df62ed4da15"
-          }
-        },
-        {
-          "id": "net.caffeinemc.mods:sodium:0.9.2+mc26.3@jar",
-          "name": "Sodium",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1908068,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/sodium-fabric-0.9.2+mc26.3.jar",
-            "MD5": "cdb88a33f405f700021f24274e2ab852"
-          }
-        },
-        {
-          "id": "rynnavinx.sspb:sspb:8.0.0@jar",
-          "name": "Sodium Shadowy Path Blocks",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 70232,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/sodium-shadowy-path-blocks-fabric-8.0.0.jar",
-            "MD5": "1493d6a2d91803363820ac16758c64cb"
-          }
-        },
-        {
-          "id": "com.sortog.loader:sortog:1.0.3@jar",
-          "name": "Sort OG",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 85277,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/sortog-fabric-26.3-1.0.3.jar",
-            "MD5": "a8df58bbe9d5ccaf13bf13293990382a"
-          }
-        },
-        {
-          "id": "dev.worldgen.tectonic.platform:tectonic:3.1.0+beta2@jar",
-          "name": "Tectonic",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 472282,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/tectonic-3.1.0-beta2-fabric-26.3.jar",
-            "MD5": "75605cbb373df456df573364a511e19c"
-          }
-        },
-        {
-          "id": "com.pichau.timbertales:timber_tales:1.1.3@jar",
-          "name": "Timber Tales",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 643999,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/timber_tales-fabric-mc26.3-1.1.3.jar",
-            "MD5": "decc248043c1f90ef6b410de878d7116"
-          }
-        },
-        {
-          "id": "io.github.profetgit.travelerslantern.platform:travelers_lantern:0.4.7+26.3-fabric@jar",
-          "name": "Traveler's Lantern",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 664891,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/travelers_lantern-0.4.7-26.3-fabric.jar",
-            "MD5": "83dded04ef8f954c2fb85cb77c0f7637"
-          }
-        },
-        {
-          "id": "de.maxhenkel:voicechat:2.6.27+26.3@jar",
-          "name": "Simple Voice Chat",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 5611159,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/voicechat-fabric-2.6.27+26.3.jar",
-            "MD5": "b8799a62cbae442ab26995145c7c2c20"
-          }
-        },
-        {
-          "id": "generated.fabricmod:weihnachtsmuetze:1.1.0@jar",
-          "name": "Weihnachtsmütze in 3D",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 50594,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/Weihnachtsmuetze-Fabric-26.3.jar",
-            "MD5": "1cf093121d1d9c983cb26705f723b4ea"
-          }
-        },
-        {
-          "id": "xaero.minimap:xaerominimap:26.6.2@jar",
-          "name": "Xaero's Minimap",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 2233189,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/xaerominimap-fabric-26.3-26.6.2.jar",
-            "MD5": "a3669f34eaca646abb6f4660179c104a"
-          }
-        },
-        {
-          "id": "xaero.map:xaeroworldmap:1.47.2@jar",
-          "name": "Xaero's World Map",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1488669,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/xaeroworldmap-fabric-26.3-1.47.2.jar",
-            "MD5": "120b8b838218b23c31e468cf16b3ea88"
-          }
-        },
-        {
-          "id": "dev.isxander.yacl3.platform:yet_another_config_lib_v3:3.9.7+26.3-fabric@jar",
-          "name": "YetAnotherConfigLib",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1125377,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
-            "MD5": "967207b5cf360d9481fb318abacfe8eb"
-          }
-        },
-        {
-          "id": "dev.isxander:zoomify:2.17.0+mc26.3@jar",
-          "name": "Zoomify",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 579146,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/fabricmods/required/zoomify-2.17.0+mc26.3-universal.jar",
-            "MD5": "9c8d58390c4534599e94bf755f5866fd"
-          }
-        },
         {
           "id": "mojangstudios.png",
           "name": "mojangstudios.png",
           "type": "File",
           "artifact": {
             "size": 9581,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/.puzzle_cache/mojangstudios.png",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/.puzzle_cache/mojangstudios.png",
             "MD5": "cfef7a4dedf4749065ebe1bd4cbe67e4",
             "path": "config/.puzzle_cache/mojangstudios.png"
           }
@@ -958,7 +40,7 @@
           "type": "File",
           "artifact": {
             "size": 0,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/animatica.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/animatica.properties",
             "MD5": "d41d8cd98f00b204e9800998ecf8427e",
             "path": "config/animatica.properties"
           }
@@ -969,7 +51,7 @@
           "type": "File",
           "artifact": {
             "size": 109,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/BBEConfig.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/BBEConfig.json",
             "MD5": "3b7faae1eacd08e19276cdbd94ca7132",
             "path": "config/BBEConfig.json"
           }
@@ -980,7 +62,7 @@
           "type": "File",
           "artifact": {
             "size": 786,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/bettergrass.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/bettergrass.json",
             "MD5": "c072eb9f1c4cabfa9f219e5595fb3564",
             "path": "config/bettergrass.json"
           }
@@ -991,7 +73,7 @@
           "type": "File",
           "artifact": {
             "size": 206,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/better_lanterns.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/better_lanterns.properties",
             "MD5": "2a6f3d2345c1d9c45898556b42143e93",
             "path": "config/better_lanterns.properties"
           }
@@ -1002,7 +84,7 @@
           "type": "File",
           "artifact": {
             "size": 496,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/cape-provider/config.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/cape-provider/config.json",
             "MD5": "51b2e3da932e9749e89a69bed6f22ddb",
             "path": "config/cape-provider/config.json"
           }
@@ -1013,7 +95,7 @@
           "type": "File",
           "artifact": {
             "size": 61,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/continuity.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/continuity.json",
             "MD5": "37778c4ab6f7b2538d1def2d241a0fba",
             "path": "config/continuity.json"
           }
@@ -1024,7 +106,7 @@
           "type": "File",
           "artifact": {
             "size": 563,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/controlify/controlify.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/controlify/controlify.json",
             "MD5": "64f6ed7ab23abcb14de6ab128c7e1ea7",
             "path": "config/controlify/controlify.json"
           }
@@ -1035,7 +117,7 @@
           "type": "File",
           "artifact": {
             "size": 2184,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/controlify/profile-1.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/controlify/profile-1.json",
             "MD5": "75e0a7e20b0962f161454d0589b1af75",
             "path": "config/controlify/profile-1.json"
           }
@@ -1046,7 +128,7 @@
           "type": "File",
           "artifact": {
             "size": 0,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/controlify/profile-1.lock",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/controlify/profile-1.lock",
             "MD5": "d41d8cd98f00b204e9800998ecf8427e",
             "path": "config/controlify/profile-1.lock"
           }
@@ -1057,7 +139,7 @@
           "type": "File",
           "artifact": {
             "size": 24157,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/config.toml",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/config.toml",
             "MD5": "267622728bfa26deee113fda0b168dd5",
             "path": "config/crash_assistant/config.toml"
           }
@@ -1068,7 +150,7 @@
           "type": "File",
           "artifact": {
             "size": 6311,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/be_by.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/be_by.json",
             "MD5": "5b990fcccdb11bd3e6b77b0e681193e6",
             "path": "config/crash_assistant/crash_assistant_localization_overrides/be_by.json"
           }
@@ -1079,7 +161,7 @@
           "type": "File",
           "artifact": {
             "size": 9321,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/en_us.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/en_us.json",
             "MD5": "179f17239fa686770981b079a81ca713",
             "path": "config/crash_assistant/crash_assistant_localization_overrides/en_us.json"
           }
@@ -1090,7 +172,7 @@
           "type": "File",
           "artifact": {
             "size": 6434,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/es_es.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/es_es.json",
             "MD5": "16799cc50d6f530cf8836b5b43f4ab31",
             "path": "config/crash_assistant/crash_assistant_localization_overrides/es_es.json"
           }
@@ -1101,7 +183,7 @@
           "type": "File",
           "artifact": {
             "size": 6413,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/es_ve.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/es_ve.json",
             "MD5": "9590b8db34dcf0f6d75f4e47e61c11d6",
             "path": "config/crash_assistant/crash_assistant_localization_overrides/es_ve.json"
           }
@@ -1112,7 +194,7 @@
           "type": "File",
           "artifact": {
             "size": 8678,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/et_ee.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/et_ee.json",
             "MD5": "48cef3fcf54bcc8de09e8dae5a38936e",
             "path": "config/crash_assistant/crash_assistant_localization_overrides/et_ee.json"
           }
@@ -1123,7 +205,7 @@
           "type": "File",
           "artifact": {
             "size": 5527,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/fr_fr.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/fr_fr.json",
             "MD5": "3d54b7a75a8646ee1f68a67da0daf7ce",
             "path": "config/crash_assistant/crash_assistant_localization_overrides/fr_fr.json"
           }
@@ -1134,7 +216,7 @@
           "type": "File",
           "artifact": {
             "size": 10167,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/he_il.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/he_il.json",
             "MD5": "2bd55e62875eb03ffc607106530fef85",
             "path": "config/crash_assistant/crash_assistant_localization_overrides/he_il.json"
           }
@@ -1145,7 +227,7 @@
           "type": "File",
           "artifact": {
             "size": 6360,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/it_it.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/it_it.json",
             "MD5": "80160d543bf78789fa6c70f5a2237c24",
             "path": "config/crash_assistant/crash_assistant_localization_overrides/it_it.json"
           }
@@ -1156,7 +238,7 @@
           "type": "File",
           "artifact": {
             "size": 9537,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/ms_my.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/ms_my.json",
             "MD5": "153d1421cc82a22ab3bce86f8f9ce408",
             "path": "config/crash_assistant/crash_assistant_localization_overrides/ms_my.json"
           }
@@ -1167,7 +249,7 @@
           "type": "File",
           "artifact": {
             "size": 6759,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/pl_pl.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/pl_pl.json",
             "MD5": "79f26bb1b337d861e3f4af5c2ff3e907",
             "path": "config/crash_assistant/crash_assistant_localization_overrides/pl_pl.json"
           }
@@ -1178,7 +260,7 @@
           "type": "File",
           "artifact": {
             "size": 5943,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/ro_ro.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/ro_ro.json",
             "MD5": "1baef7de75a09918f8e73fdcf7141cef",
             "path": "config/crash_assistant/crash_assistant_localization_overrides/ro_ro.json"
           }
@@ -1189,7 +271,7 @@
           "type": "File",
           "artifact": {
             "size": 9126,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/ru_ru.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/ru_ru.json",
             "MD5": "f6913400b6f470cd9a3bb2169b977358",
             "path": "config/crash_assistant/crash_assistant_localization_overrides/ru_ru.json"
           }
@@ -1200,7 +282,7 @@
           "type": "File",
           "artifact": {
             "size": 12456,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/uk_ua.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/uk_ua.json",
             "MD5": "43c6432138cbf60ac5b9ac5a40a7079f",
             "path": "config/crash_assistant/crash_assistant_localization_overrides/uk_ua.json"
           }
@@ -1211,7 +293,7 @@
           "type": "File",
           "artifact": {
             "size": 7593,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/vi_vn.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/vi_vn.json",
             "MD5": "3357b78a3f0927a5d955cc5457d0a8a2",
             "path": "config/crash_assistant/crash_assistant_localization_overrides/vi_vn.json"
           }
@@ -1222,7 +304,7 @@
           "type": "File",
           "artifact": {
             "size": 5502,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/zh_cn.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/zh_cn.json",
             "MD5": "3d1e41be9c6a3dcdc2a7f0083b10c505",
             "path": "config/crash_assistant/crash_assistant_localization_overrides/zh_cn.json"
           }
@@ -1233,7 +315,7 @@
           "type": "File",
           "artifact": {
             "size": 8800,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/zh_tw.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/zh_tw.json",
             "MD5": "2efa6d729dc2b90d16e4cbb85d30249b",
             "path": "config/crash_assistant/crash_assistant_localization_overrides/zh_tw.json"
           }
@@ -1244,7 +326,7 @@
           "type": "File",
           "artifact": {
             "size": 9526,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/zlm_arab.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/crash_assistant_localization_overrides/zlm_arab.json",
             "MD5": "c38c612262d2ffe895cc03b858d06efd",
             "path": "config/crash_assistant/crash_assistant_localization_overrides/zlm_arab.json"
           }
@@ -1255,7 +337,7 @@
           "type": "File",
           "artifact": {
             "size": 6667,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/crash_assistant/scripts/log_analysis/blame-mods.jexl",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/crash_assistant/scripts/log_analysis/blame-mods.jexl",
             "MD5": "a9670e7a934db7c96f5804dc449bfb1c",
             "path": "config/crash_assistant/scripts/log_analysis/blame-mods.jexl"
           }
@@ -1266,7 +348,7 @@
           "type": "File",
           "artifact": {
             "size": 235,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/cwb.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/cwb.json",
             "MD5": "adf01f9efa31248dc793f5c45678e91f",
             "path": "config/cwb.json"
           }
@@ -1277,7 +359,7 @@
           "type": "File",
           "artifact": {
             "size": 133,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/debugify.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/debugify.json",
             "MD5": "8448894e420e950deb35a7ef54967f72",
             "path": "config/debugify.json"
           }
@@ -1288,7 +370,7 @@
           "type": "File",
           "artifact": {
             "size": 348,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/decorationx_christmas_mobs.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/decorationx_christmas_mobs.properties",
             "MD5": "c5c5ec613225b5ae1c7ceb6027febeb8",
             "path": "config/decorationx_christmas_mobs.properties"
           }
@@ -1299,7 +381,7 @@
           "type": "File",
           "artifact": {
             "size": 181,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/decorationx_christmas_mobs_client.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/decorationx_christmas_mobs_client.properties",
             "MD5": "ea6f46e82211a74caab18aad730eefb4",
             "path": "config/decorationx_christmas_mobs_client.properties"
           }
@@ -1310,7 +392,7 @@
           "type": "File",
           "artifact": {
             "size": 41,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/decorationx_christmas_snowball.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/decorationx_christmas_snowball.json",
             "MD5": "bd535ddf895a904c7e4c424f916a798f",
             "path": "config/decorationx_christmas_snowball.json"
           }
@@ -1321,7 +403,7 @@
           "type": "File",
           "artifact": {
             "size": 37979,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/DistantHorizons.toml",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/DistantHorizons.toml",
             "MD5": "8a545a61e9c01725ac6959b63a834689",
             "path": "config/DistantHorizons.toml"
           }
@@ -1332,7 +414,7 @@
           "type": "File",
           "artifact": {
             "size": 2464,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/drippyloadingscreen/options.txt",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/drippyloadingscreen/options.txt",
             "MD5": "b67b526e478463e1d720c198bd3f4794",
             "path": "config/drippyloadingscreen/options.txt"
           }
@@ -1343,7 +425,7 @@
           "type": "File",
           "artifact": {
             "size": 253,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/dynamic_fps.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/dynamic_fps.json",
             "MD5": "c5a731bfcb5da338fc5610a4906b415a",
             "path": "config/dynamic_fps.json"
           }
@@ -1354,7 +436,7 @@
           "type": "File",
           "artifact": {
             "size": 1225,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/e4mc/e4mc.toml",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/e4mc/e4mc.toml",
             "MD5": "c0f759087897b555e2b214a45379b367",
             "path": "config/e4mc/e4mc.toml"
           }
@@ -1365,7 +447,7 @@
           "type": "File",
           "artifact": {
             "size": 2248,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/entityculling.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/entityculling.json",
             "MD5": "4b613a5aed83e0410c9d37c77b480d6a",
             "path": "config/entityculling.json"
           }
@@ -1376,7 +458,7 @@
           "type": "File",
           "artifact": {
             "size": 1340,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/entity_model_features.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/entity_model_features.json",
             "MD5": "86f3bec17099a3ad945fdceb4a409956",
             "path": "config/entity_model_features.json"
           }
@@ -1387,7 +469,7 @@
           "type": "File",
           "artifact": {
             "size": 1444,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/entity_texture_features.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/entity_texture_features.json",
             "MD5": "b8c85ad6debfad18eee9d66d6c42df94",
             "path": "config/entity_texture_features.json"
           }
@@ -1398,7 +480,7 @@
           "type": "File",
           "artifact": {
             "size": 28,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/etf_warnings.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/etf_warnings.json",
             "MD5": "b49b5603d2df29fa132f89ec91974572",
             "path": "config/etf_warnings.json"
           }
@@ -1409,7 +491,7 @@
           "type": "File",
           "artifact": {
             "size": 171,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fabric_loader_dependencies.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fabric_loader_dependencies.json",
             "MD5": "2b462b203a5f9001dca99d84e3653d05",
             "path": "config/fabric_loader_dependencies.json"
           }
@@ -1420,7 +502,7 @@
           "type": "File",
           "artifact": {
             "size": 307,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/assets/icon.png",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/assets/icon.png",
             "MD5": "ba6213c7de08ee6f1d5dba003f1b0926",
             "path": "config/fancymenu/assets/icon.png"
           }
@@ -1431,7 +513,7 @@
           "type": "File",
           "artifact": {
             "size": 234,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/assets/icon.png~",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/assets/icon.png~",
             "MD5": "59b93b5d37faff11df5597ec47ccae9a",
             "path": "config/fancymenu/assets/icon.png~"
           }
@@ -1442,7 +524,7 @@
           "type": "File",
           "artifact": {
             "size": 93428,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/assets/icon_16.icns",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/assets/icon_16.icns",
             "MD5": "4b55f16001bd6a478269830103885dd8",
             "path": "config/fancymenu/assets/icon_16.icns"
           }
@@ -1453,7 +535,7 @@
           "type": "File",
           "artifact": {
             "size": 307,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/assets/icon_16.png",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/assets/icon_16.png",
             "MD5": "ba6213c7de08ee6f1d5dba003f1b0926",
             "path": "config/fancymenu/assets/icon_16.png"
           }
@@ -1464,7 +546,7 @@
           "type": "File",
           "artifact": {
             "size": 63302,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/assets/icon_32.icns",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/assets/icon_32.icns",
             "MD5": "358da206beb631ef13e10d8c608885cb",
             "path": "config/fancymenu/assets/icon_32.icns"
           }
@@ -1475,7 +557,7 @@
           "type": "File",
           "artifact": {
             "size": 381,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/assets/icon_32.png",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/assets/icon_32.png",
             "MD5": "08ca6b113d0db5dd1fbaef2d45932ba8",
             "path": "config/fancymenu/assets/icon_32.png"
           }
@@ -1486,7 +568,7 @@
           "type": "File",
           "artifact": {
             "size": 1150,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/assets/SealCircle.ico",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/assets/SealCircle.ico",
             "MD5": "2912a44b1ed6e9c941432a514db3c860",
             "path": "config/fancymenu/assets/SealCircle.ico"
           }
@@ -1497,7 +579,7 @@
           "type": "File",
           "artifact": {
             "size": 189949,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/assets/SealCircle.png",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/assets/SealCircle.png",
             "MD5": "b4fce8e5c25f253a263a01725e66b0cc",
             "path": "config/fancymenu/assets/SealCircle.png"
           }
@@ -1508,7 +590,7 @@
           "type": "File",
           "artifact": {
             "size": 2095,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/customizablemenus.txt",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/customizablemenus.txt",
             "MD5": "7629dabde0d73534dc8f82581f53f5ca",
             "path": "config/fancymenu/customizablemenus.txt"
           }
@@ -1519,7 +601,7 @@
           "type": "File",
           "artifact": {
             "size": 61280,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/customization/options_screen_layout.txt",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/customization/options_screen_layout.txt",
             "MD5": "14d4bb1a28e7c7f0305172cf6141fbf9",
             "path": "config/fancymenu/customization/options_screen_layout.txt"
           }
@@ -1530,7 +612,7 @@
           "type": "File",
           "artifact": {
             "size": 61033,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/customization/pause_screen_layout.txt",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/customization/pause_screen_layout.txt",
             "MD5": "a93f3578f75eb3881495e2ba1eef8007",
             "path": "config/fancymenu/customization/pause_screen_layout.txt"
           }
@@ -1541,7 +623,7 @@
           "type": "File",
           "artifact": {
             "size": 61164,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/customization/title_screen_layout.txt",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/customization/title_screen_layout.txt",
             "MD5": "efc3788e17ee8c515dc312f4e2ae0b60",
             "path": "config/fancymenu/customization/title_screen_layout.txt"
           }
@@ -1552,7 +634,7 @@
           "type": "File",
           "artifact": {
             "size": 17145,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/customization/universal_layout.txt",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/customization/universal_layout.txt",
             "MD5": "6c72aff4719ad63a379afbccbb2ef6fd",
             "path": "config/fancymenu/customization/universal_layout.txt"
           }
@@ -1563,7 +645,7 @@
           "type": "File",
           "artifact": {
             "size": 51,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/custom_gui_screens.txt",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/custom_gui_screens.txt",
             "MD5": "106e52948415f0879c53304f50783b28",
             "path": "config/fancymenu/custom_gui_screens.txt"
           }
@@ -1574,7 +656,7 @@
           "type": "File",
           "artifact": {
             "size": 198,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
             "MD5": "2218b6ec3f251917d94ff2e89a9481f9",
             "path": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
           }
@@ -1585,7 +667,7 @@
           "type": "File",
           "artifact": {
             "size": 42,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/legacy_checklist.txt",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/legacy_checklist.txt",
             "MD5": "bc03e01c4f1bf1e24e9b86591baa512b",
             "path": "config/fancymenu/legacy_checklist.txt"
           }
@@ -1596,7 +678,7 @@
           "type": "File",
           "artifact": {
             "size": 4863,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/options.txt",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/options.txt",
             "MD5": "bda834e393deba1bbe3227e9b700b8ed",
             "path": "config/fancymenu/options.txt"
           }
@@ -1607,7 +689,7 @@
           "type": "File",
           "artifact": {
             "size": 1421564,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/panoramas/panorama1/panorama/panorama_0.png",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/panoramas/panorama1/panorama/panorama_0.png",
             "MD5": "ebd8371faad00730f9df80b6bc807cd1",
             "path": "config/fancymenu/panoramas/panorama1/panorama/panorama_0.png"
           }
@@ -1618,7 +700,7 @@
           "type": "File",
           "artifact": {
             "size": 1304413,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/panoramas/panorama1/panorama/panorama_1.png",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/panoramas/panorama1/panorama/panorama_1.png",
             "MD5": "75620b82370373d2f936867b4a486712",
             "path": "config/fancymenu/panoramas/panorama1/panorama/panorama_1.png"
           }
@@ -1629,7 +711,7 @@
           "type": "File",
           "artifact": {
             "size": 1075463,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/panoramas/panorama1/panorama/panorama_2.png",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/panoramas/panorama1/panorama/panorama_2.png",
             "MD5": "7793282a4b0ef5f9f1c804bd05972525",
             "path": "config/fancymenu/panoramas/panorama1/panorama/panorama_2.png"
           }
@@ -1640,7 +722,7 @@
           "type": "File",
           "artifact": {
             "size": 1172694,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/panoramas/panorama1/panorama/panorama_3.png",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/panoramas/panorama1/panorama/panorama_3.png",
             "MD5": "35c421edafe3de67cc2b4d79d737afea",
             "path": "config/fancymenu/panoramas/panorama1/panorama/panorama_3.png"
           }
@@ -1651,7 +733,7 @@
           "type": "File",
           "artifact": {
             "size": 1092404,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/panoramas/panorama1/panorama/panorama_4.png",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/panoramas/panorama1/panorama/panorama_4.png",
             "MD5": "ea914f200750ad6ac0afe26f4ec06999",
             "path": "config/fancymenu/panoramas/panorama1/panorama/panorama_4.png"
           }
@@ -1662,7 +744,7 @@
           "type": "File",
           "artifact": {
             "size": 1138249,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/panoramas/panorama1/panorama/panorama_5.png",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/panoramas/panorama1/panorama/panorama_5.png",
             "MD5": "6b2b5e1f3963c4393806ba41f7a4c28a",
             "path": "config/fancymenu/panoramas/panorama1/panorama/panorama_5.png"
           }
@@ -1673,7 +755,7 @@
           "type": "File",
           "artifact": {
             "size": 134,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/panoramas/panorama1/properties.txt",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/panoramas/panorama1/properties.txt",
             "MD5": "68c2f6ce9a3d8578b6e4510c46d9648e",
             "path": "config/fancymenu/panoramas/panorama1/properties.txt"
           }
@@ -1684,7 +766,7 @@
           "type": "File",
           "artifact": {
             "size": 149,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/profile.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/profile.json",
             "MD5": "4cb4b33c9eb70cca0e42ca223f16c912",
             "path": "config/fancymenu/profile.json"
           }
@@ -1695,7 +777,7 @@
           "type": "File",
           "artifact": {
             "size": 9349,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/ui_themes/cherry_blossom.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/ui_themes/cherry_blossom.json",
             "MD5": "90e358ee1c6bbd1d17bbcdad0a504f3d",
             "path": "config/fancymenu/ui_themes/cherry_blossom.json"
           }
@@ -1706,7 +788,7 @@
           "type": "File",
           "artifact": {
             "size": 9347,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/ui_themes/cozy_campfire.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/ui_themes/cozy_campfire.json",
             "MD5": "02b0cd78a482dbd7ec793e123f4c007b",
             "path": "config/fancymenu/ui_themes/cozy_campfire.json"
           }
@@ -1717,7 +799,7 @@
           "type": "File",
           "artifact": {
             "size": 9329,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/ui_themes/dark.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/ui_themes/dark.json",
             "MD5": "3fbee9769009cb3e1b4c52291a3f56e6",
             "path": "config/fancymenu/ui_themes/dark.json"
           }
@@ -1728,7 +810,7 @@
           "type": "File",
           "artifact": {
             "size": 9359,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/ui_themes/dark_high_contrast.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/ui_themes/dark_high_contrast.json",
             "MD5": "4b532a7a5c5ecd839e55a3c083c8bca3",
             "path": "config/fancymenu/ui_themes/dark_high_contrast.json"
           }
@@ -1739,7 +821,7 @@
           "type": "File",
           "artifact": {
             "size": 9331,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/ui_themes/light.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/ui_themes/light.json",
             "MD5": "f3980d6eed1064c36d794d7b1030fd06",
             "path": "config/fancymenu/ui_themes/light.json"
           }
@@ -1750,7 +832,7 @@
           "type": "File",
           "artifact": {
             "size": 9361,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/ui_themes/light_high_contrast.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/ui_themes/light_high_contrast.json",
             "MD5": "700ff9cd0e95ac2234e0494af729226a",
             "path": "config/fancymenu/ui_themes/light_high_contrast.json"
           }
@@ -1761,7 +843,7 @@
           "type": "File",
           "artifact": {
             "size": 9345,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/ui_themes/pumpkin_soup.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/ui_themes/pumpkin_soup.json",
             "MD5": "d322c4bde872420ddeb2eaa124d0f16a",
             "path": "config/fancymenu/ui_themes/pumpkin_soup.json"
           }
@@ -1772,7 +854,7 @@
           "type": "File",
           "artifact": {
             "size": 9343,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/ui_themes/purple_void.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/ui_themes/purple_void.json",
             "MD5": "79df3b7ab7a74d55e3f5bb70cd996dea",
             "path": "config/fancymenu/ui_themes/purple_void.json"
           }
@@ -1783,7 +865,7 @@
           "type": "File",
           "artifact": {
             "size": 9347,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/ui_themes/spooky_season.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/ui_themes/spooky_season.json",
             "MD5": "c45cc6e6bd9c4a296227e764dcf1e953",
             "path": "config/fancymenu/ui_themes/spooky_season.json"
           }
@@ -1794,7 +876,7 @@
           "type": "File",
           "artifact": {
             "size": 23,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fancymenu/user_variables.db",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/user_variables.db",
             "MD5": "458e4f3f673e3fea22fb92bf76fcf912",
             "path": "config/fancymenu/user_variables.db"
           }
@@ -1805,7 +887,7 @@
           "type": "File",
           "artifact": {
             "size": 123,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/fastquit.toml",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fastquit.toml",
             "MD5": "8c1bd0cad1b72bf351f5032d448dca10",
             "path": "config/fastquit.toml"
           }
@@ -1816,7 +898,7 @@
           "type": "File",
           "artifact": {
             "size": 815,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/ferritecore.mixin.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/ferritecore.mixin.properties",
             "MD5": "d8fbc071aa2480c358ddc5636fb1d8e1",
             "path": "config/ferritecore.mixin.properties"
           }
@@ -1827,7 +909,7 @@
           "type": "File",
           "artifact": {
             "size": 523,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/forgeconfigapiport.toml",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/forgeconfigapiport.toml",
             "MD5": "80b3cd8edc58e5849bf5a7a0c48bd4ef",
             "path": "config/forgeconfigapiport.toml"
           }
@@ -1838,7 +920,7 @@
           "type": "File",
           "artifact": {
             "size": 951,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/immediatelyfast.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/immediatelyfast.json",
             "MD5": "2283ad14ef03198ae3884ab98d815988",
             "path": "config/immediatelyfast.json"
           }
@@ -1849,7 +931,7 @@
           "type": "File",
           "artifact": {
             "size": 10709,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/immersivevfx-client.toml",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/immersivevfx-client.toml",
             "MD5": "cefd6654bfe9bd0c0724d310a2513429",
             "path": "config/immersivevfx-client.toml"
           }
@@ -1860,9 +942,20 @@
           "type": "File",
           "artifact": {
             "size": 31,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/iris-excluded.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/iris-excluded.json",
             "MD5": "670592b1394f12ab96d8432f14ac8dd9",
             "path": "config/iris-excluded.json"
+          }
+        },
+        {
+          "id": "iris.properties",
+          "name": "iris.properties",
+          "type": "File",
+          "artifact": {
+            "size": 310,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/iris.properties",
+            "MD5": "d2ace1f2d025ff52136f2d25f4a651ac",
+            "path": "config/iris.properties"
           }
         },
         {
@@ -1871,7 +964,7 @@
           "type": "File",
           "artifact": {
             "size": 522,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/isxander-main-menu-credits.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/isxander-main-menu-credits.json",
             "MD5": "9c5be151868f16dbdf1597b67800fc7b",
             "path": "config/isxander-main-menu-credits.json"
           }
@@ -1882,7 +975,7 @@
           "type": "File",
           "artifact": {
             "size": 2346,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/ixeris.toml",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/ixeris.toml",
             "MD5": "49e335319b9dc6e18e3830e217fe4eda",
             "path": "config/ixeris.toml"
           }
@@ -1893,7 +986,7 @@
           "type": "File",
           "artifact": {
             "size": 19,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/jei/blacklist.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/jei/blacklist.json",
             "MD5": "78f1a39821342258f73e542d9ea40e0f",
             "path": "config/jei/blacklist.json"
           }
@@ -1904,7 +997,7 @@
           "type": "File",
           "artifact": {
             "size": 17377,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/jei/client/default/jei-client.ini",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/jei/client/default/jei-client.ini",
             "MD5": "d39cc79af25345793affa11713b695d7",
             "path": "config/jei/client/default/jei-client.ini"
           }
@@ -1915,7 +1008,7 @@
           "type": "File",
           "artifact": {
             "size": 1655,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/jei/client/default/jei-colors.ini",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/jei/client/default/jei-colors.ini",
             "MD5": "d91575351ff8a83528a98a215b127bdb",
             "path": "config/jei/client/default/jei-colors.ini"
           }
@@ -1926,7 +1019,7 @@
           "type": "File",
           "artifact": {
             "size": 1174,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/jei/client/default/jei-debug.ini",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/jei/client/default/jei-debug.ini",
             "MD5": "da1cc755422f3aa23e559f19828b13f0",
             "path": "config/jei/client/default/jei-debug.ini"
           }
@@ -1937,7 +1030,7 @@
           "type": "File",
           "artifact": {
             "size": 863,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/jei/client/default/jei-mod-id-format.ini",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/jei/client/default/jei-mod-id-format.ini",
             "MD5": "c886f44e6e70c67b4dec1fd9a14121da",
             "path": "config/jei/client/default/jei-mod-id-format.ini"
           }
@@ -1948,7 +1041,7 @@
           "type": "File",
           "artifact": {
             "size": 148,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/jei/client/ingredient-list-mod-sort-order.ini",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/jei/client/ingredient-list-mod-sort-order.ini",
             "MD5": "7a5c95ee2ea07d2c30980dd213da833f",
             "path": "config/jei/client/ingredient-list-mod-sort-order.ini"
           }
@@ -1959,7 +1052,7 @@
           "type": "File",
           "artifact": {
             "size": 121,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/jei/client/ingredient-list-type-sort-order.ini",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/jei/client/ingredient-list-type-sort-order.ini",
             "MD5": "8037fe518155e6ca575178cced0f2b04",
             "path": "config/jei/client/ingredient-list-type-sort-order.ini"
           }
@@ -1970,7 +1063,7 @@
           "type": "File",
           "artifact": {
             "size": 466,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/jei/client/recipe-category-sort-order.ini",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/jei/client/recipe-category-sort-order.ini",
             "MD5": "0494036594051d5fdb86146262d10a62",
             "path": "config/jei/client/recipe-category-sort-order.ini"
           }
@@ -1981,7 +1074,7 @@
           "type": "File",
           "artifact": {
             "size": 760,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/jei/server/world/default/jei-server.ini",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/jei/server/world/default/jei-server.ini",
             "MD5": "c1f5437bf7e20ff95a4a00cb7369b21d",
             "path": "config/jei/server/world/default/jei-server.ini"
           }
@@ -1992,7 +1085,7 @@
           "type": "File",
           "artifact": {
             "size": 2887,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/keybindatlas-client.toml",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/keybindatlas-client.toml",
             "MD5": "9e291deb7005a088e1fc872f25fa0135",
             "path": "config/keybindatlas-client.toml"
           }
@@ -2003,7 +1096,7 @@
           "type": "File",
           "artifact": {
             "size": 161,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/lambdynlights.toml",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/lambdynlights.toml",
             "MD5": "57784a01dfdce14286682c8152f6e852",
             "path": "config/lambdynlights.toml"
           }
@@ -2014,7 +1107,7 @@
           "type": "File",
           "artifact": {
             "size": 186,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/languagereload.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/languagereload.json",
             "MD5": "0e2fd2ed60a7a0d1cebbd9dfa3a50fdb",
             "path": "config/languagereload.json"
           }
@@ -2025,7 +1118,7 @@
           "type": "File",
           "artifact": {
             "size": 267,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/lithium.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/lithium.properties",
             "MD5": "65a61a8f2201e0a571d48a7f0295da19",
             "path": "config/lithium.properties"
           }
@@ -2036,7 +1129,7 @@
           "type": "File",
           "artifact": {
             "size": 273,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/lithostitched.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/lithostitched.json",
             "MD5": "b3a2c09941f0e038abb32c2ca245b1de",
             "path": "config/lithostitched.json"
           }
@@ -2047,7 +1140,7 @@
           "type": "File",
           "artifact": {
             "size": 1452,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/mezz_config/client/default/settings.ini",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/mezz_config/client/default/settings.ini",
             "MD5": "18753ae443123c75636ab3cdd455bbc1",
             "path": "config/mezz_config/client/default/settings.ini"
           }
@@ -2058,7 +1151,7 @@
           "type": "File",
           "artifact": {
             "size": 30,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/midnightlib.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/midnightlib.json",
             "MD5": "faf5b671cdefd24677633d1bf81130b9",
             "path": "config/midnightlib.json"
           }
@@ -2069,7 +1162,7 @@
           "type": "File",
           "artifact": {
             "size": 4419,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modernfix-mixins.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modernfix-mixins.properties",
             "MD5": "12ee2e1f41e75bd2d283a352beb0bbe3",
             "path": "config/modernfix-mixins.properties"
           }
@@ -2080,7 +1173,7 @@
           "type": "File",
           "artifact": {
             "size": 812,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modmenu.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modmenu.json",
             "MD5": "fbeb21ff64e76be74eb2bdc6c8cc915e",
             "path": "config/modmenu.json"
           }
@@ -2091,7 +1184,7 @@
           "type": "File",
           "artifact": {
             "size": 109,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/BBEConfig.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/BBEConfig.json",
             "MD5": "3b7faae1eacd08e19276cdbd94ca7132",
             "path": "config/modpack_defaults/config/BBEConfig.json"
           }
@@ -2102,7 +1195,7 @@
           "type": "File",
           "artifact": {
             "size": 37,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/bettergrass.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/bettergrass.json",
             "MD5": "af358831aaa5edc3cd1cd0277cc01172",
             "path": "config/modpack_defaults/config/bettergrass.json"
           }
@@ -2113,7 +1206,7 @@
           "type": "File",
           "artifact": {
             "size": 428,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/cape-provider/config.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/cape-provider/config.json",
             "MD5": "be3db452327743c272d48a5d085d18e2",
             "path": "config/modpack_defaults/config/cape-provider/config.json"
           }
@@ -2124,7 +1217,7 @@
           "type": "File",
           "artifact": {
             "size": 24157,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/config.toml",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/config.toml",
             "MD5": "267622728bfa26deee113fda0b168dd5",
             "path": "config/modpack_defaults/config/crash_assistant/config.toml"
           }
@@ -2135,7 +1228,7 @@
           "type": "File",
           "artifact": {
             "size": 6311,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/be_by.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/be_by.json",
             "MD5": "5b990fcccdb11bd3e6b77b0e681193e6",
             "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/be_by.json"
           }
@@ -2146,7 +1239,7 @@
           "type": "File",
           "artifact": {
             "size": 9694,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/en_us.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/en_us.json",
             "MD5": "4999a420c55103999e35b2b10c2f56a2",
             "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/en_us.json"
           }
@@ -2157,7 +1250,7 @@
           "type": "File",
           "artifact": {
             "size": 6413,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/es_es.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/es_es.json",
             "MD5": "9590b8db34dcf0f6d75f4e47e61c11d6",
             "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/es_es.json"
           }
@@ -2168,7 +1261,7 @@
           "type": "File",
           "artifact": {
             "size": 6413,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/es_ve.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/es_ve.json",
             "MD5": "9590b8db34dcf0f6d75f4e47e61c11d6",
             "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/es_ve.json"
           }
@@ -2179,7 +1272,7 @@
           "type": "File",
           "artifact": {
             "size": 8678,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/et_ee.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/et_ee.json",
             "MD5": "48cef3fcf54bcc8de09e8dae5a38936e",
             "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/et_ee.json"
           }
@@ -2190,7 +1283,7 @@
           "type": "File",
           "artifact": {
             "size": 5527,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/fr_fr.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/fr_fr.json",
             "MD5": "3d54b7a75a8646ee1f68a67da0daf7ce",
             "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/fr_fr.json"
           }
@@ -2201,7 +1294,7 @@
           "type": "File",
           "artifact": {
             "size": 10167,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/he_il.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/he_il.json",
             "MD5": "2bd55e62875eb03ffc607106530fef85",
             "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/he_il.json"
           }
@@ -2212,7 +1305,7 @@
           "type": "File",
           "artifact": {
             "size": 6454,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/it_it.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/it_it.json",
             "MD5": "10871ac57a5310b1c3fc318bf2d891a1",
             "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/it_it.json"
           }
@@ -2223,7 +1316,7 @@
           "type": "File",
           "artifact": {
             "size": 9601,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ms_my.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ms_my.json",
             "MD5": "0377a09f625771ae562b85aeb29c600b",
             "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ms_my.json"
           }
@@ -2234,7 +1327,7 @@
           "type": "File",
           "artifact": {
             "size": 6759,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/pl_pl.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/pl_pl.json",
             "MD5": "79f26bb1b337d861e3f4af5c2ff3e907",
             "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/pl_pl.json"
           }
@@ -2245,7 +1338,7 @@
           "type": "File",
           "artifact": {
             "size": 5943,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ro_ro.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ro_ro.json",
             "MD5": "1baef7de75a09918f8e73fdcf7141cef",
             "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ro_ro.json"
           }
@@ -2256,7 +1349,7 @@
           "type": "File",
           "artifact": {
             "size": 9553,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ru_ru.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ru_ru.json",
             "MD5": "1103bb02bf1f0923fe9dd4936d8b5daa",
             "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ru_ru.json"
           }
@@ -2267,7 +1360,7 @@
           "type": "File",
           "artifact": {
             "size": 12456,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/uk_ua.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/uk_ua.json",
             "MD5": "43c6432138cbf60ac5b9ac5a40a7079f",
             "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/uk_ua.json"
           }
@@ -2278,7 +1371,7 @@
           "type": "File",
           "artifact": {
             "size": 7593,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/vi_vn.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/vi_vn.json",
             "MD5": "3357b78a3f0927a5d955cc5457d0a8a2",
             "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/vi_vn.json"
           }
@@ -2289,7 +1382,7 @@
           "type": "File",
           "artifact": {
             "size": 5548,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zh_cn.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zh_cn.json",
             "MD5": "dc979ea81de395c74ef428e2d76ed80f",
             "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zh_cn.json"
           }
@@ -2300,7 +1393,7 @@
           "type": "File",
           "artifact": {
             "size": 8800,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zh_tw.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zh_tw.json",
             "MD5": "2efa6d729dc2b90d16e4cbb85d30249b",
             "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zh_tw.json"
           }
@@ -2311,7 +1404,7 @@
           "type": "File",
           "artifact": {
             "size": 9590,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zlm_arab.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zlm_arab.json",
             "MD5": "2478311b31384452eb4c1fbbf84ed412",
             "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zlm_arab.json"
           }
@@ -2322,7 +1415,7 @@
           "type": "File",
           "artifact": {
             "size": 6667,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/crash_assistant/scripts/log_analysis/blame-mods.jexl",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/crash_assistant/scripts/log_analysis/blame-mods.jexl",
             "MD5": "a9670e7a934db7c96f5804dc449bfb1c",
             "path": "config/modpack_defaults/config/crash_assistant/scripts/log_analysis/blame-mods.jexl"
           }
@@ -2333,7 +1426,7 @@
           "type": "File",
           "artifact": {
             "size": 162,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/cwb.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/cwb.json",
             "MD5": "789c22bbe688234e36f7b918b132d3dd",
             "path": "config/modpack_defaults/config/cwb.json"
           }
@@ -2344,7 +1437,7 @@
           "type": "File",
           "artifact": {
             "size": 133,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/debugify.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/debugify.json",
             "MD5": "8448894e420e950deb35a7ef54967f72",
             "path": "config/modpack_defaults/config/debugify.json"
           }
@@ -2355,7 +1448,7 @@
           "type": "File",
           "artifact": {
             "size": 253,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/dynamic_fps.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/dynamic_fps.json",
             "MD5": "c5a731bfcb5da338fc5610a4906b415a",
             "path": "config/modpack_defaults/config/dynamic_fps.json"
           }
@@ -2366,7 +1459,7 @@
           "type": "File",
           "artifact": {
             "size": 148,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/entity_texture_features.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/entity_texture_features.json",
             "MD5": "a628c3d6d1d55b0ae20128eab60ffea0",
             "path": "config/modpack_defaults/config/entity_texture_features.json"
           }
@@ -2377,7 +1470,7 @@
           "type": "File",
           "artifact": {
             "size": 171,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/fabric_loader_dependencies.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/fabric_loader_dependencies.json",
             "MD5": "2b462b203a5f9001dca99d84e3653d05",
             "path": "config/modpack_defaults/config/fabric_loader_dependencies.json"
           }
@@ -2388,7 +1481,7 @@
           "type": "File",
           "artifact": {
             "size": 99,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/fastquit.toml",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/fastquit.toml",
             "MD5": "2d8bc43d918888947c3c9a4fbccc5c47",
             "path": "config/modpack_defaults/config/fastquit.toml"
           }
@@ -2399,7 +1492,7 @@
           "type": "File",
           "artifact": {
             "size": 73,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/iris.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/iris.properties",
             "MD5": "e9f646bca48bee15f27cb25cda3915d9",
             "path": "config/modpack_defaults/config/iris.properties"
           }
@@ -2410,7 +1503,7 @@
           "type": "File",
           "artifact": {
             "size": 522,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/isxander-main-menu-credits.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/isxander-main-menu-credits.json",
             "MD5": "9c5be151868f16dbdf1597b67800fc7b",
             "path": "config/modpack_defaults/config/isxander-main-menu-credits.json"
           }
@@ -2421,7 +1514,7 @@
           "type": "File",
           "artifact": {
             "size": 161,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/lambdynlights.toml",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/lambdynlights.toml",
             "MD5": "57784a01dfdce14286682c8152f6e852",
             "path": "config/modpack_defaults/config/lambdynlights.toml"
           }
@@ -2432,7 +1525,7 @@
           "type": "File",
           "artifact": {
             "size": 30,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/midnightlib.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/midnightlib.json",
             "MD5": "faf5b671cdefd24677633d1bf81130b9",
             "path": "config/modpack_defaults/config/midnightlib.json"
           }
@@ -2443,7 +1536,7 @@
           "type": "File",
           "artifact": {
             "size": 139,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/modernfix-mixins.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/modernfix-mixins.properties",
             "MD5": "664a81fec1f21a8f1d533687d2d080d9",
             "path": "config/modpack_defaults/config/modernfix-mixins.properties"
           }
@@ -2454,7 +1547,7 @@
           "type": "File",
           "artifact": {
             "size": 812,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/modmenu.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/modmenu.json",
             "MD5": "fbeb21ff64e76be74eb2bdc6c8cc915e",
             "path": "config/modpack_defaults/config/modmenu.json"
           }
@@ -2465,7 +1558,7 @@
           "type": "File",
           "artifact": {
             "size": 539,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/moreculling.toml",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/moreculling.toml",
             "MD5": "5075bd044181c996c89699d0488e650f",
             "path": "config/modpack_defaults/config/moreculling.toml"
           }
@@ -2476,7 +1569,7 @@
           "type": "File",
           "artifact": {
             "size": 477,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/NoChatReports/NCR-Client.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/NoChatReports/NCR-Client.json",
             "MD5": "dc1ee41c88354527a8eb52b8cce2d97f",
             "path": "config/modpack_defaults/config/NoChatReports/NCR-Client.json"
           }
@@ -2487,7 +1580,7 @@
           "type": "File",
           "artifact": {
             "size": 96,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/NoChatReports/NCR-Common.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/NoChatReports/NCR-Common.json",
             "MD5": "636e111bd55a154df9a867280b897615",
             "path": "config/modpack_defaults/config/NoChatReports/NCR-Common.json"
           }
@@ -2498,7 +1591,7 @@
           "type": "File",
           "artifact": {
             "size": 284,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/PaginatedAdvancements.json5",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/PaginatedAdvancements.json5",
             "MD5": "f564d6f25f4508c096c5a4cf5901c817",
             "path": "config/modpack_defaults/config/PaginatedAdvancements.json5"
           }
@@ -2509,7 +1602,7 @@
           "type": "File",
           "artifact": {
             "size": 647,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/reeses_sodium_options.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/reeses_sodium_options.json",
             "MD5": "7b3c719bcef4830ef30a7c69bdc13100",
             "path": "config/modpack_defaults/config/reeses_sodium_options.json"
           }
@@ -2520,7 +1613,7 @@
           "type": "File",
           "artifact": {
             "size": 167,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/renice-shot.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/renice-shot.properties",
             "MD5": "be42f1be4f113eea9d1c2f4cc5cf309c",
             "path": "config/modpack_defaults/config/renice-shot.properties"
           }
@@ -2531,7 +1624,7 @@
           "type": "File",
           "artifact": {
             "size": 1000,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/rrls.toml",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/rrls.toml",
             "MD5": "d5fc0b0d90ed9ea83a7715097fab44e3",
             "path": "config/modpack_defaults/config/rrls.toml"
           }
@@ -2542,7 +1635,7 @@
           "type": "File",
           "artifact": {
             "size": 53,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/sodium-extra-options.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/sodium-extra-options.json",
             "MD5": "530abacb26ddc22f1a0f6ab254a7dbb3",
             "path": "config/modpack_defaults/config/sodium-extra-options.json"
           }
@@ -2553,7 +1646,7 @@
           "type": "File",
           "artifact": {
             "size": 92,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/config/sodium-shadowy-path-blocks-options.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/sodium-shadowy-path-blocks-options.json",
             "MD5": "03341f94f79c9d9b37247c01d255c1e5",
             "path": "config/modpack_defaults/config/sodium-shadowy-path-blocks-options.json"
           }
@@ -2564,7 +1657,7 @@
           "type": "File",
           "artifact": {
             "size": 645,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/debug-profile.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/debug-profile.json",
             "MD5": "c9bd04af7e074a449a823d14524b5e38",
             "path": "config/modpack_defaults/debug-profile.json"
           }
@@ -2575,7 +1668,7 @@
           "type": "File",
           "artifact": {
             "size": 1010,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/modpack_defaults/options.txt",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/options.txt",
             "MD5": "945c4829c7fbf2f7234412befc7fe2cf",
             "path": "config/modpack_defaults/options.txt"
           }
@@ -2586,7 +1679,7 @@
           "type": "File",
           "artifact": {
             "size": 494,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/moreculling.toml",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/moreculling.toml",
             "MD5": "e5859d2a3be5b18caafc7ce7bcff5524",
             "path": "config/moreculling.toml"
           }
@@ -2597,7 +1690,7 @@
           "type": "File",
           "artifact": {
             "size": 135,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/MouseTweaks.cfg",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/MouseTweaks.cfg",
             "MD5": "ff577ca09e989c07c056c7cdff465be3",
             "path": "config/MouseTweaks.cfg"
           }
@@ -2608,7 +1701,7 @@
           "type": "File",
           "artifact": {
             "size": 477,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/NoChatReports/NCR-Client.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/NoChatReports/NCR-Client.json",
             "MD5": "dc1ee41c88354527a8eb52b8cce2d97f",
             "path": "config/NoChatReports/NCR-Client.json"
           }
@@ -2619,7 +1712,7 @@
           "type": "File",
           "artifact": {
             "size": 96,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/NoChatReports/NCR-Common.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/NoChatReports/NCR-Common.json",
             "MD5": "636e111bd55a154df9a867280b897615",
             "path": "config/NoChatReports/NCR-Common.json"
           }
@@ -2630,7 +1723,7 @@
           "type": "File",
           "artifact": {
             "size": 315,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/PaginatedAdvancements.json5",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/PaginatedAdvancements.json5",
             "MD5": "117f60da0def826d0b8ae0f3e6e37bb7",
             "path": "config/PaginatedAdvancements.json5"
           }
@@ -2641,7 +1734,7 @@
           "type": "File",
           "artifact": {
             "size": 1354,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/punchy/punchy_config.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/punchy/punchy_config.json",
             "MD5": "21cdf9f12a259722ecdafa5701eed286",
             "path": "config/punchy/punchy_config.json"
           }
@@ -2652,7 +1745,7 @@
           "type": "File",
           "artifact": {
             "size": 114,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/punchy/triggerable-keybindings.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/punchy/triggerable-keybindings.json",
             "MD5": "d940e842b5d84441cad36544b84a564b",
             "path": "config/punchy/triggerable-keybindings.json"
           }
@@ -2663,7 +1756,7 @@
           "type": "File",
           "artifact": {
             "size": 360,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/punchy_moves/camera.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/punchy_moves/camera.json",
             "MD5": "c4b90e3161dcbb21c3823f717018c625",
             "path": "config/punchy_moves/camera.json"
           }
@@ -2674,7 +1767,7 @@
           "type": "File",
           "artifact": {
             "size": 5,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/punchy_moves/tutorial_seen_v1",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/punchy_moves/tutorial_seen_v1",
             "MD5": "d749b99237cf8fca85c08948723cd9d0",
             "path": "config/punchy_moves/tutorial_seen_v1"
           }
@@ -2685,7 +1778,7 @@
           "type": "File",
           "artifact": {
             "size": 340,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/puzzle.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/puzzle.json",
             "MD5": "a0e80e4b66eeec8ffc6af4934eb53b7e",
             "path": "config/puzzle.json"
           }
@@ -2696,7 +1789,7 @@
           "type": "File",
           "artifact": {
             "size": 647,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/reeses_sodium_options.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/reeses_sodium_options.json",
             "MD5": "7b3c719bcef4830ef30a7c69bdc13100",
             "path": "config/reeses_sodium_options.json"
           }
@@ -2707,7 +1800,7 @@
           "type": "File",
           "artifact": {
             "size": 167,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/renice-shot.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/renice-shot.properties",
             "MD5": "be42f1be4f113eea9d1c2f4cc5cf309c",
             "path": "config/renice-shot.properties"
           }
@@ -2718,7 +1811,7 @@
           "type": "File",
           "artifact": {
             "size": 1000,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/rrls.toml",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/rrls.toml",
             "MD5": "d5fc0b0d90ed9ea83a7715097fab44e3",
             "path": "config/rrls.toml"
           }
@@ -2729,7 +1822,7 @@
           "type": "File",
           "artifact": {
             "size": 105169,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/simplehats.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/simplehats.json",
             "MD5": "c018a899802a96bebfbbfa3a57bfaadb",
             "path": "config/simplehats.json"
           }
@@ -2740,7 +1833,7 @@
           "type": "File",
           "artifact": {
             "size": 552,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/simplehats.json5",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/simplehats.json5",
             "MD5": "c89dc0c9e4eca86e19f072c5c5cc4d67",
             "path": "config/simplehats.json5"
           }
@@ -2751,7 +1844,7 @@
           "type": "File",
           "artifact": {
             "size": 497,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/skinlayers.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/skinlayers.json",
             "MD5": "04d6f743e89a6fba20ddef26e3fbef9a",
             "path": "config/skinlayers.json"
           }
@@ -2762,7 +1855,7 @@
           "type": "File",
           "artifact": {
             "size": 176,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/skyboxify.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/skyboxify.json",
             "MD5": "4738581d9b86fca63e162d712b5559e6",
             "path": "config/skyboxify.json"
           }
@@ -2773,7 +1866,7 @@
           "type": "File",
           "artifact": {
             "size": 472,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/snowundertrees-common.toml",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/snowundertrees-common.toml",
             "MD5": "f8b748c5a5cb01f810e488d9fff689ce",
             "path": "config/snowundertrees-common.toml"
           }
@@ -2784,7 +1877,7 @@
           "type": "File",
           "artifact": {
             "size": 4700,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/snow_piles.dat",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/snow_piles.dat",
             "MD5": "8a91fd9e4530bf0286ff37b2787529db",
             "path": "config/snow_piles.dat"
           }
@@ -2795,7 +1888,7 @@
           "type": "File",
           "artifact": {
             "size": 2042,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/sodium-extra-options.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/sodium-extra-options.json",
             "MD5": "afd69141d03b4b13ffd3944f83e05862",
             "path": "config/sodium-extra-options.json"
           }
@@ -2806,7 +1899,7 @@
           "type": "File",
           "artifact": {
             "size": 360,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/sodium-extra.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/sodium-extra.properties",
             "MD5": "72b9d6dd6ada7b00ef334ee176054dbf",
             "path": "config/sodium-extra.properties"
           }
@@ -2817,7 +1910,7 @@
           "type": "File",
           "artifact": {
             "size": 427,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/sodium-fingerprint.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/sodium-fingerprint.json",
             "MD5": "e8ced46c10f0516d25513bf64514b49c",
             "path": "config/sodium-fingerprint.json"
           }
@@ -2828,7 +1921,7 @@
           "type": "File",
           "artifact": {
             "size": 258,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/sodium-mixins.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/sodium-mixins.properties",
             "MD5": "a5b6a84e034d60be869ae33f2dba4e2b",
             "path": "config/sodium-mixins.properties"
           }
@@ -2839,7 +1932,7 @@
           "type": "File",
           "artifact": {
             "size": 742,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/sodium-options.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/sodium-options.json",
             "MD5": "b8471c8832d0f46296027621972addfe",
             "path": "config/sodium-options.json"
           }
@@ -2850,7 +1943,7 @@
           "type": "File",
           "artifact": {
             "size": 105,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/sodium-shadowy-path-blocks-options.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/sodium-shadowy-path-blocks-options.json",
             "MD5": "1c2f0d928b085cb598f5c03d2f147060",
             "path": "config/sodium-shadowy-path-blocks-options.json"
           }
@@ -2861,7 +1954,7 @@
           "type": "File",
           "artifact": {
             "size": 692,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/sortog.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/sortog.properties",
             "MD5": "717fd05543387991b4ab6ff5b2fc5d00",
             "path": "config/sortog.properties"
           }
@@ -2872,7 +1965,7 @@
           "type": "File",
           "artifact": {
             "size": 221,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/stepup-camera-smoother.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/stepup-camera-smoother.json",
             "MD5": "2968d5fbb4f954ec60587690f682803c",
             "path": "config/stepup-camera-smoother.json"
           }
@@ -2883,7 +1976,7 @@
           "type": "File",
           "artifact": {
             "size": 4391,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/tectonic.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/tectonic.json",
             "MD5": "1bc160a330cb72eecbfb9a3426d1d925",
             "path": "config/tectonic.json"
           }
@@ -2894,7 +1987,7 @@
           "type": "File",
           "artifact": {
             "size": 236,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/terralith.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/terralith.json",
             "MD5": "c896fd90ee07b80fbea62afbd06deb26",
             "path": "config/terralith.json"
           }
@@ -2905,7 +1998,7 @@
           "type": "File",
           "artifact": {
             "size": 532,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/timber_tales.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/timber_tales.json",
             "MD5": "baca20c44d940185c43e1d5bb6260a55",
             "path": "config/timber_tales.json"
           }
@@ -2916,7 +2009,7 @@
           "type": "File",
           "artifact": {
             "size": 97,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/transition.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/transition.json",
             "MD5": "31ba5caa4bcc56c2527e5d001e4f0f07",
             "path": "config/transition.json"
           }
@@ -2927,7 +2020,7 @@
           "type": "File",
           "artifact": {
             "size": 278,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/travelers_lantern.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/travelers_lantern.json",
             "MD5": "18089f59767041aa677a68e72ce043ed",
             "path": "config/travelers_lantern.json"
           }
@@ -2938,7 +2031,7 @@
           "type": "File",
           "artifact": {
             "size": 47,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/trender.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/trender.json",
             "MD5": "c449ad0a8d190858ec253ed1bc75e05d",
             "path": "config/trender.json"
           }
@@ -2949,7 +2042,7 @@
           "type": "File",
           "artifact": {
             "size": 46,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/voicechat/category-volumes.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/voicechat/category-volumes.properties",
             "MD5": "47731f53ffef4a8a57c766a8091a5651",
             "path": "config/voicechat/category-volumes.properties"
           }
@@ -2960,7 +2053,7 @@
           "type": "File",
           "artifact": {
             "size": 44,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/voicechat/player-volumes.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/voicechat/player-volumes.properties",
             "MD5": "881435f0ba9a0f1af1d2082d1298dcc4",
             "path": "config/voicechat/player-volumes.properties"
           }
@@ -2971,7 +2064,7 @@
           "type": "File",
           "artifact": {
             "size": 1182,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/voicechat/translations.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/voicechat/translations.properties",
             "MD5": "4af29bbbf5267fe4298e80c2e6ebca63",
             "path": "config/voicechat/translations.properties"
           }
@@ -2982,7 +2075,7 @@
           "type": "File",
           "artifact": {
             "size": 2,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/voicechat/username-cache.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/voicechat/username-cache.json",
             "MD5": "99914b932bd37a50b983c5e7c90ae93b",
             "path": "config/voicechat/username-cache.json"
           }
@@ -2993,7 +2086,7 @@
           "type": "File",
           "artifact": {
             "size": 5061,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/voicechat/voicechat-client.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/voicechat/voicechat-client.properties",
             "MD5": "5cc0aaeaf575d9bdc30defb65a5daa06",
             "path": "config/voicechat/voicechat-client.properties"
           }
@@ -3004,7 +2097,7 @@
           "type": "File",
           "artifact": {
             "size": 3212,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/voicechat/voicechat-server.properties",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/voicechat/voicechat-server.properties",
             "MD5": "0faf2680391be48214f0467641b1dbfb",
             "path": "config/voicechat/voicechat-server.properties"
           }
@@ -3015,7 +2108,7 @@
           "type": "File",
           "artifact": {
             "size": 26,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/xaero/lib/client.cfg",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/xaero/lib/client.cfg",
             "MD5": "dd7d24d2b991f7648671c16d0a74c265",
             "path": "config/xaero/lib/client.cfg"
           }
@@ -3026,7 +2119,7 @@
           "type": "File",
           "artifact": {
             "size": 236,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/xaero/lib/common.cfg",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/xaero/lib/common.cfg",
             "MD5": "e085e122e32132e1fa73ac927f7ece81",
             "path": "config/xaero/lib/common.cfg"
           }
@@ -3037,7 +2130,7 @@
           "type": "File",
           "artifact": {
             "size": 121,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/xaero/lib/profiles/default.cfg",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/xaero/lib/profiles/default.cfg",
             "MD5": "e6a2491cfa99c4163942c19eb7b4c489",
             "path": "config/xaero/lib/profiles/default.cfg"
           }
@@ -3048,7 +2141,7 @@
           "type": "File",
           "artifact": {
             "size": 75,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/xaero/lib/server_profiles/default.cfg",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/xaero/lib/server_profiles/default.cfg",
             "MD5": "a7ba1c4e531ad6afe1fa89e86f7dfd6f",
             "path": "config/xaero/lib/server_profiles/default.cfg"
           }
@@ -3059,7 +2152,7 @@
           "type": "File",
           "artifact": {
             "size": 235,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/xaero/minimap/client.cfg",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/xaero/minimap/client.cfg",
             "MD5": "7a8d5e6353c7471f6002052f1fbd71bb",
             "path": "config/xaero/minimap/client.cfg"
           }
@@ -3070,7 +2163,7 @@
           "type": "File",
           "artifact": {
             "size": 147,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/xaero/minimap/common.cfg",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/xaero/minimap/common.cfg",
             "MD5": "48d56532be92f58e976a2d1753abdd35",
             "path": "config/xaero/minimap/common.cfg"
           }
@@ -3081,7 +2174,7 @@
           "type": "File",
           "artifact": {
             "size": 5556,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/xaero/minimap/default_radar_categories_client.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/xaero/minimap/default_radar_categories_client.json",
             "MD5": "f8ae0b9d7a0b1ffea22dbc45aaf3c178",
             "path": "config/xaero/minimap/default_radar_categories_client.json"
           }
@@ -3092,7 +2185,7 @@
           "type": "File",
           "artifact": {
             "size": 4597,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/xaero/minimap/default_radar_categories_server.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/xaero/minimap/default_radar_categories_server.json",
             "MD5": "7ffe568a308241b93166af2d45ce79c7",
             "path": "config/xaero/minimap/default_radar_categories_server.json"
           }
@@ -3103,7 +2196,7 @@
           "type": "File",
           "artifact": {
             "size": 3825,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/xaero/minimap/profiles/default.cfg",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/xaero/minimap/profiles/default.cfg",
             "MD5": "39b36f582769dd7ea8222f60f7059302",
             "path": "config/xaero/minimap/profiles/default.cfg"
           }
@@ -3114,7 +2207,7 @@
           "type": "File",
           "artifact": {
             "size": 684,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
             "MD5": "64d98932063f0be723920fbdb1de1268",
             "path": "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
           }
@@ -3125,7 +2218,7 @@
           "type": "File",
           "artifact": {
             "size": 75,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/xaero/minimap/server_profiles/default.cfg",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/xaero/minimap/server_profiles/default.cfg",
             "MD5": "a7ba1c4e531ad6afe1fa89e86f7dfd6f",
             "path": "config/xaero/minimap/server_profiles/default.cfg"
           }
@@ -3136,7 +2229,7 @@
           "type": "File",
           "artifact": {
             "size": 521,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/xaero/world-map/client.cfg",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/xaero/world-map/client.cfg",
             "MD5": "ab1be7cbe44d8ac32333a69570ab8cae",
             "path": "config/xaero/world-map/client.cfg"
           }
@@ -3147,7 +2240,7 @@
           "type": "File",
           "artifact": {
             "size": 141,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/xaero/world-map/common.cfg",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/xaero/world-map/common.cfg",
             "MD5": "b5ddb993fe4200e02fec18254463b2c2",
             "path": "config/xaero/world-map/common.cfg"
           }
@@ -3158,7 +2251,7 @@
           "type": "File",
           "artifact": {
             "size": 1619,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/xaero/world-map/profiles/default.cfg",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/xaero/world-map/profiles/default.cfg",
             "MD5": "21c979a028cd1efa4cc914ceca5b54b9",
             "path": "config/xaero/world-map/profiles/default.cfg"
           }
@@ -3169,7 +2262,7 @@
           "type": "File",
           "artifact": {
             "size": 75,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/xaero/world-map/server_profiles/default.cfg",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/xaero/world-map/server_profiles/default.cfg",
             "MD5": "a7ba1c4e531ad6afe1fa89e86f7dfd6f",
             "path": "config/xaero/world-map/server_profiles/default.cfg"
           }
@@ -3180,7 +2273,7 @@
           "type": "File",
           "artifact": {
             "size": 123,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/xaerohud.txt",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/xaerohud.txt",
             "MD5": "2f87c54b0b2e85e6a5031171284d6f31",
             "path": "config/xaerohud.txt"
           }
@@ -3191,7 +2284,7 @@
           "type": "File",
           "artifact": {
             "size": 0,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/xaeropatreon.txt",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/xaeropatreon.txt",
             "MD5": "d41d8cd98f00b204e9800998ecf8427e",
             "path": "config/xaeropatreon.txt"
           }
@@ -3202,7 +2295,7 @@
           "type": "File",
           "artifact": {
             "size": 250,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/yacl.json5",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/yacl.json5",
             "MD5": "9378f7cef65c5208431350700cf83a11",
             "path": "config/yacl.json5"
           }
@@ -3213,7 +2306,7 @@
           "type": "File",
           "artifact": {
             "size": 708,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/config/zoomify.json",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/zoomify.json",
             "MD5": "df36a9c5c341b2efb36fb3a60800d0cb",
             "path": "config/zoomify.json"
           }
@@ -3224,7 +2317,7 @@
           "type": "File",
           "artifact": {
             "size": 31456,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/resourcepacks/3D%20Signs.zip",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/resourcepacks/3D%20Signs.zip",
             "MD5": "7b240d24e1166b5276c4d76ad8cd5fef",
             "path": "resourcepacks/3D Signs.zip"
           }
@@ -3235,20 +2328,9 @@
           "type": "File",
           "artifact": {
             "size": 45497,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/resourcepacks/Better%203D%20Bundles.zip",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/resourcepacks/Better%203D%20Bundles.zip",
             "MD5": "df30a69a468831054ab1f4d6f8d6eee1",
             "path": "resourcepacks/Better 3D Bundles.zip"
-          }
-        },
-        {
-          "id": "Better 3D Tools.zip",
-          "name": "Better 3D Tools.zip",
-          "type": "File",
-          "artifact": {
-            "size": 116665,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/resourcepacks/Better%203D%20Tools.zip",
-            "MD5": "340dc09ed4f431091827850249d57bcc",
-            "path": "resourcepacks/Better 3D Tools.zip"
           }
         },
         {
@@ -3257,7 +2339,7 @@
           "type": "File",
           "artifact": {
             "size": 74278,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/resourcepacks/Chat%20Reporting%20Helper.zip",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/resourcepacks/Chat%20Reporting%20Helper.zip",
             "MD5": "9fd71090f57f899a828a4f30a8256c2b",
             "path": "resourcepacks/Chat Reporting Helper.zip"
           }
@@ -3268,7 +2350,7 @@
           "type": "File",
           "artifact": {
             "size": 2180344,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/resourcepacks/Christmas%20Pack%20-%20V.2.0%20-%20jannik6879.zip",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/resourcepacks/Christmas%20Pack%20-%20V.2.0%20-%20jannik6879.zip",
             "MD5": "0ede66aecb2a2ae99dc3992d8831a5ce",
             "path": "resourcepacks/Christmas Pack - V.2.0 - jannik6879.zip"
           }
@@ -3279,7 +2361,7 @@
           "type": "File",
           "artifact": {
             "size": 45350951,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/resourcepacks/CoffeePBR_Beta_1.0.zip",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/resourcepacks/CoffeePBR_Beta_1.0.zip",
             "MD5": "4d06e97a5f7d04bbef7148b85e18e973",
             "path": "resourcepacks/CoffeePBR_Beta_1.0.zip"
           }
@@ -3290,7 +2372,7 @@
           "type": "File",
           "artifact": {
             "size": 1479787,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/resourcepacks/Cub3D%2026.3-1.19.1.zip",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/resourcepacks/Cub3D%2026.3-1.19.1.zip",
             "MD5": "f1d1bc8b9644086d70706e6e42f8fe83",
             "path": "resourcepacks/Cub3D 26.3-1.19.1.zip"
           }
@@ -3301,7 +2383,7 @@
           "type": "File",
           "artifact": {
             "size": 42221,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/resourcepacks/Drigo%20Better%20Beds%2026.2+.zip",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/resourcepacks/Drigo%20Better%20Beds%2026.2+.zip",
             "MD5": "3c45e35bf869c0e23749c8bc5f01f828",
             "path": "resourcepacks/Drigo Better Beds 26.2+.zip"
           }
@@ -3312,7 +2394,7 @@
           "type": "File",
           "artifact": {
             "size": 5841542,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/resourcepacks/Drigo-3D-Lantern-s-x-Punchy.zip",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/resourcepacks/Drigo-3D-Lantern-s-x-Punchy.zip",
             "MD5": "918908c5f8100af5acb0bacf9b8815b2",
             "path": "resourcepacks/Drigo-3D-Lantern-s-x-Punchy.zip"
           }
@@ -3323,7 +2405,7 @@
           "type": "File",
           "artifact": {
             "size": 548952,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/resourcepacks/FA-All_Extensions-v1.10.1.zip",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/resourcepacks/FA-All_Extensions-v1.10.1.zip",
             "MD5": "385b315e3b8bbbb2a1871a2e1fe69f02",
             "path": "resourcepacks/FA-All_Extensions-v1.10.1.zip"
           }
@@ -3334,7 +2416,7 @@
           "type": "File",
           "artifact": {
             "size": 1881476,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/resourcepacks/Fluid-Foolish-1.0.1.zip",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/resourcepacks/Fluid-Foolish-1.0.1.zip",
             "MD5": "fd730903ca1ce7aed043249563186b97",
             "path": "resourcepacks/Fluid-Foolish-1.0.1.zip"
           }
@@ -3345,7 +2427,7 @@
           "type": "File",
           "artifact": {
             "size": 778725,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/resourcepacks/FreshAnimations_v1.11.2_26.1.zip",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/resourcepacks/FreshAnimations_v1.11.2_26.1.zip",
             "MD5": "97298f1a78e34ca985dc9ce63912c5e2",
             "path": "resourcepacks/FreshAnimations_v1.11.2_26.1.zip"
           }
@@ -3356,7 +2438,7 @@
           "type": "File",
           "artifact": {
             "size": 89883,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/resourcepacks/Mod%20Menu%20Helper.zip",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/resourcepacks/Mod%20Menu%20Helper.zip",
             "MD5": "c0a3e62c5d18833a050e3c139cff4ac3",
             "path": "resourcepacks/Mod Menu Helper.zip"
           }
@@ -3367,7 +2449,7 @@
           "type": "File",
           "artifact": {
             "size": 2071541,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/resourcepacks/Rain%20to%20Snow.zip",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/resourcepacks/Rain%20to%20Snow.zip",
             "MD5": "7d6d65364770314f516ef94bbd72396f",
             "path": "resourcepacks/Rain to Snow.zip"
           }
@@ -3378,7 +2460,7 @@
           "type": "File",
           "artifact": {
             "size": 289760,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/resourcepacks/SodiumTranslations.zip",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/resourcepacks/SodiumTranslations.zip",
             "MD5": "f65da73d65b265bd5bb7c1b081efaa0b",
             "path": "resourcepacks/SodiumTranslations.zip"
           }
@@ -3389,7 +2471,7 @@
           "type": "File",
           "artifact": {
             "size": 574959,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/resourcepacks/%C2%A70%C2%A7lDrigo%20%C2%A7rEnchanted%20Tools.zip",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/resourcepacks/%C2%A70%C2%A7lDrigo%20%C2%A7rEnchanted%20Tools.zip",
             "MD5": "a3de980eff00b871c87ab98cf3d5c6fb",
             "path": "resourcepacks/§0§lDrigo §rEnchanted Tools.zip"
           }
@@ -3400,7 +2482,7 @@
           "type": "File",
           "artifact": {
             "size": 567391,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FLChristmasMods-26.3/files/shaderpacks/ComplementaryUnbound_r5.10.zip",
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/shaderpacks/ComplementaryUnbound_r5.10.zip",
             "MD5": "ab987ef018ca5bb5cf096bd6d09a5e06",
             "path": "shaderpacks/ComplementaryUnbound_r5.10.zip"
           }

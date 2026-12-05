@@ -2,8 +2,8 @@
   "$schema": "file:///F:/FLChristmasMods/schemas/ServerMetaSchema.schema.json",
   "meta": {
     "version": "1.0.0",
-    "name": "FarLands (Minecraft 26.3)",
-    "description": "FarLands Running Minecraft 26.3",
+    "name": "FLChristmasMods (Minecraft 26.3)",
+    "description": "FLChristmasMods Running Minecraft 26.3 (Fabric v0.20.1)",
     "icon": "How to set the server icon: https://github.com/dscalzi/Nebula#setting-the-server-icon",
     "address": "localhost:25565",
     "discord": {
@@ -11,8 +11,11 @@
       "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
       "largeImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
     },
-    "mainServer": false,
-    "autoconnect": false
+    "mainServer": true,
+    "autoconnect": true
+  },
+  "fabric": {
+    "version": "0.20.1"
   },
   "untrackedFiles": []
 }

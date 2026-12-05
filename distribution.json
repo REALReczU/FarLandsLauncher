@@ -9,8 +9,8 @@
   "servers": [
     {
       "id": "FarLands-26.3",
-      "name": "FarLands (Minecraft 26.3)",
-      "description": "FarLands Running Minecraft 26.3",
+      "name": "FLChristmasMods (Minecraft 26.3)",
+      "description": "FLChristmasMods Running Minecraft 26.3 (Fabric v0.20.1)",
       "icon": null,
       "version": "1.0.0",
       "address": "localhost:25565",
@@ -20,9 +20,927 @@
         "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
         "largeImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
       },
-      "mainServer": false,
-      "autoconnect": false,
+      "mainServer": true,
+      "autoconnect": true,
       "modules": [
+        {
+          "id": "net.fabricmc:fabric-loader:0.20.1",
+          "name": "Fabric (fabric-loader)",
+          "type": "Fabric",
+          "artifact": {
+            "size": 1988880,
+            "MD5": "2e3dc8eebfde75fc8078c931090cd46f",
+            "url": "https://realreczu.github.io/FarLandsLauncher/repo/lib/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar"
+          },
+          "subModules": [
+            {
+              "id": "26.3-fabric-0.20.1",
+              "name": "Fabric (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 2838,
+                "MD5": "3abf7720221760b7781a8657facc8721",
+                "url": "https://realreczu.github.io/FarLandsLauncher/repo/versions/26.3-fabric-0.20.1/26.3-fabric-0.20.1.json"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.10.1",
+              "name": "Fabric (asm)",
+              "type": "Library",
+              "artifact": {
+                "size": 126151,
+                "MD5": "9cb72080438acf27f2607002e1444a7b",
+                "url": "https://realreczu.github.io/FarLandsLauncher/repo/lib/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.10.1",
+              "name": "Fabric (asm-analysis)",
+              "type": "Library",
+              "artifact": {
+                "size": 35140,
+                "MD5": "6dd9011ec87f65e4b2e14e938c4118e4",
+                "url": "https://realreczu.github.io/FarLandsLauncher/repo/lib/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.10.1",
+              "name": "Fabric (asm-commons)",
+              "type": "Library",
+              "artifact": {
+                "size": 74840,
+                "MD5": "8eee0b1bdd046baf472eb83dd5e6bb44",
+                "url": "https://realreczu.github.io/FarLandsLauncher/repo/lib/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.10.1",
+              "name": "Fabric (asm-tree)",
+              "type": "Library",
+              "artifact": {
+                "size": 51958,
+                "MD5": "62541e1dc62331408ef31317555bf4fa",
+                "url": "https://realreczu.github.io/FarLandsLauncher/repo/lib/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.10.1",
+              "name": "Fabric (asm-util)",
+              "type": "Library",
+              "artifact": {
+                "size": 95628,
+                "MD5": "d0892ecb209867805e7d2418e5dc6c42",
+                "url": "https://realreczu.github.io/FarLandsLauncher/repo/lib/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
+              "name": "Fabric (sponge-mixin)",
+              "type": "Library",
+              "artifact": {
+                "size": 1551593,
+                "MD5": "5fd69fb11801c52d88a854ffe05eb839",
+                "url": "https://realreczu.github.io/FarLandsLauncher/repo/lib/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "io.github.foundationgames.animatica.loaders:animatica:0.7.0+beta.3+26.3-fabric@jar",
+          "name": "Animatica Refabricated",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 124415,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/animatica-0.7.0+beta.3+26.3-fabric.jar",
+            "MD5": "c8191750f935b0ef8a4448ddb06a07ac"
+          }
+        },
+        {
+          "id": "dev.architectury.utils:architectury:22.0.6@jar",
+          "name": "Architectury",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 622575,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/architectury-fabric-22.0.6.jar",
+            "MD5": "63fbf8246386536d6f0ea8c0fc36587d"
+          }
+        },
+        {
+          "id": "betterblockentities:betterblockentities:1.4.0+mc26.3@jar",
+          "name": "BBE",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 207605,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/bbe-fabric-1.4.0+mc26.3-mod.jar",
+            "MD5": "fe7694549a1a028ac5fe8b94dca91276"
+          }
+        },
+        {
+          "id": "ar.betterlanterns:better_lanterns:1.0.0@jar",
+          "name": "Punchy Moves Unofficial Add-on: Better Lanterns",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 137221,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/better_lanterns-1_0_0-mc26_3.jar",
+            "MD5": "e5d55cc886206aef19f9aac5efbe6b74"
+          }
+        },
+        {
+          "id": "generated.fabricmod:bettergrassify:1.8.8+fabric.26.3@jar",
+          "name": "BetterGrassify",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 89214,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/BetterGrassify-1.8.8+fabric.26.3.jar",
+            "MD5": "c1c160ed83955ab9f306b0535e29d4a5"
+          }
+        },
+        {
+          "id": "generated.fabricmod:bettermounthud:1.3.1@jar",
+          "name": "Better Mount HUD",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 20780,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/bettermounthud-1.3.1.jar",
+            "MD5": "22c665b2e8ea22d26368cb20116ea8c1"
+          }
+        },
+        {
+          "id": "net.litetex.capes:cape-provider:6.0.0@jar",
+          "name": "Cape Provider",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 229038,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/cape-provider-6.0.0.jar",
+            "MD5": "c5f082e466c1cc89ebac52d2c30e1d79"
+          }
+        },
+        {
+          "id": "com.thepoupybuters:christmasmusicdiscs:2.0.0@jar",
+          "name": "Christmas Music Discs",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 27906197,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/christmasmusicdiscs-2.0.0-fabric-26.3.jar",
+            "MD5": "e0d237a79f2f247a51a8a86e4d378d57"
+          }
+        },
+        {
+          "id": "me.shedaniel.autoconfig.example:cloth-config:26.3.159@jar",
+          "name": "Cloth Config v26.3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1135009,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/cloth-config-fabric-26.3.159.jar",
+            "MD5": "ad876761ca3b7ace3b026bc901dd493e"
+          }
+        },
+        {
+          "id": "generated.fabricmod:clumps:26.3.2@jar",
+          "name": "Clumps",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 20154,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/Clumps-fabric-26.3-26.3.2.jar",
+            "MD5": "ee7ecb188801b1e506dadeee26d01a37"
+          }
+        },
+        {
+          "id": "io.github.thebossmagnus.mods:config_manager:1.1.3@jar",
+          "name": "Config Manager",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 88871,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/ConfigManager-fabric-26.1_26.2-1.1.3.jar",
+            "MD5": "5862ad81db0908b8fb10d1d6b430648a"
+          }
+        },
+        {
+          "id": "me.pepperbell:continuity:3.0.1+26.3@jar",
+          "name": "Continuity",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1002033,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/continuity-3.0.1+26.3.jar",
+            "MD5": "fc9ba23f0b9a2ff6ed2c8e906091a0ab"
+          }
+        },
+        {
+          "id": "dev.isxander:controlify:3.5.3+mc26.3@jar",
+          "name": "Controlify",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 6410187,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/controlify-3.5.3+mc26.3-universal.jar",
+            "MD5": "d154a0a385a5c2468881cd2e3b3862f2"
+          }
+        },
+        {
+          "id": "dev.kostromdan.mods:crash_assistant:1.11.14@jar",
+          "name": "Crash Assistant",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 3464190,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/CrashAssistant-fabric-26.2-26.3-1.11.14.jar",
+            "MD5": "166e5bb1f534912b5698a384bd749083"
+          }
+        },
+        {
+          "id": "generated.fabricmod:cwb:5.0.0+26.3@jar",
+          "name": "Cubes Without Borders",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 95121,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/cwb-5.0.0+26.3.jar",
+            "MD5": "cab2c085fef24ef8b157c15ddadf4f70"
+          }
+        },
+        {
+          "id": "dev.isxander:debugify:26.3.0.0@jar",
+          "name": "Debugify",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 355344,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/debugify-26.3.0.0.jar",
+            "MD5": "9d98eb24230affde9e4a82f030519681"
+          }
+        },
+        {
+          "id": "dev.mam:decorationx_christmas:1.2.0@jar",
+          "name": "DecorationX: Christmas",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 4684818,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/decorationx_christmas-1.2.0-fabric-26.3.jar",
+            "MD5": "3aed9dbe7fe3bdf0e3e58f7092dfc3eb"
+          }
+        },
+        {
+          "id": "com.seibel:distanthorizons:3.3.3@jar",
+          "name": "Distant Horizons",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 28476480,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/optionalon/DistantHorizons-3.3.3-26.3-fabric-neoforge.jar",
+            "MD5": "3820b1b8da87f625f3a6a331d5794491"
+          },
+          "required": {
+            "value": false
+          }
+        },
+        {
+          "id": "com.pedro:dominotrees:1.2.0@jar",
+          "name": "Domino Trees",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 18991,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/dominotrees-fabric-26.3-1.2.0.jar",
+            "MD5": "115247eb8b06e78e5ef2e233e456e64f"
+          }
+        },
+        {
+          "id": "de.keksuccino:drippyloadingscreen:3.1.6@jar",
+          "name": "Drippy Loading Screen",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 745364,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/drippyloadingscreen_fabric_3.1.6_MC_26.3.jar",
+            "MD5": "e3388296120acc559cac2de39c2c585b"
+          }
+        },
+        {
+          "id": "net.lostluma.dynamic_fps.impl.fabric.compat:dynamic_fps:3.11.10@jar",
+          "name": "Dynamic FPS",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 189474,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/dynamic-fps-3.11.10+minecraft-26.3.0-fabric.jar",
+            "MD5": "0b5600c4d6825890c9cc9a2b9727c5f9"
+          }
+        },
+        {
+          "id": "link.e4mc:e4mc:6.2.3+modern@jar",
+          "name": "E4mc",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 663905,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/e4mc-fabric-6.2.3-modern.jar",
+            "MD5": "fb0196432e5924f0474b43f6f0bcf79e"
+          }
+        },
+        {
+          "id": "generated.fabricmod:entity_model_features:3.3.12-26.3-fabric@jar",
+          "name": "Entity_model_features",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 665386,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/entity_model_features-3.3.12-26.3-fabric.jar",
+            "MD5": "92e72c097bce4031b2ee69072ca3dddc"
+          }
+        },
+        {
+          "id": "generated.fabricmod:entity_texture_features:7.2.7-26.3-fabric@jar",
+          "name": "Entity_texture_features",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 798322,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/entity_texture_features-7.2.7-26.3-fabric.jar",
+            "MD5": "97f05848a4ed5d2e938fc45c30a53ae0"
+          }
+        },
+        {
+          "id": "dev.tr7zw:entityculling:1.12.1@jar",
+          "name": "EntityCulling",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1522184,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/entityculling-fabric-1.12.1-mc26.3.jar",
+            "MD5": "435f8c6c00a748086c2e96a8094678e9"
+          }
+        },
+        {
+          "id": "generated.fabricmod:fabric-api:0.166.2+26.3@jar",
+          "name": "Fabric API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1797523,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/fabric-api-0.166.2-26.3.jar",
+            "MD5": "6e761f94379e46dc0fe03b49b063a386"
+          }
+        },
+        {
+          "id": "generated.fabricmod:fabric-language-kotlin:1.14.2+kotlin.2.4.21@jar",
+          "name": "Fabric Language Kotlin",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 8142878,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+            "MD5": "08b201c7d0e80ba7a3d77cca0b2d3d3f"
+          }
+        },
+        {
+          "id": "de.keksuccino:fancymenu:3.11.0@jar",
+          "name": "FancyMenu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 38723199,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/fancymenu_fabric_3.11.0_MC_26.3.jar",
+            "MD5": "57bfb8af2d6b79ecc5e7d8801eb9dfdf"
+          }
+        },
+        {
+          "id": "me.contaria:fastquit:3.1.5+mc26.2@jar",
+          "name": "FastQuit",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 63310,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/fastquit-3.1.5+mc26.2.jar",
+            "MD5": "485f105d47952e6423ac472267d134f7"
+          }
+        },
+        {
+          "id": "generated.fabricmod:ferritecore:9.0.0@jar",
+          "name": "FerriteCore",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 72677,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/ferritecore-9.0.0-fabric.jar",
+            "MD5": "9d96f643cfd220b75f47c94ea56ebc2a"
+          }
+        },
+        {
+          "id": "fuzs.forgeconfigapiport.fabric.impl:forgeconfigapiport:26.3.1@jar",
+          "name": "Forge Config API Port",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 609574,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar",
+            "MD5": "a16f7b8b0f57d3f2fb2fb9d4adab070c"
+          }
+        },
+        {
+          "id": "generated.fabricmod:immediatelyfast:1.17.1+26.3@jar",
+          "name": "ImmediatelyFast",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 99586,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/ImmediatelyFast-Fabric-1.17.1+26.3.jar",
+            "MD5": "72773f07e9918a16f1f058c7e3aa8dea"
+          }
+        },
+        {
+          "id": "com.shinyflvres:immersivevfx:2.3.3@jar",
+          "name": "ImmersiveVFX",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 4471796,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/optionalon/ImmersiveVFX-2.3.3-fabric.jar",
+            "MD5": "f432fa04621a6e59ae4c5a5880fc5860"
+          },
+          "required": {
+            "value": false
+          }
+        },
+        {
+          "id": "generated.fabricmod:iris:1.11.7+mc26.3@jar",
+          "name": "Iris",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2850938,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/iris-fabric-1.11.7+mc26.3.jar",
+            "MD5": "6e390346ffb4f04e670d7f0ffc04887f"
+          }
+        },
+        {
+          "id": "me.decce:ixeris:4.6.11+26.3-fabric@jar",
+          "name": "Ixeris",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 769078,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/Ixeris-4.6.11-26.3-fabric.jar",
+            "MD5": "c0694302aec54ddb27f33dfdc1b09ada"
+          }
+        },
+        {
+          "id": "mezz.jei:jei:31.24.0.132@jar",
+          "name": "Just Enough Items",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 7142239,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/jei-26.3-fabric-31.24.0.132.jar",
+            "MD5": "4f2c436e18b5db9d9e958d2768789676"
+          }
+        },
+        {
+          "id": "com.example:keybindatlas:3.0.0@jar",
+          "name": "Keybind Atlas",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1307834,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/KeybindAtlas-v3.0.0-mc26.3-fabric.jar",
+            "MD5": "6f59f8074689a21975d25fdd8d6686b5"
+          }
+        },
+        {
+          "id": "de.keksuccino:konkrete:1.11.1@jar",
+          "name": "Konkrete",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1214374,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/konkrete_fabric_1.11.1_MC_26.3.jar",
+            "MD5": "2597957c5a4b09a8c369c86517aeb16f"
+          }
+        },
+        {
+          "id": "generated.fabricmod:lambdynlights:4.13.0+26.3@jar",
+          "name": "LambDynamicLights",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1345715,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/lambdynamiclights-4.13.0+26.3.jar",
+            "MD5": "613e6680a71a0eae85446413367485c7"
+          }
+        },
+        {
+          "id": "jerozgen.languagereload:languagereload:1.7.8+26.3@jar",
+          "name": "Language Reload",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 79325,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/language-reload-1.7.8+26.3.jar",
+            "MD5": "dc6c71b2ba9e1000824c7b9c17e12922"
+          }
+        },
+        {
+          "id": "net.caffeinemc.mods:lithium:0.26.3+mc26.3@jar",
+          "name": "Lithium",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 919892,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/lithium-fabric-0.26.3-mc26.3.jar",
+            "MD5": "76f9def9d097bd27248b5e5cd2e7542c"
+          }
+        },
+        {
+          "id": "dev.worldgen.lithostitched.impl.platform:lithostitched:2.0.6@jar",
+          "name": "Lithostitched",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 997092,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/lithostitched-2.0.6-fabric-26.3.jar",
+            "MD5": "dfb5aaab741fdeb7d01f68f968384b71"
+          }
+        },
+        {
+          "id": "dev.isxander.mainmenucredits:main_menu_credits:1.4.0+26.2@jar",
+          "name": "Main Menu Credits",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 31011,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/main-menu-credits-1.4.0+26.2-universal.jar",
+            "MD5": "b0193613f9b437d91c0e3ec5e1b8a17d"
+          }
+        },
+        {
+          "id": "de.keksuccino:melody:1.0.17@jar",
+          "name": "Melody",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 681316,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/melody_fabric_1.0.17_MC_26.3.jar",
+            "MD5": "7200a654b7cd034666a491957c97a645"
+          }
+        },
+        {
+          "id": "net.mezzdev.config:mezz_config:0.7.1@jar",
+          "name": "MezzConfig",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 390537,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/mezz_config-26.3-fabric-0.7.1.jar",
+            "MD5": "ec6cf126fe5609975f9161ea3967d743"
+          }
+        },
+        {
+          "id": "generated.fabricmod:mixintrace:1.0@jar",
+          "name": "MixinTrace Reborn",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 7167,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/mixintrace-1.0-26.1-universal.jar",
+            "MD5": "de87dd33ae556863cce8c6f815133bf9"
+          }
+        },
+        {
+          "id": "org.embeddedt:modernfix:5.27.20-build.2@jar",
+          "name": "ModernFix",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1168784,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/modernfix-5.27.20-build.2.jar",
+            "MD5": "be050737ccdbee7e458bb02b46b7940b"
+          }
+        },
+        {
+          "id": "com.terraformersmc:modmenu:21.0.1@jar",
+          "name": "Mod Menu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 862761,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/modmenu-21.0.1.jar",
+            "MD5": "144978805a3c9d97652d3e20a3671014"
+          }
+        },
+        {
+          "id": "generated.fabricmod:morechathistory:2.0.0@jar",
+          "name": "More Chat History",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 3773,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/morechathistory-2.0.0.jar",
+            "MD5": "89baaf10d39c96e70460765738afb201"
+          }
+        },
+        {
+          "id": "ca.fxco:moreculling:1.9.1@jar",
+          "name": "More Culling",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 297173,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/moreculling-fabric-26.3-1.9.1.jar",
+            "MD5": "d35884d689967644ed4a9c4b347cd016"
+          }
+        },
+        {
+          "id": "yalter.mousetweaks:mousetweaks:2.31@jar",
+          "name": "Mouse Tweaks",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 74569,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/MouseTweaks-fabric-mc26.3-2.31.jar",
+            "MD5": "1ca140350930efc65fa6e8bd8177a16f"
+          }
+        },
+        {
+          "id": "com.nemonotfound.nemos.vertical.slabs:nemos_vertical_slabs:26.3-2.4@jar",
+          "name": "Nemo's Vertical Slabs",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1527390,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/nemos_vertical_slabs-Fabric-26.3-2.4.jar",
+            "MD5": "5f7116c4bc9de8973c11a83ffd2ca28c"
+          }
+        },
+        {
+          "id": "com.ogcore.loader:ogcore:1.3.0@jar",
+          "name": "OG Core",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 88679,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/ogcore-fabric-26.3-1.3.0.jar",
+            "MD5": "17b5229bfb4d73cbf7906e1c01e946b0"
+          }
+        },
+        {
+          "id": "opekope2.optigui:optigui:2.3.0-beta.11+26.3@jar",
+          "name": "OptiGUI",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 609584,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/optigui-2.3.0-beta.11-26.3.jar",
+            "MD5": "ff8b167ade90189272fec391b6abbfc2"
+          }
+        },
+        {
+          "id": "de.dafuqs:paginatedadvancements:2.9.0+26.3@jar",
+          "name": "Paginated Advancements",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 84102,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/paginatedadvancements-2.9.0-26.3.jar",
+            "MD5": "59e41875d229f2786a0f1d73c048daea"
+          }
+        },
+        {
+          "id": "generated.fabricmod:placeholder-api:3.1.0-beta.1+26.2@jar",
+          "name": "Placeholder API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 254973,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/placeholder-api-3.1.0-beta.1+26.2.jar",
+            "MD5": "2acee95d87c4e626781880017e3ee03d"
+          }
+        },
+        {
+          "id": "net.mehvahdjukaar.polytone.platform:polytone:26.3-6.8.6@jar",
+          "name": "Polytone",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1681327,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/polytone-26.3-6.8.6-fabric.jar",
+            "MD5": "cb5445cba075b1344d3503baef31e21a"
+          }
+        },
+        {
+          "id": "punchy:punchy:2.8g@jar",
+          "name": "Punchy",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2657033,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/punchy-2.8g-fabric-26.3.jar",
+            "MD5": "46f5443a58dbc489e4b4143b81c0557c"
+          }
+        },
+        {
+          "id": "punchymoves:punchy_moves:1.0.9-b@jar",
+          "name": "Punchy Moves",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1879880,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/punchy-moves-1.0.9b-fabric-26.3.jar",
+            "MD5": "3e11e6ef7d2dfe036910a5407b6919b1"
+          }
+        },
+        {
+          "id": "net.puzzlemc.core:puzzle:2.3.1@jar",
+          "name": "Puzzle",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 97291,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/puzzle-fabric-2.3.1+26.3.jar",
+            "MD5": "2b860d1b0f82027301ed08d878d00a97"
+          }
+        },
+        {
+          "id": "generated.fabricmod:reeses-sodium-options:2.2.5+mc26.3@jar",
+          "name": "Reese's Sodium Options",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 258082,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/reeses-sodium-options-fabric-2.2.5+mc26.3.jar",
+            "MD5": "0cff517075a0499c6b9780d7eafd28a5"
+          }
+        },
+        {
+          "id": "me.wechirok.reniceshot:renice-shot:1.2.1+mc26.3@jar",
+          "name": "Renice Shot",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 51804,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/renice-shot-1.2.1+mc26.3.jar",
+            "MD5": "d4f200902b71a17f954743ceaffd5f7a"
+          }
+        },
+        {
+          "id": "org.redlance.dima_dencep.mods:rrls:5.2.8+mc.26.3@jar",
+          "name": "Remove Reloading Screen",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 117764,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/rrls-5.2.8+mc.26.3.jar",
+            "MD5": "713978b6026c2e31772ba862eb3447c1"
+          }
+        },
+        {
+          "id": "fonnymunkey.simplehats:simplehats:0.4.1@jar",
+          "name": "SimpleHats",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1529831,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/simplehats-fabric-26.3-0.4.1.jar",
+            "MD5": "2b3494824e6c75a4ad815529b0cfbe15"
+          }
+        },
+        {
+          "id": "dev.tr7zw.skinlayers:skinlayers3d:1.11.4@jar",
+          "name": "3d-Skin-Layers",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1892299,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/skinlayers3d-fabric-1.11.4-mc26.3.jar",
+            "MD5": "5d945de18a641031110acf84c578a513"
+          }
+        },
+        {
+          "id": "btw.lowercase:skyboxify:3.4@jar",
+          "name": "Skyboxify",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 306236,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/skyboxify-3.4+26.3-fabric.jar",
+            "MD5": "ed82dc780441b011be675b0659494d75"
+          }
+        },
+        {
+          "id": "de.kj.snowifyV2:snowify-v2:1.0@jar",
+          "name": "Snowify: Eternal Snow",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 333875,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/snowify-v2-1.0-26.3.jar",
+            "MD5": "5a80ad69b18ec634f6839ab0e64e3ecc"
+          }
+        },
+        {
+          "id": "bl4ckscor3.mod:snowundertrees:1.7@jar",
+          "name": "Snow Under Trees",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 252799,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/snowundertrees-fabric-26.3-1.7.jar",
+            "MD5": "f411be415c8ee33527626d093faf7c25"
+          }
+        },
+        {
+          "id": "com.wario:snowy_tents:1.0.0@jar",
+          "name": "Snowy Tents",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 18827,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/snowy_tents-1.0.0%20Fabric%2026.3.jar",
+            "MD5": "f79370d6b73c763d2ac6d01d5829b8b9"
+          }
+        },
+        {
+          "id": "zhuravelMod.snow:snow:1.0@jar",
+          "name": "Snow",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 15976,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/Snowy-Inventory26.3.jar",
+            "MD5": "f494b8a39a2be22bf604939b2baa6cda"
+          }
+        },
+        {
+          "id": "me.flashyreese.mods.sodiumextra:sodium-extra:0.9.5+mc26.3@jar",
+          "name": "Sodium Extra",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 481973,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/sodium-extra-fabric-0.9.5+mc26.3.jar",
+            "MD5": "9f78ce0d3d203c5504854df62ed4da15"
+          }
+        },
+        {
+          "id": "net.caffeinemc.mods:sodium:0.9.2+mc26.3@jar",
+          "name": "Sodium",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1908068,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/sodium-fabric-0.9.2+mc26.3.jar",
+            "MD5": "cdb88a33f405f700021f24274e2ab852"
+          }
+        },
+        {
+          "id": "rynnavinx.sspb:sspb:8.0.0@jar",
+          "name": "Sodium Shadowy Path Blocks",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 70232,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/sodium-shadowy-path-blocks-fabric-8.0.0.jar",
+            "MD5": "1493d6a2d91803363820ac16758c64cb"
+          }
+        },
+        {
+          "id": "com.sortog.loader:sortog:1.0.3@jar",
+          "name": "Sort OG",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 85277,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/sortog-fabric-26.3-1.0.3.jar",
+            "MD5": "a8df58bbe9d5ccaf13bf13293990382a"
+          }
+        },
+        {
+          "id": "dev.worldgen.tectonic.platform:tectonic:3.1.0+beta2@jar",
+          "name": "Tectonic",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 472282,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/tectonic-3.1.0-beta2-fabric-26.3.jar",
+            "MD5": "75605cbb373df456df573364a511e19c"
+          }
+        },
+        {
+          "id": "com.pichau.timbertales:timber_tales:1.1.3@jar",
+          "name": "Timber Tales",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 643999,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/timber_tales-fabric-mc26.3-1.1.3.jar",
+            "MD5": "decc248043c1f90ef6b410de878d7116"
+          }
+        },
+        {
+          "id": "io.github.profetgit.travelerslantern.platform:travelers_lantern:0.4.7+26.3-fabric@jar",
+          "name": "Traveler's Lantern",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 664891,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/travelers_lantern-0.4.7-26.3-fabric.jar",
+            "MD5": "83dded04ef8f954c2fb85cb77c0f7637"
+          }
+        },
+        {
+          "id": "de.maxhenkel:voicechat:2.6.27+26.3@jar",
+          "name": "Simple Voice Chat",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 5611159,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/voicechat-fabric-2.6.27+26.3.jar",
+            "MD5": "b8799a62cbae442ab26995145c7c2c20"
+          }
+        },
+        {
+          "id": "generated.fabricmod:weihnachtsmuetze:1.1.0@jar",
+          "name": "Weihnachtsmütze in 3D",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 50594,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/Weihnachtsmuetze-Fabric-26.3.jar",
+            "MD5": "1cf093121d1d9c983cb26705f723b4ea"
+          }
+        },
+        {
+          "id": "xaero.minimap:xaerominimap:26.6.2@jar",
+          "name": "Xaero's Minimap",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2233189,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/xaerominimap-fabric-26.3-26.6.2.jar",
+            "MD5": "a3669f34eaca646abb6f4660179c104a"
+          }
+        },
+        {
+          "id": "xaero.map:xaeroworldmap:1.47.2@jar",
+          "name": "Xaero's World Map",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1488669,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/xaeroworldmap-fabric-26.3-1.47.2.jar",
+            "MD5": "120b8b838218b23c31e468cf16b3ea88"
+          }
+        },
+        {
+          "id": "dev.isxander.yacl3.platform:yet_another_config_lib_v3:3.9.7+26.3-fabric@jar",
+          "name": "YetAnotherConfigLib",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1125377,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
+            "MD5": "967207b5cf360d9481fb318abacfe8eb"
+          }
+        },
+        {
+          "id": "dev.isxander:zoomify:2.17.0+mc26.3@jar",
+          "name": "Zoomify",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 579146,
+            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/fabricmods/required/zoomify-2.17.0+mc26.3-universal.jar",
+            "MD5": "9c8d58390c4534599e94bf755f5866fd"
+          }
+        },
         {
           "id": "mojangstudios.png",
           "name": "mojangstudios.png",
@@ -948,17 +1866,6 @@
           }
         },
         {
-          "id": "iris.properties",
-          "name": "iris.properties",
-          "type": "File",
-          "artifact": {
-            "size": 310,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/iris.properties",
-            "MD5": "d2ace1f2d025ff52136f2d25f4a651ac",
-            "path": "config/iris.properties"
-          }
-        },
-        {
           "id": "isxander-main-menu-credits.json",
           "name": "isxander-main-menu-credits.json",
           "type": "File",
@@ -1484,17 +2391,6 @@
             "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/fastquit.toml",
             "MD5": "2d8bc43d918888947c3c9a4fbccc5c47",
             "path": "config/modpack_defaults/config/fastquit.toml"
-          }
-        },
-        {
-          "id": "iris.properties",
-          "name": "iris.properties",
-          "type": "File",
-          "artifact": {
-            "size": 73,
-            "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/modpack_defaults/config/iris.properties",
-            "MD5": "e9f646bca48bee15f27cb25cda3915d9",
-            "path": "config/modpack_defaults/config/iris.properties"
           }
         },
         {

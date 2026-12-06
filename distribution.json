@@ -1551,9 +1551,9 @@
           "name": "universal_layout.txt",
           "type": "File",
           "artifact": {
-            "size": 17145,
+            "size": 17146,
             "url": "https://realreczu.github.io/FarLandsLauncher/servers/FarLands-26.3/files/config/fancymenu/customization/universal_layout.txt",
-            "MD5": "6c72aff4719ad63a379afbccbb2ef6fd",
+            "MD5": "4dbc7899de4c48a0449ede020af40ded",
             "path": "config/fancymenu/customization/universal_layout.txt"
           }
         },

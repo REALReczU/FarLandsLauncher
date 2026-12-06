@@ -7,7 +7,12 @@
     "icon": "How to set the server icon: https://github.com/dscalzi/Nebula#setting-the-server-icon",
     "address": "localhost:25565",
     "mainServer": true,
-    "autoconnect": true
+    "autoconnect": true,
+    "javaOptions": {
+  	"supported": ">=25.0.0",
+  	"suggestedMajor": 25,
+  	"distribution": "TEMURIN"
+    }
   },
   "fabric": {
     "version": "0.20.1"

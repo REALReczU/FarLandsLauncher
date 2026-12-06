@@ -1,18 +1,27 @@
 {
   "version": "1.0.0",
-  "rss": null,
+  "rss": "<LINK TO RSS FEED>",
+  "discord": {
+    "clientId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+    "smallImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+    "smallImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+  },
   "servers": [
     {
-      "id": "FarLands-1.0",
-      "name": "FarLands",
-      "description": "Christmas Edition",
-      "icon": "https://realreczu.github.io/FarLandsLauncher/icon.png",
-
+      "id": "FarLands-26.3",
+      "name": "FLChristmasMods (Minecraft 26.3)",
+      "description": "FLChristmasMods Running Minecraft 26.3 (Fabric v0.20.1)",
+      "icon": null,
       "version": "1.0.0",
       "address": "localhost:25565",
       "minecraftVersion": "26.3",
       "mainServer": true,
       "autoconnect": true,
+      "javaOptions": {
+        "supported": ">=25.0.0",
+        "suggestedMajor": 25,
+        "distribution": "TEMURIN"
+      },
       "modules": [
         {
           "id": "net.fabricmc:fabric-loader:0.20.1",

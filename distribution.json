@@ -9,9 +9,9 @@
   "servers": [
     {
       "id": "FarLands-26.3",
-      "name": "FLChristmasMods (Minecraft 26.3)",
-      "description": "FLChristmasMods Running Minecraft 26.3 (Fabric v0.20.1)",
-      "icon": null,
+      "name": "Modpack",
+      "description": "FarLands Modpack",
+      "icon": "https://github.com/REALReczU/FarLandsLauncher/blob/main/icon.png",
       "version": "1.0.0",
       "address": "localhost:25565",
       "minecraftVersion": "26.3",

@@ -2,9 +2,9 @@
   "$schema": "file:///F:/FLChristmasMods/schemas/ServerMetaSchema.schema.json",
   "meta": {
     "version": "1.0.0",
-    "name": "FLChristmasMods (Minecraft 26.3)",
-    "description": "FLChristmasMods Running Minecraft 26.3 (Fabric v0.20.1)",
-    "icon": "How to set the server icon: https://github.com/dscalzi/Nebula#setting-the-server-icon",
+    "name": "Modpack",
+    "description": "FarLands Modpack",
+    "icon": "https://github.com/REALReczU/FarLandsLauncher/blob/main/icon.png",
     "address": "localhost:25565",
     "mainServer": true,
     "autoconnect": true,

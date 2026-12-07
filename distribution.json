@@ -3967,17 +3967,6 @@
           }
         },
         {
-          "id": "Christmas Pack - V.2.0 - jannik6879.zip",
-          "name": "Christmas Pack - V.2.0 - jannik6879.zip",
-          "type": "File",
-          "artifact": {
-            "size": 2180344,
-            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/resourcepacks/Christmas%20Pack%20-%20V.2.0%20-%20jannik6879.zip",
-            "MD5": "0ede66aecb2a2ae99dc3992d8831a5ce",
-            "path": "resourcepacks/Christmas Pack - V.2.0 - jannik6879.zip"
-          }
-        },
-        {
           "id": "Cub3D 26.3-1.19.1.zip",
           "name": "Cub3D 26.3-1.19.1.zip",
           "type": "File",
@@ -4088,39 +4077,6 @@
           }
         },
         {
-          "id": "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
-          "name": "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
-          "type": "File",
-          "artifact": {
-            "size": 1791406,
-            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
-            "MD5": "73eac5d017a268ea8175c2025c2863ad",
-            "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip"
-          }
-        },
-        {
-          "id": "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip.txt",
-          "name": "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip.txt",
-          "type": "File",
-          "artifact": {
-            "size": 104,
-            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip.txt",
-            "MD5": "863198e2f0bcf4fc5fee067c0bf8b1a9",
-            "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip.txt"
-          }
-        },
-        {
-          "id": "BSL_v10.1.8.zip.txt",
-          "name": "BSL_v10.1.8.zip.txt",
-          "type": "File",
-          "artifact": {
-            "size": 59,
-            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/shaderpacks/BSL_v10.1.8.zip.txt",
-            "MD5": "cab34053b5488fdad72f4e521d89cee3",
-            "path": "shaderpacks/BSL_v10.1.8.zip.txt"
-          }
-        },
-        {
           "id": "ComplementaryUnbound_r5.10.zip",
           "name": "ComplementaryUnbound_r5.10.zip",
           "type": "File",
@@ -4151,94 +4107,6 @@
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/shaderpacks/ComplementaryUnbound_r5.10_ReczU.zip.txt",
             "MD5": "2b7852649e9be7a0b319c8a6b8842e73",
             "path": "shaderpacks/ComplementaryUnbound_r5.10_ReczU.zip.txt"
-          }
-        },
-        {
-          "id": "Eclipse-Shaders-2.1.0.zip",
-          "name": "Eclipse-Shaders-2.1.0.zip",
-          "type": "File",
-          "artifact": {
-            "size": 176509,
-            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/shaderpacks/Eclipse-Shaders-2.1.0.zip",
-            "MD5": "ff1b625d62d7df46270374fd47ca1839",
-            "path": "shaderpacks/Eclipse-Shaders-2.1.0.zip"
-          }
-        },
-        {
-          "id": "Eclipse-Shaders-2.1.0.zip.txt",
-          "name": "Eclipse-Shaders-2.1.0.zip.txt",
-          "type": "File",
-          "artifact": {
-            "size": 44,
-            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/shaderpacks/Eclipse-Shaders-2.1.0.zip.txt",
-            "MD5": "af7af479b65a8f5165a3dfd6ff7c4e32",
-            "path": "shaderpacks/Eclipse-Shaders-2.1.0.zip.txt"
-          }
-        },
-        {
-          "id": "MakeUp-UltraFast-9.6a.zip.txt",
-          "name": "MakeUp-UltraFast-9.6a.zip.txt",
-          "type": "File",
-          "artifact": {
-            "size": 78,
-            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/shaderpacks/MakeUp-UltraFast-9.6a.zip.txt",
-            "MD5": "f021dde76fd35c9f29ccc172abb3ff27",
-            "path": "shaderpacks/MakeUp-UltraFast-9.6a.zip.txt"
-          }
-        },
-        {
-          "id": "photon_v1.4.zip.txt",
-          "name": "photon_v1.4.zip.txt",
-          "type": "File",
-          "artifact": {
-            "size": 270,
-            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/shaderpacks/photon_v1.4.zip.txt",
-            "MD5": "83790d27adb5545b83f0ec725e3910f7",
-            "path": "shaderpacks/photon_v1.4.zip.txt"
-          }
-        },
-        {
-          "id": "Spooklementary_v2.0.4.zip",
-          "name": "Spooklementary_v2.0.4.zip",
-          "type": "File",
-          "artifact": {
-            "size": 558206,
-            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/shaderpacks/Spooklementary_v2.0.4.zip",
-            "MD5": "43e1f181fc71dfbfa5cc4ed87641cc64",
-            "path": "shaderpacks/Spooklementary_v2.0.4.zip"
-          }
-        },
-        {
-          "id": "Spooklementary_v2.0.4.zip.txt",
-          "name": "Spooklementary_v2.0.4.zip.txt",
-          "type": "File",
-          "artifact": {
-            "size": 607,
-            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/shaderpacks/Spooklementary_v2.0.4.zip.txt",
-            "MD5": "96b507aba2a9ca37181db29b74fad1ab",
-            "path": "shaderpacks/Spooklementary_v2.0.4.zip.txt"
-          }
-        },
-        {
-          "id": "Spooklementary_v2.0.4_ReczU.zip.txt",
-          "name": "Spooklementary_v2.0.4_ReczU.zip.txt",
-          "type": "File",
-          "artifact": {
-            "size": 585,
-            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/shaderpacks/Spooklementary_v2.0.4_ReczU.zip.txt",
-            "MD5": "fbe093c7b11c21ff46edf104d465d6f8",
-            "path": "shaderpacks/Spooklementary_v2.0.4_ReczU.zip.txt"
-          }
-        },
-        {
-          "id": "§1§lBetter§f§lVoxels v1.8.zip.txt",
-          "name": "§1§lBetter§f§lVoxels v1.8.zip.txt",
-          "type": "File",
-          "artifact": {
-            "size": 643,
-            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/shaderpacks/%C2%A71%C2%A7lBetter%C2%A7f%C2%A7lVoxels%20v1.8.zip.txt",
-            "MD5": "0a2fb8139fba936dc4678a14b93a2da8",
-            "path": "shaderpacks/§1§lBetter§f§lVoxels v1.8.zip.txt"
           }
         }
       ]

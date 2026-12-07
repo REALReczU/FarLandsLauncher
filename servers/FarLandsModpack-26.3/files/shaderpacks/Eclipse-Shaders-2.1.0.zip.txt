@@ -1,2 +1,0 @@
-#Sat Dec 05 11:22:19 CET 2026
-BLOOM=false

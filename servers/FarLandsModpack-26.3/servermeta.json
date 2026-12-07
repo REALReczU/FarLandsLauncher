@@ -1,0 +1,21 @@
+{
+  "$schema": "file:///F:/NebulaData/schemas/ServerMetaSchema.schema.json",
+  "meta": {
+    "version": "1.1.0",
+    "name": "FarLandsModpack",
+    "description": "FarLandsModpack",
+    "icon": "https://github.com/REALReczU/FarLandsLauncher/blob/main/icon.png",
+    "address": "localhost:25565",
+    "mainServer": true,
+    "autoconnect": true,
+    "javaOptions": {
+  	"supported": ">=25.0.0",
+  	"suggestedMajor": 25,
+  	"distribution": "TEMURIN"
+    }
+  },
+  "fabric": {
+    "version": "0.20.1"
+  },
+  "untrackedFiles": []
+}

@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "quality": "QUALITY",
+  "sharpness": 0.5,
+  "frameGeneration": false,
+  "upscalingMethod": "FSR3_1_5"
+}

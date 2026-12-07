@@ -1,0 +1,111 @@
+[layout]
+	#Try a crossing-free route first; allow crossings as a fallback.
+	avoid_crossings = true
+	#Scales vertical padding and row spacing without clipping text.
+	box_height = 100
+	#Minimum preferred space between info boxes.
+	box_gap = 5
+	#Higher values favor straighter lines. Lower values allow more turns.
+	bend_cost = 18
+	#Space between the keyboard and side boxes.
+	side_gap = 10
+	#Scales the box width limit. Text still determines the actual width.
+	box_width = 100
+	#Space below the keyboard before the first box lane.
+	bottom_gap = 15
+	#Penalty for crossing another connector when a crossing is necessary.
+	crossing_cost = 1400
+	#Higher values discourage lines from running immediately beside each other.
+	line_separation = 10
+	#Use the existing smaller text and widths when many boxes are visible.
+	auto_compact = true
+	#Space above the keyboard before the first box lane.
+	top_gap = 17
+	#Keep assigned keys as routing obstacles, except the source key.
+	avoid_keys = true
+
+[general]
+	defaultPixelScale = 1
+	categoriesEnabled = true
+	compactKeybindTextLimitEnabled = true
+	hiddenBindingsEnabled = true
+	maxCompactKeybindTextLength = 32
+	renderProfilingEnabled = false
+	animationsEnabled = true
+	selectedControllerSet = ""
+	alternatingLineColorsEnabled = true
+	editHelpVisible = true
+	fKeysEnabled = false
+	allKeysEnabled = true
+	controllerLayout = "PLAYSTATION"
+	keyboardLayout = "US_QWERTY"
+	radialHelpVisible = true
+	setsHelpVisible = true
+	selectedKeybindSet = ""
+	searchHelpVisible = true
+	maxUnhoveredAssignments = 3
+	categoryHelpVisible = true
+	panelOpacity = 0.4000000059604645
+	legendCollapsed = false
+
+[filters]
+	hiddenBindingLabels = """
+1
+2
+3
+4
+5
+6
+7
+8
+9
+W
+T
+A
+S
+D
+/"""
+	disabledMods = ""
+	disabledBindings = ""
+
+[categories]
+	keyCategoryAssignments = ""
+	presetCategoryColors = """
+crimson|Crimson|#B63C47FF
+purple|Purple|#9145D6FF
+emerald|Emerald|#1F9F4DFF
+tangerine|Tangerine|#F97316FF
+amber|Amber|#F59E0BFF
+cyan|Cyan|#06B6D4FF
+rose|Rose|#EC4899FF
+lime|Lime|#84CC16FF
+teal|Teal|#14B8A6FF
+copper|Copper|#B45309FF"""
+	customCategories = """
+combat|Combat|#B63C47FF|#FFFFFFFF
+magic|Magic|#9145D6FF|#FFFFFFFF
+movement|Movement|#1F9F4DFF|#FFFFFFFF
+building|Building|#F59E0BFF|#111318FF
+utility|Utility|#F97316FF|#FFFFFFFF
+technology|Technology|#06B6D4FF|#FFFFFFFF"""
+
+[colors]
+	lineHover = -7947009
+	boxBorder = -15000544
+	boxSourceText = -6314578
+	keyboardBorder = -15921648
+	boxFill = -12960446
+	keyboardFill = -15066080
+	lineDefault = -7696490
+	keyAssignedText = -1
+	keyHiddenText = -4868683
+	boxHoverFill = -12104878
+	keyHoverFill = -10570753
+	keyHoverText = -3090208
+	keyHiddenFill = -14737115
+	keyUnusedFill = -13684426
+	keyUnusedText = -6380888
+	boxText = -1710619
+	keyAssignedFill = -16686644
+	boxHoverBorder = -9262869
+	lineDefaultAlt = -10723224

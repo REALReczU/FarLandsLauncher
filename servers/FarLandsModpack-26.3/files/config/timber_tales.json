@@ -1,0 +1,20 @@
+{
+  "cutStyle": "voxel",
+  "enableTreeFalling": true,
+  "enableCutParticles": true,
+  "fallTowardCut": false,
+  "singleTreeMinCuts": 3,
+  "singleTreeMaxCuts": 5,
+  "wideTreeMinCuts": 7,
+  "wideTreeMaxCuts": 10,
+  "woodChipLifetimeSeconds": 60,
+  "maxActiveFallingTrees": 4,
+  "maxScannedLogs": 192,
+  "minLogsForTreeFall": 2,
+  "fallenTreeRestTicks": 20,
+  "experimentalBentTrunkMesh": true,
+  "experimentalBentTrunkStrength": 0.22,
+  "maxFallingLeafVisuals": 72,
+  "appleRollChancePercent": 40,
+  "damageEntitiesOnImpact": true
+}

@@ -226,16 +226,6 @@
           }
         },
         {
-          "id": "dev.isxander.controlify.fabric.impl:controlify:4.0.0-beta.1+mc26.3@jar",
-          "name": "Controlify",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 7540396,
-            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/fabricmods/required/controlify-4.0.0-beta.1-mc26.3-universal.jar",
-            "MD5": "844a430517e3f34bea37977d8e375c89"
-          }
-        },
-        {
           "id": "dev.kostromdan.mods:crash_assistant:1.11.14@jar",
           "name": "Crash Assistant",
           "type": "FabricMod",
@@ -989,9 +979,9 @@
           "name": "bettergrass.json",
           "type": "File",
           "artifact": {
-            "size": 786,
+            "size": 789,
             "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/bettergrass.json",
-            "MD5": "c072eb9f1c4cabfa9f219e5595fb3564",
+            "MD5": "447ba7c6c4e6b01add38455c09b60918",
             "path": "config/bettergrass.json"
           }
         },
@@ -1033,9 +1023,9 @@
           "name": "controlify.json",
           "type": "File",
           "artifact": {
-            "size": 563,
+            "size": 516,
             "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/controlify/controlify.json",
-            "MD5": "64f6ed7ab23abcb14de6ab128c7e1ea7",
+            "MD5": "be61825f6c6073a32b6ed3d4acd957b7",
             "path": "config/controlify/controlify.json"
           }
         },
@@ -1044,9 +1034,9 @@
           "name": "profile-1.json",
           "type": "File",
           "artifact": {
-            "size": 2184,
+            "size": 2701,
             "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/controlify/profile-1.json",
-            "MD5": "75e0a7e20b0962f161454d0589b1af75",
+            "MD5": "20caaf823a962fe357f6c613718cd999",
             "path": "config/controlify/profile-1.json"
           }
         },
@@ -1275,9 +1265,9 @@
           "name": "cwb.json",
           "type": "File",
           "artifact": {
-            "size": 235,
+            "size": 237,
             "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/cwb.json",
-            "MD5": "adf01f9efa31248dc793f5c45678e91f",
+            "MD5": "e26ee053b798faa367dd7f081d77c817",
             "path": "config/cwb.json"
           }
         },
@@ -1326,13 +1316,24 @@
           }
         },
         {
+          "id": "dhturbo-common.toml",
+          "name": "dhturbo-common.toml",
+          "type": "File",
+          "artifact": {
+            "size": 3653,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/dhturbo-common.toml",
+            "MD5": "065ee8dab398febe6b16caed98546180",
+            "path": "config/dhturbo-common.toml"
+          }
+        },
+        {
           "id": "DistantHorizons.toml",
           "name": "DistantHorizons.toml",
           "type": "File",
           "artifact": {
-            "size": 37979,
+            "size": 39176,
             "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/DistantHorizons.toml",
-            "MD5": "8a545a61e9c01725ac6959b63a834689",
+            "MD5": "f28272fa8b42c04a51e134dac81ad031",
             "path": "config/DistantHorizons.toml"
           }
         },
@@ -1953,6 +1954,523 @@
           }
         },
         {
+          "id": "fsr-last-phase.txt",
+          "name": "fsr-last-phase.txt",
+          "type": "File",
+          "artifact": {
+            "size": 51,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-last-phase.txt",
+            "MD5": "711ceae67bb6eb55c8e024a7ebe5de81",
+            "path": "config/fsr-last-phase.txt"
+          }
+        },
+        {
+          "id": "0b6a446914644827a92b6f3c445b985e3b5a3b8a86db27aee0dbf39867f22e1c.bin",
+          "name": "0b6a446914644827a92b6f3c445b985e3b5a3b8a86db27aee0dbf39867f22e1c.bin",
+          "type": "File",
+          "artifact": {
+            "size": 8548,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shader-cache/0b6a446914644827a92b6f3c445b985e3b5a3b8a86db27aee0dbf39867f22e1c.bin",
+            "MD5": "4b85e48672795bee9f2fd3442c2662bd",
+            "path": "config/fsr-reloaded/shader-cache/0b6a446914644827a92b6f3c445b985e3b5a3b8a86db27aee0dbf39867f22e1c.bin"
+          }
+        },
+        {
+          "id": "18baf564742673a63d27e77f1065fcbf18fa876a5d93400650fc4ff236a8caa5.bin",
+          "name": "18baf564742673a63d27e77f1065fcbf18fa876a5d93400650fc4ff236a8caa5.bin",
+          "type": "File",
+          "artifact": {
+            "size": 14479,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shader-cache/18baf564742673a63d27e77f1065fcbf18fa876a5d93400650fc4ff236a8caa5.bin",
+            "MD5": "f7d9b5761fd460b2bcfb03b6a84aaa50",
+            "path": "config/fsr-reloaded/shader-cache/18baf564742673a63d27e77f1065fcbf18fa876a5d93400650fc4ff236a8caa5.bin"
+          }
+        },
+        {
+          "id": "1d4b339eb4f77b72556ac0a86578c5558f4a9fc702eb03bc648f7e540d0eca5e.bin",
+          "name": "1d4b339eb4f77b72556ac0a86578c5558f4a9fc702eb03bc648f7e540d0eca5e.bin",
+          "type": "File",
+          "artifact": {
+            "size": 8977,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shader-cache/1d4b339eb4f77b72556ac0a86578c5558f4a9fc702eb03bc648f7e540d0eca5e.bin",
+            "MD5": "85a45c368c8a2d56a38726bcc4ccc815",
+            "path": "config/fsr-reloaded/shader-cache/1d4b339eb4f77b72556ac0a86578c5558f4a9fc702eb03bc648f7e540d0eca5e.bin"
+          }
+        },
+        {
+          "id": "2147b0e3048e536e76a4eea3a84227cd63e78fd41f49c6ee62f83b5a23e35903.bin",
+          "name": "2147b0e3048e536e76a4eea3a84227cd63e78fd41f49c6ee62f83b5a23e35903.bin",
+          "type": "File",
+          "artifact": {
+            "size": 12165,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shader-cache/2147b0e3048e536e76a4eea3a84227cd63e78fd41f49c6ee62f83b5a23e35903.bin",
+            "MD5": "a5bd2116b2fd63869cebf1d01457657d",
+            "path": "config/fsr-reloaded/shader-cache/2147b0e3048e536e76a4eea3a84227cd63e78fd41f49c6ee62f83b5a23e35903.bin"
+          }
+        },
+        {
+          "id": "215a3e56ad6871679c068d73bfd3126d41e08efa3b02282bf8bea8c5c4989a52.bin",
+          "name": "215a3e56ad6871679c068d73bfd3126d41e08efa3b02282bf8bea8c5c4989a52.bin",
+          "type": "File",
+          "artifact": {
+            "size": 8211,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shader-cache/215a3e56ad6871679c068d73bfd3126d41e08efa3b02282bf8bea8c5c4989a52.bin",
+            "MD5": "0607ce0c332fe3a73dd297bf7f04c223",
+            "path": "config/fsr-reloaded/shader-cache/215a3e56ad6871679c068d73bfd3126d41e08efa3b02282bf8bea8c5c4989a52.bin"
+          }
+        },
+        {
+          "id": "4f19b6c9bb7d92a8ccdcf58972f013fc4ea80ec2022c61dcc2e6db61cb08840d.bin",
+          "name": "4f19b6c9bb7d92a8ccdcf58972f013fc4ea80ec2022c61dcc2e6db61cb08840d.bin",
+          "type": "File",
+          "artifact": {
+            "size": 21495,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shader-cache/4f19b6c9bb7d92a8ccdcf58972f013fc4ea80ec2022c61dcc2e6db61cb08840d.bin",
+            "MD5": "f3e2c49fe27b4bb31cbc1f0b7a5c0bc5",
+            "path": "config/fsr-reloaded/shader-cache/4f19b6c9bb7d92a8ccdcf58972f013fc4ea80ec2022c61dcc2e6db61cb08840d.bin"
+          }
+        },
+        {
+          "id": "6a5d79c5b3b313da721e5803e2f0ea77f532b1422bd4306d3ba2d7ef16444d0c.bin",
+          "name": "6a5d79c5b3b313da721e5803e2f0ea77f532b1422bd4306d3ba2d7ef16444d0c.bin",
+          "type": "File",
+          "artifact": {
+            "size": 14220,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shader-cache/6a5d79c5b3b313da721e5803e2f0ea77f532b1422bd4306d3ba2d7ef16444d0c.bin",
+            "MD5": "e8dd7e54574be51c1d3ae9c4c82a303c",
+            "path": "config/fsr-reloaded/shader-cache/6a5d79c5b3b313da721e5803e2f0ea77f532b1422bd4306d3ba2d7ef16444d0c.bin"
+          }
+        },
+        {
+          "id": "87d91637f84f473600e8d8f73b7ebf0382b8f53e0a77c995580ac01fbd73d455.bin",
+          "name": "87d91637f84f473600e8d8f73b7ebf0382b8f53e0a77c995580ac01fbd73d455.bin",
+          "type": "File",
+          "artifact": {
+            "size": 5883,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shader-cache/87d91637f84f473600e8d8f73b7ebf0382b8f53e0a77c995580ac01fbd73d455.bin",
+            "MD5": "f71daf4f0dd755bcdf877875b18efafb",
+            "path": "config/fsr-reloaded/shader-cache/87d91637f84f473600e8d8f73b7ebf0382b8f53e0a77c995580ac01fbd73d455.bin"
+          }
+        },
+        {
+          "id": "a5e474412630f531d2c83421eabcfc3a78c1565b0e9a1819bb1cd7a883f4857c.bin",
+          "name": "a5e474412630f531d2c83421eabcfc3a78c1565b0e9a1819bb1cd7a883f4857c.bin",
+          "type": "File",
+          "artifact": {
+            "size": 3694,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shader-cache/a5e474412630f531d2c83421eabcfc3a78c1565b0e9a1819bb1cd7a883f4857c.bin",
+            "MD5": "154dac18601f124752a5562eb76d79c7",
+            "path": "config/fsr-reloaded/shader-cache/a5e474412630f531d2c83421eabcfc3a78c1565b0e9a1819bb1cd7a883f4857c.bin"
+          }
+        },
+        {
+          "id": "b368e45dbd683d755d2418c14dfc52bcc554ca4e3a669e5725fce803995b1f57.bin",
+          "name": "b368e45dbd683d755d2418c14dfc52bcc554ca4e3a669e5725fce803995b1f57.bin",
+          "type": "File",
+          "artifact": {
+            "size": 4475,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shader-cache/b368e45dbd683d755d2418c14dfc52bcc554ca4e3a669e5725fce803995b1f57.bin",
+            "MD5": "4d41f8776c2116ddaae09513d7b0d00a",
+            "path": "config/fsr-reloaded/shader-cache/b368e45dbd683d755d2418c14dfc52bcc554ca4e3a669e5725fce803995b1f57.bin"
+          }
+        },
+        {
+          "id": "c18a045420601c4a12d6c7cb26da1812fd9d567fd023a20c2b4691f5910ec887.bin",
+          "name": "c18a045420601c4a12d6c7cb26da1812fd9d567fd023a20c2b4691f5910ec887.bin",
+          "type": "File",
+          "artifact": {
+            "size": 5733,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shader-cache/c18a045420601c4a12d6c7cb26da1812fd9d567fd023a20c2b4691f5910ec887.bin",
+            "MD5": "87ea6e8c1ad0f1fd7aeaeac67286c91e",
+            "path": "config/fsr-reloaded/shader-cache/c18a045420601c4a12d6c7cb26da1812fd9d567fd023a20c2b4691f5910ec887.bin"
+          }
+        },
+        {
+          "id": "d4cf05f2842aaa3370883dddcac5a046b6aafbb5d7b78ed812ae66a2dc40054d.bin",
+          "name": "d4cf05f2842aaa3370883dddcac5a046b6aafbb5d7b78ed812ae66a2dc40054d.bin",
+          "type": "File",
+          "artifact": {
+            "size": 8813,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shader-cache/d4cf05f2842aaa3370883dddcac5a046b6aafbb5d7b78ed812ae66a2dc40054d.bin",
+            "MD5": "39105723f071ea1b0ccf0baf034064f5",
+            "path": "config/fsr-reloaded/shader-cache/d4cf05f2842aaa3370883dddcac5a046b6aafbb5d7b78ed812ae66a2dc40054d.bin"
+          }
+        },
+        {
+          "id": "f29d9762bb7670eacf29b47816eec4fae0ae24fb916b41e950dac535c58389f5.bin",
+          "name": "f29d9762bb7670eacf29b47816eec4fae0ae24fb916b41e950dac535c58389f5.bin",
+          "type": "File",
+          "artifact": {
+            "size": 37428,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shader-cache/f29d9762bb7670eacf29b47816eec4fae0ae24fb916b41e950dac535c58389f5.bin",
+            "MD5": "49173f9f86cca0c79e73a2d18ee3a9f1",
+            "path": "config/fsr-reloaded/shader-cache/f29d9762bb7670eacf29b47816eec4fae0ae24fb916b41e950dac535c58389f5.bin"
+          }
+        },
+        {
+          "id": "EASU_FRAG.glsl",
+          "name": "EASU_FRAG.glsl",
+          "type": "File",
+          "artifact": {
+            "size": 367,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr1/EASU_FRAG.glsl",
+            "MD5": "6690bf246d9dfa555a6aa97d9097fd50",
+            "path": "config/fsr-reloaded/shaders/fsr1/EASU_FRAG.glsl"
+          }
+        },
+        {
+          "id": "EASU_FRAG.glsl.canon",
+          "name": "EASU_FRAG.glsl.canon",
+          "type": "File",
+          "artifact": {
+            "size": 64,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr1/EASU_FRAG.glsl.canon",
+            "MD5": "f42c068b682b030650302597fefb5a5e",
+            "path": "config/fsr-reloaded/shaders/fsr1/EASU_FRAG.glsl.canon"
+          }
+        },
+        {
+          "id": "EASU_KERNEL.glsl",
+          "name": "EASU_KERNEL.glsl",
+          "type": "File",
+          "artifact": {
+            "size": 4952,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr1/EASU_KERNEL.glsl",
+            "MD5": "6a123e59638c95e8fe9adee7902844e4",
+            "path": "config/fsr-reloaded/shaders/fsr1/EASU_KERNEL.glsl"
+          }
+        },
+        {
+          "id": "EASU_KERNEL.glsl.canon",
+          "name": "EASU_KERNEL.glsl.canon",
+          "type": "File",
+          "artifact": {
+            "size": 64,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr1/EASU_KERNEL.glsl.canon",
+            "MD5": "8ae8b822f559f81fd62ae0c4f6acea2b",
+            "path": "config/fsr-reloaded/shaders/fsr1/EASU_KERNEL.glsl.canon"
+          }
+        },
+        {
+          "id": "RCAS_CS.glsl",
+          "name": "RCAS_CS.glsl",
+          "type": "File",
+          "artifact": {
+            "size": 1513,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr1/RCAS_CS.glsl",
+            "MD5": "c51f0ff04a9beba4b5212d6e3a0f9358",
+            "path": "config/fsr-reloaded/shaders/fsr1/RCAS_CS.glsl"
+          }
+        },
+        {
+          "id": "RCAS_CS.glsl.canon",
+          "name": "RCAS_CS.glsl.canon",
+          "type": "File",
+          "artifact": {
+            "size": 64,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr1/RCAS_CS.glsl.canon",
+            "MD5": "d599db924fca84cc1b4bc003a5d2544b",
+            "path": "config/fsr-reloaded/shaders/fsr1/RCAS_CS.glsl.canon"
+          }
+        },
+        {
+          "id": "RCAS_KERNEL.glsl",
+          "name": "RCAS_KERNEL.glsl",
+          "type": "File",
+          "artifact": {
+            "size": 1470,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr1/RCAS_KERNEL.glsl",
+            "MD5": "cb63059574f467b0b426322538d34a98",
+            "path": "config/fsr-reloaded/shaders/fsr1/RCAS_KERNEL.glsl"
+          }
+        },
+        {
+          "id": "RCAS_KERNEL.glsl.canon",
+          "name": "RCAS_KERNEL.glsl.canon",
+          "type": "File",
+          "artifact": {
+            "size": 64,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr1/RCAS_KERNEL.glsl.canon",
+            "MD5": "3d4294dff3eb715a11f31fd48bbdfc82",
+            "path": "config/fsr-reloaded/shaders/fsr1/RCAS_KERNEL.glsl.canon"
+          }
+        },
+        {
+          "id": "ACCUMULATE_CS.glsl",
+          "name": "ACCUMULATE_CS.glsl",
+          "type": "File",
+          "artifact": {
+            "size": 33500,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/ACCUMULATE_CS.glsl",
+            "MD5": "1bda4393d99a0f4d59fdec6f60975e51",
+            "path": "config/fsr-reloaded/shaders/fsr3/ACCUMULATE_CS.glsl"
+          }
+        },
+        {
+          "id": "ACCUMULATE_CS.glsl.canon",
+          "name": "ACCUMULATE_CS.glsl.canon",
+          "type": "File",
+          "artifact": {
+            "size": 64,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/ACCUMULATE_CS.glsl.canon",
+            "MD5": "bed87e0371edc60d455d2cb7c2010edc",
+            "path": "config/fsr-reloaded/shaders/fsr3/ACCUMULATE_CS.glsl.canon"
+          }
+        },
+        {
+          "id": "DEPTH_CLIP_CS.glsl",
+          "name": "DEPTH_CLIP_CS.glsl",
+          "type": "File",
+          "artifact": {
+            "size": 11219,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/DEPTH_CLIP_CS.glsl",
+            "MD5": "99e87b4f3f1f9d7ea66b6a5e3cd6c6b9",
+            "path": "config/fsr-reloaded/shaders/fsr3/DEPTH_CLIP_CS.glsl"
+          }
+        },
+        {
+          "id": "DEPTH_CLIP_CS.glsl.canon",
+          "name": "DEPTH_CLIP_CS.glsl.canon",
+          "type": "File",
+          "artifact": {
+            "size": 64,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/DEPTH_CLIP_CS.glsl.canon",
+            "MD5": "a13e1806419df28c137c4603e2875ea7",
+            "path": "config/fsr-reloaded/shaders/fsr3/DEPTH_CLIP_CS.glsl.canon"
+          }
+        },
+        {
+          "id": "FG_DENOISE_CS.glsl",
+          "name": "FG_DENOISE_CS.glsl",
+          "type": "File",
+          "artifact": {
+            "size": 1276,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/FG_DENOISE_CS.glsl",
+            "MD5": "b42c8fad6ab4bf6a1fa6763e99cd248a",
+            "path": "config/fsr-reloaded/shaders/fsr3/FG_DENOISE_CS.glsl"
+          }
+        },
+        {
+          "id": "FG_DENOISE_CS.glsl.canon",
+          "name": "FG_DENOISE_CS.glsl.canon",
+          "type": "File",
+          "artifact": {
+            "size": 64,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/FG_DENOISE_CS.glsl.canon",
+            "MD5": "85cb54f4f51bb366a22e6bf5e6ad81e2",
+            "path": "config/fsr-reloaded/shaders/fsr3/FG_DENOISE_CS.glsl.canon"
+          }
+        },
+        {
+          "id": "FG_DISOCCLUSION_MASK_CS.glsl",
+          "name": "FG_DISOCCLUSION_MASK_CS.glsl",
+          "type": "File",
+          "artifact": {
+            "size": 7875,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/FG_DISOCCLUSION_MASK_CS.glsl",
+            "MD5": "2753c0d39995dde75089b4aa5f843f0a",
+            "path": "config/fsr-reloaded/shaders/fsr3/FG_DISOCCLUSION_MASK_CS.glsl"
+          }
+        },
+        {
+          "id": "FG_DISOCCLUSION_MASK_CS.glsl.canon",
+          "name": "FG_DISOCCLUSION_MASK_CS.glsl.canon",
+          "type": "File",
+          "artifact": {
+            "size": 64,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/FG_DISOCCLUSION_MASK_CS.glsl.canon",
+            "MD5": "7523e2163a25ba5191cb9daa671c2adc",
+            "path": "config/fsr-reloaded/shaders/fsr3/FG_DISOCCLUSION_MASK_CS.glsl.canon"
+          }
+        },
+        {
+          "id": "FG_GAME_MV_FIELD_CS.glsl",
+          "name": "FG_GAME_MV_FIELD_CS.glsl",
+          "type": "File",
+          "artifact": {
+            "size": 6324,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/FG_GAME_MV_FIELD_CS.glsl",
+            "MD5": "4d6af2c900648acba4f24e2f513960b6",
+            "path": "config/fsr-reloaded/shaders/fsr3/FG_GAME_MV_FIELD_CS.glsl"
+          }
+        },
+        {
+          "id": "FG_GAME_MV_FIELD_CS.glsl.canon",
+          "name": "FG_GAME_MV_FIELD_CS.glsl.canon",
+          "type": "File",
+          "artifact": {
+            "size": 64,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/FG_GAME_MV_FIELD_CS.glsl.canon",
+            "MD5": "76bdcaebd07cc405e4fab063d7f93b1f",
+            "path": "config/fsr-reloaded/shaders/fsr3/FG_GAME_MV_FIELD_CS.glsl.canon"
+          }
+        },
+        {
+          "id": "FG_INTERPOLATION_CS.glsl",
+          "name": "FG_INTERPOLATION_CS.glsl",
+          "type": "File",
+          "artifact": {
+            "size": 8636,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/FG_INTERPOLATION_CS.glsl",
+            "MD5": "39be8193a97e5e51c69fa7a4d057ad7f",
+            "path": "config/fsr-reloaded/shaders/fsr3/FG_INTERPOLATION_CS.glsl"
+          }
+        },
+        {
+          "id": "FG_INTERPOLATION_CS.glsl.canon",
+          "name": "FG_INTERPOLATION_CS.glsl.canon",
+          "type": "File",
+          "artifact": {
+            "size": 64,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/FG_INTERPOLATION_CS.glsl.canon",
+            "MD5": "2f938fee81c21678cb735af0317205d4",
+            "path": "config/fsr-reloaded/shaders/fsr3/FG_INTERPOLATION_CS.glsl.canon"
+          }
+        },
+        {
+          "id": "FG_UI_COMPOSITION_CS.glsl",
+          "name": "FG_UI_COMPOSITION_CS.glsl",
+          "type": "File",
+          "artifact": {
+            "size": 1741,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/FG_UI_COMPOSITION_CS.glsl",
+            "MD5": "124e2a0c6dedec24380be8bb43a07d0b",
+            "path": "config/fsr-reloaded/shaders/fsr3/FG_UI_COMPOSITION_CS.glsl"
+          }
+        },
+        {
+          "id": "FG_UI_COMPOSITION_CS.glsl.canon",
+          "name": "FG_UI_COMPOSITION_CS.glsl.canon",
+          "type": "File",
+          "artifact": {
+            "size": 64,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/FG_UI_COMPOSITION_CS.glsl.canon",
+            "MD5": "4ba70e59c3c4c259c4206902298d1e76",
+            "path": "config/fsr-reloaded/shaders/fsr3/FG_UI_COMPOSITION_CS.glsl.canon"
+          }
+        },
+        {
+          "id": "LOCK_CS.glsl",
+          "name": "LOCK_CS.glsl",
+          "type": "File",
+          "artifact": {
+            "size": 2453,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/LOCK_CS.glsl",
+            "MD5": "7f76d388c726fe2b3c8f233f57663c26",
+            "path": "config/fsr-reloaded/shaders/fsr3/LOCK_CS.glsl"
+          }
+        },
+        {
+          "id": "LOCK_CS.glsl.canon",
+          "name": "LOCK_CS.glsl.canon",
+          "type": "File",
+          "artifact": {
+            "size": 64,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/LOCK_CS.glsl.canon",
+            "MD5": "5c4e7f5e8a57d0286771b8b05304429c",
+            "path": "config/fsr-reloaded/shaders/fsr3/LOCK_CS.glsl.canon"
+          }
+        },
+        {
+          "id": "MV_GEN_CS.glsl",
+          "name": "MV_GEN_CS.glsl",
+          "type": "File",
+          "artifact": {
+            "size": 2298,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/MV_GEN_CS.glsl",
+            "MD5": "4209f03691a6ceda5849415e734af3cb",
+            "path": "config/fsr-reloaded/shaders/fsr3/MV_GEN_CS.glsl"
+          }
+        },
+        {
+          "id": "MV_GEN_CS.glsl.canon",
+          "name": "MV_GEN_CS.glsl.canon",
+          "type": "File",
+          "artifact": {
+            "size": 64,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/MV_GEN_CS.glsl.canon",
+            "MD5": "c4edd7d243fe3865190104f1b2cf95ad",
+            "path": "config/fsr-reloaded/shaders/fsr3/MV_GEN_CS.glsl.canon"
+          }
+        },
+        {
+          "id": "RCAS_CS.glsl",
+          "name": "RCAS_CS.glsl",
+          "type": "File",
+          "artifact": {
+            "size": 4399,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/RCAS_CS.glsl",
+            "MD5": "d91efa5d3a0838af13ba35cd4b697606",
+            "path": "config/fsr-reloaded/shaders/fsr3/RCAS_CS.glsl"
+          }
+        },
+        {
+          "id": "RCAS_CS.glsl.canon",
+          "name": "RCAS_CS.glsl.canon",
+          "type": "File",
+          "artifact": {
+            "size": 64,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/RCAS_CS.glsl.canon",
+            "MD5": "f0b49b85fbba84c76f96476680342ecd",
+            "path": "config/fsr-reloaded/shaders/fsr3/RCAS_CS.glsl.canon"
+          }
+        },
+        {
+          "id": "RECONSTRUCT_CS.glsl",
+          "name": "RECONSTRUCT_CS.glsl",
+          "type": "File",
+          "artifact": {
+            "size": 3441,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/RECONSTRUCT_CS.glsl",
+            "MD5": "9421b14b21e0d84a25f15f9da2e1257f",
+            "path": "config/fsr-reloaded/shaders/fsr3/RECONSTRUCT_CS.glsl"
+          }
+        },
+        {
+          "id": "RECONSTRUCT_CS.glsl.canon",
+          "name": "RECONSTRUCT_CS.glsl.canon",
+          "type": "File",
+          "artifact": {
+            "size": 64,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/RECONSTRUCT_CS.glsl.canon",
+            "MD5": "946e309e453b3756cad3f9edbf08b12c",
+            "path": "config/fsr-reloaded/shaders/fsr3/RECONSTRUCT_CS.glsl.canon"
+          }
+        },
+        {
+          "id": "SHADING_CHANGE_CS.glsl",
+          "name": "SHADING_CHANGE_CS.glsl",
+          "type": "File",
+          "artifact": {
+            "size": 3185,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/SHADING_CHANGE_CS.glsl",
+            "MD5": "8855808746cadd3d22100a5c00a0fc37",
+            "path": "config/fsr-reloaded/shaders/fsr3/SHADING_CHANGE_CS.glsl"
+          }
+        },
+        {
+          "id": "SHADING_CHANGE_CS.glsl.canon",
+          "name": "SHADING_CHANGE_CS.glsl.canon",
+          "type": "File",
+          "artifact": {
+            "size": 64,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded/shaders/fsr3/SHADING_CHANGE_CS.glsl.canon",
+            "MD5": "29ae74a7da1676abe24ebb1a4d647c07",
+            "path": "config/fsr-reloaded/shaders/fsr3/SHADING_CHANGE_CS.glsl.canon"
+          }
+        },
+        {
+          "id": "fsr-reloaded.json",
+          "name": "fsr-reloaded.json",
+          "type": "File",
+          "artifact": {
+            "size": 560,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/fsr-reloaded.json",
+            "MD5": "1bf63c7f65916d3588778a64460bcff9",
+            "path": "config/fsr-reloaded.json"
+          }
+        },
+        {
           "id": "immediatelyfast.json",
           "name": "immediatelyfast.json",
           "type": "File",
@@ -1964,13 +2482,24 @@
           }
         },
         {
+          "id": "immersivevfx-client-1.toml.bak",
+          "name": "immersivevfx-client-1.toml.bak",
+          "type": "File",
+          "artifact": {
+            "size": 10708,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/immersivevfx-client-1.toml.bak",
+            "MD5": "964549dd9f3e98ba6afd3f6d2b3c7e1f",
+            "path": "config/immersivevfx-client-1.toml.bak"
+          }
+        },
+        {
           "id": "immersivevfx-client.toml",
           "name": "immersivevfx-client.toml",
           "type": "File",
           "artifact": {
-            "size": 10709,
+            "size": 10744,
             "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/immersivevfx-client.toml",
-            "MD5": "cefd6654bfe9bd0c0724d310a2513429",
+            "MD5": "b09709eb940fdcdbcbb074f639c5bbc1",
             "path": "config/immersivevfx-client.toml"
           }
         },
@@ -1983,6 +2512,17 @@
             "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/iris-excluded.json",
             "MD5": "670592b1394f12ab96d8432f14ac8dd9",
             "path": "config/iris-excluded.json"
+          }
+        },
+        {
+          "id": "iris.properties",
+          "name": "iris.properties",
+          "type": "File",
+          "artifact": {
+            "size": 310,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/iris.properties",
+            "MD5": "4318a438681e5bd821a3b3baebf263b7",
+            "path": "config/iris.properties"
           }
         },
         {
@@ -2118,6 +2658,17 @@
           }
         },
         {
+          "id": "lambdabettergrass.toml",
+          "name": "lambdabettergrass.toml",
+          "type": "File",
+          "artifact": {
+            "size": 301,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/lambdabettergrass.toml",
+            "MD5": "2614d4c7aa9dae9ef719b6be791c4f1f",
+            "path": "config/lambdabettergrass.toml"
+          }
+        },
+        {
           "id": "lambdynlights.toml",
           "name": "lambdynlights.toml",
           "type": "File",
@@ -2159,6 +2710,17 @@
             "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/lithostitched.json",
             "MD5": "b3a2c09941f0e038abb32c2ca245b1de",
             "path": "config/lithostitched.json"
+          }
+        },
+        {
+          "id": "mcfsr.json",
+          "name": "mcfsr.json",
+          "type": "File",
+          "artifact": {
+            "size": 127,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/mcfsr.json",
+            "MD5": "9380094fa9d1703bda7557ddcde4a491",
+            "path": "config/mcfsr.json"
           }
         },
         {
@@ -2514,6 +3076,17 @@
           }
         },
         {
+          "id": "iris.properties",
+          "name": "iris.properties",
+          "type": "File",
+          "artifact": {
+            "size": 73,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/modpack_defaults/config/iris.properties",
+            "MD5": "e9f646bca48bee15f27cb25cda3915d9",
+            "path": "config/modpack_defaults/config/iris.properties"
+          }
+        },
+        {
           "id": "isxander-main-menu-credits.json",
           "name": "isxander-main-menu-credits.json",
           "type": "File",
@@ -2749,9 +3322,9 @@
           "name": "punchy_config.json",
           "type": "File",
           "artifact": {
-            "size": 1354,
+            "size": 1411,
             "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/punchy/punchy_config.json",
-            "MD5": "21cdf9f12a259722ecdafa5701eed286",
+            "MD5": "5c075a37fb243b958674076fd627d5f4",
             "path": "config/punchy/punchy_config.json"
           }
         },
@@ -2760,9 +3333,9 @@
           "name": "triggerable-keybindings.json",
           "type": "File",
           "artifact": {
-            "size": 114,
+            "size": 101,
             "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/punchy/triggerable-keybindings.json",
-            "MD5": "d940e842b5d84441cad36544b84a564b",
+            "MD5": "a626d10d16fc9c3755442a735b7fd508",
             "path": "config/punchy/triggerable-keybindings.json"
           }
         },
@@ -2786,6 +3359,17 @@
             "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/punchy_moves/tutorial_seen_v1",
             "MD5": "d749b99237cf8fca85c08948723cd9d0",
             "path": "config/punchy_moves/tutorial_seen_v1"
+          }
+        },
+        {
+          "id": "punchy_sdl_keys.txt",
+          "name": "punchy_sdl_keys.txt",
+          "type": "File",
+          "artifact": {
+            "size": 121,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/punchy_sdl_keys.txt",
+            "MD5": "1c407c70d8531f986684eced8b4c2b4e",
+            "path": "config/punchy_sdl_keys.txt"
           }
         },
         {
@@ -2830,6 +3414,17 @@
             "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/rrls.toml",
             "MD5": "d5fc0b0d90ed9ea83a7715097fab44e3",
             "path": "config/rrls.toml"
+          }
+        },
+        {
+          "id": "seedgen.json",
+          "name": "seedgen.json",
+          "type": "File",
+          "artifact": {
+            "size": 332,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/seedgen.json",
+            "MD5": "ce6f33cf8715345cbb526507a2296330",
+            "path": "config/seedgen.json"
           }
         },
         {
@@ -2894,7 +3489,7 @@
           "artifact": {
             "size": 4700,
             "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/snow_piles.dat",
-            "MD5": "8a91fd9e4530bf0286ff37b2787529db",
+            "MD5": "545ab694c839f35305614e3b88e1dd90",
             "path": "config/snow_piles.dat"
           }
         },
@@ -2947,9 +3542,9 @@
           "name": "sodium-options.json",
           "type": "File",
           "artifact": {
-            "size": 742,
+            "size": 781,
             "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/sodium-options.json",
-            "MD5": "b8471c8832d0f46296027621972addfe",
+            "MD5": "fcfffbf86067069b7ec0d1e437ce70b3",
             "path": "config/sodium-options.json"
           }
         },
@@ -3050,6 +3645,17 @@
             "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/trender.json",
             "MD5": "c449ad0a8d190858ec253ed1bc75e05d",
             "path": "config/trender.json"
+          }
+        },
+        {
+          "id": "vframegen.properties",
+          "name": "vframegen.properties",
+          "type": "File",
+          "artifact": {
+            "size": 8247,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/config/vframegen.properties",
+            "MD5": "0d4a392f6d5e0ab926def9cb8358c314",
+            "path": "config/vframegen.properties"
           }
         },
         {
@@ -3361,6 +3967,17 @@
           }
         },
         {
+          "id": "Christmas Pack - V.2.0 - jannik6879.zip",
+          "name": "Christmas Pack - V.2.0 - jannik6879.zip",
+          "type": "File",
+          "artifact": {
+            "size": 2180344,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/resourcepacks/Christmas%20Pack%20-%20V.2.0%20-%20jannik6879.zip",
+            "MD5": "0ede66aecb2a2ae99dc3992d8831a5ce",
+            "path": "resourcepacks/Christmas Pack - V.2.0 - jannik6879.zip"
+          }
+        },
+        {
           "id": "Cub3D 26.3-1.19.1.zip",
           "name": "Cub3D 26.3-1.19.1.zip",
           "type": "File",
@@ -3471,6 +4088,39 @@
           }
         },
         {
+          "id": "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+          "name": "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+          "type": "File",
+          "artifact": {
+            "size": 1791406,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+            "MD5": "73eac5d017a268ea8175c2025c2863ad",
+            "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip"
+          }
+        },
+        {
+          "id": "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip.txt",
+          "name": "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip.txt",
+          "type": "File",
+          "artifact": {
+            "size": 104,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip.txt",
+            "MD5": "863198e2f0bcf4fc5fee067c0bf8b1a9",
+            "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip.txt"
+          }
+        },
+        {
+          "id": "BSL_v10.1.8.zip.txt",
+          "name": "BSL_v10.1.8.zip.txt",
+          "type": "File",
+          "artifact": {
+            "size": 59,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/shaderpacks/BSL_v10.1.8.zip.txt",
+            "MD5": "cab34053b5488fdad72f4e521d89cee3",
+            "path": "shaderpacks/BSL_v10.1.8.zip.txt"
+          }
+        },
+        {
           "id": "ComplementaryUnbound_r5.10.zip",
           "name": "ComplementaryUnbound_r5.10.zip",
           "type": "File",
@@ -3479,6 +4129,116 @@
             "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/shaderpacks/ComplementaryUnbound_r5.10.zip",
             "MD5": "ab987ef018ca5bb5cf096bd6d09a5e06",
             "path": "shaderpacks/ComplementaryUnbound_r5.10.zip"
+          }
+        },
+        {
+          "id": "ComplementaryUnbound_r5.10.zip.txt",
+          "name": "ComplementaryUnbound_r5.10.zip.txt",
+          "type": "File",
+          "artifact": {
+            "size": 648,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/shaderpacks/ComplementaryUnbound_r5.10.zip.txt",
+            "MD5": "38ac76553c8348ef67d3d437f90a1c37",
+            "path": "shaderpacks/ComplementaryUnbound_r5.10.zip.txt"
+          }
+        },
+        {
+          "id": "ComplementaryUnbound_r5.10_ReczU.zip.txt",
+          "name": "ComplementaryUnbound_r5.10_ReczU.zip.txt",
+          "type": "File",
+          "artifact": {
+            "size": 853,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/shaderpacks/ComplementaryUnbound_r5.10_ReczU.zip.txt",
+            "MD5": "2b7852649e9be7a0b319c8a6b8842e73",
+            "path": "shaderpacks/ComplementaryUnbound_r5.10_ReczU.zip.txt"
+          }
+        },
+        {
+          "id": "Eclipse-Shaders-2.1.0.zip",
+          "name": "Eclipse-Shaders-2.1.0.zip",
+          "type": "File",
+          "artifact": {
+            "size": 176509,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/shaderpacks/Eclipse-Shaders-2.1.0.zip",
+            "MD5": "ff1b625d62d7df46270374fd47ca1839",
+            "path": "shaderpacks/Eclipse-Shaders-2.1.0.zip"
+          }
+        },
+        {
+          "id": "Eclipse-Shaders-2.1.0.zip.txt",
+          "name": "Eclipse-Shaders-2.1.0.zip.txt",
+          "type": "File",
+          "artifact": {
+            "size": 44,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/shaderpacks/Eclipse-Shaders-2.1.0.zip.txt",
+            "MD5": "af7af479b65a8f5165a3dfd6ff7c4e32",
+            "path": "shaderpacks/Eclipse-Shaders-2.1.0.zip.txt"
+          }
+        },
+        {
+          "id": "MakeUp-UltraFast-9.6a.zip.txt",
+          "name": "MakeUp-UltraFast-9.6a.zip.txt",
+          "type": "File",
+          "artifact": {
+            "size": 78,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/shaderpacks/MakeUp-UltraFast-9.6a.zip.txt",
+            "MD5": "f021dde76fd35c9f29ccc172abb3ff27",
+            "path": "shaderpacks/MakeUp-UltraFast-9.6a.zip.txt"
+          }
+        },
+        {
+          "id": "photon_v1.4.zip.txt",
+          "name": "photon_v1.4.zip.txt",
+          "type": "File",
+          "artifact": {
+            "size": 270,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/shaderpacks/photon_v1.4.zip.txt",
+            "MD5": "83790d27adb5545b83f0ec725e3910f7",
+            "path": "shaderpacks/photon_v1.4.zip.txt"
+          }
+        },
+        {
+          "id": "Spooklementary_v2.0.4.zip",
+          "name": "Spooklementary_v2.0.4.zip",
+          "type": "File",
+          "artifact": {
+            "size": 558206,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/shaderpacks/Spooklementary_v2.0.4.zip",
+            "MD5": "43e1f181fc71dfbfa5cc4ed87641cc64",
+            "path": "shaderpacks/Spooklementary_v2.0.4.zip"
+          }
+        },
+        {
+          "id": "Spooklementary_v2.0.4.zip.txt",
+          "name": "Spooklementary_v2.0.4.zip.txt",
+          "type": "File",
+          "artifact": {
+            "size": 607,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/shaderpacks/Spooklementary_v2.0.4.zip.txt",
+            "MD5": "96b507aba2a9ca37181db29b74fad1ab",
+            "path": "shaderpacks/Spooklementary_v2.0.4.zip.txt"
+          }
+        },
+        {
+          "id": "Spooklementary_v2.0.4_ReczU.zip.txt",
+          "name": "Spooklementary_v2.0.4_ReczU.zip.txt",
+          "type": "File",
+          "artifact": {
+            "size": 585,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/shaderpacks/Spooklementary_v2.0.4_ReczU.zip.txt",
+            "MD5": "fbe093c7b11c21ff46edf104d465d6f8",
+            "path": "shaderpacks/Spooklementary_v2.0.4_ReczU.zip.txt"
+          }
+        },
+        {
+          "id": "§1§lBetter§f§lVoxels v1.8.zip.txt",
+          "name": "§1§lBetter§f§lVoxels v1.8.zip.txt",
+          "type": "File",
+          "artifact": {
+            "size": 643,
+            "url": "https://github.com/REALReczU/servers/FarLandsModpack-26.3/files/shaderpacks/%C2%A71%C2%A7lBetter%C2%A7f%C2%A7lVoxels%20v1.8.zip.txt",
+            "MD5": "0a2fb8139fba936dc4678a14b93a2da8",
+            "path": "shaderpacks/§1§lBetter§f§lVoxels v1.8.zip.txt"
           }
         }
       ]

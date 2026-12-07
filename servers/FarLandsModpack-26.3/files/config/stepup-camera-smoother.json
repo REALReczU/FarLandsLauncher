@@ -1,0 +1,10 @@
+{
+  "config_version": 1,
+  "enabled": true,
+  "recovery_duration_ms": 180,
+  "easing": "smootherstep",
+  "smoothing_strength": 1.5,
+  "maximum_camera_lag": 2.5,
+  "smooth_third_person": false,
+  "debug_logging": false
+}

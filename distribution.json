@@ -1716,9 +1716,9 @@
           "name": "options.txt",
           "type": "File",
           "artifact": {
-            "size": 5296,
+            "size": 5295,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/config/fancymenu/options.txt",
-            "MD5": "b2b6981271e7e8dc0987fdfd2ebcc6d8",
+            "MD5": "6fc1a22b7bad0f7a530137309f7cee6e",
             "path": "config/fancymenu/options.txt"
           }
         },

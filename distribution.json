@@ -1716,9 +1716,9 @@
           "name": "options.txt",
           "type": "File",
           "artifact": {
-            "size": 5297,
+            "size": 5296,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/config/fancymenu/options.txt",
-            "MD5": "6f717d41f7f16c007d5336d2dee61799",
+            "MD5": "babcff2fa7dc44cf9e1c24f2d366e7ae",
             "path": "config/fancymenu/options.txt"
           }
         },
@@ -3645,17 +3645,6 @@
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/config/trender.json",
             "MD5": "c449ad0a8d190858ec253ed1bc75e05d",
             "path": "config/trender.json"
-          }
-        },
-        {
-          "id": "vframegen.properties",
-          "name": "vframegen.properties",
-          "type": "File",
-          "artifact": {
-            "size": 8247,
-            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/config/vframegen.properties",
-            "MD5": "0d4a392f6d5e0ab926def9cb8358c314",
-            "path": "config/vframegen.properties"
           }
         },
         {

@@ -3256,9 +3256,9 @@
           "name": "options.txt",
           "type": "File",
           "artifact": {
-            "size": 1010,
+            "size": 1043,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/config/modpack_defaults/options.txt",
-            "MD5": "945c4829c7fbf2f7234412befc7fe2cf",
+            "MD5": "4bb37e0d342dc287c53a27b6c7f72a23",
             "path": "config/modpack_defaults/options.txt"
           }
         },

@@ -12,7 +12,7 @@
       "name": "FarLandsModpack",
       "description": "FarLandsModpack",
       "icon": "https://github.com/REALReczU/FarLandsLauncher/blob/main/icon.png",
-      "version": "1.1.0",
+      "version": "1.0.0",
       "address": "localhost:25565",
       "minecraftVersion": "26.3",
       "mainServer": true,
@@ -1630,7 +1630,7 @@
           "artifact": {
             "size": 25033,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/config/fancymenu/customization/drippy_loading_overlay_layout.txt",
-            "MD5": "ec0bdd40e732f2e1bbeafcb4e86dec62",
+            "MD5": "c0d2af5eb960cac27d1485c6fbc5ee9d",
             "path": "config/fancymenu/customization/drippy_loading_overlay_layout.txt"
           }
         },
@@ -1641,7 +1641,7 @@
           "artifact": {
             "size": 64224,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/config/fancymenu/customization/options_screen_layout.txt",
-            "MD5": "98ee2f81aee5acf18f3ef4a2f5feeed3",
+            "MD5": "39d70449c8a19af794080e27efad32c6",
             "path": "config/fancymenu/customization/options_screen_layout.txt"
           }
         },
@@ -1650,9 +1650,9 @@
           "name": "pause_screen_layout.txt",
           "type": "File",
           "artifact": {
-            "size": 61033,
+            "size": 64131,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/config/fancymenu/customization/pause_screen_layout.txt",
-            "MD5": "a93f3578f75eb3881495e2ba1eef8007",
+            "MD5": "a7ae2b5f717a0c29da6744153fe899eb",
             "path": "config/fancymenu/customization/pause_screen_layout.txt"
           }
         },
@@ -1661,9 +1661,9 @@
           "name": "title_screen_layout.txt",
           "type": "File",
           "artifact": {
-            "size": 63165,
+            "size": 66255,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/config/fancymenu/customization/title_screen_layout.txt",
-            "MD5": "41a908414819005d3a91a105c2be6495",
+            "MD5": "79f26a3fda7cd2540358e5e3dce728f0",
             "path": "config/fancymenu/customization/title_screen_layout.txt"
           }
         },
@@ -1674,7 +1674,7 @@
           "artifact": {
             "size": 17278,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/config/fancymenu/customization/universal_layout.txt",
-            "MD5": "91011738e51b33e371173681b5aa1dcd",
+            "MD5": "7189114f36daf5761b89eb3199b9287b",
             "path": "config/fancymenu/customization/universal_layout.txt"
           }
         },

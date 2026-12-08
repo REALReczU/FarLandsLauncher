@@ -1,7 +1,7 @@
 {
   "$schema": "file:///F:/NebulaData/schemas/ServerMetaSchema.schema.json",
   "meta": {
-    "version": "1.1.0",
+    "version": "1.0.0",
     "name": "FarLandsModpack",
     "description": "FarLandsModpack",
     "icon": "https://github.com/REALReczU/FarLandsLauncher/blob/main/icon.png",

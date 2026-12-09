@@ -3505,17 +3505,6 @@
           }
         },
         {
-          "id": "FA-All_Extensions-v1.10.1.zip",
-          "name": "FA-All_Extensions-v1.10.1.zip",
-          "type": "File",
-          "artifact": {
-            "size": 513021,
-            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/resourcepacks/FA-All_Extensions-v1.10.1.zip",
-            "MD5": "a34cfc59313bff26261b0b0066454139",
-            "path": "resourcepacks/FA-All_Extensions-v1.10.1.zip"
-          }
-        },
-        {
           "id": "Fluid-Foolish-1.0.1.zip",
           "name": "Fluid-Foolish-1.0.1.zip",
           "type": "File",

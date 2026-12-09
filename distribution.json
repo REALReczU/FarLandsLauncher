@@ -1650,9 +1650,9 @@
           "name": "options_screen_layout.txt",
           "type": "File",
           "artifact": {
-            "size": 64224,
+            "size": 64170,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/config/fancymenu/customization/options_screen_layout.txt",
-            "MD5": "39d70449c8a19af794080e27efad32c6",
+            "MD5": "292dd15f88d8dbea28e0dbd3a609a318",
             "path": "config/fancymenu/customization/options_screen_layout.txt"
           }
         },

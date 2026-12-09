@@ -11,7 +11,7 @@
       "id": "FarLandsModpack-26.3",
       "name": "FarLandsModpack",
       "description": "FarLandsModpack",
-      "icon": "https://github.com/REALReczU/FarLandsLauncher/blob/main/icon.png",
+      "icon": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/logo.png",
       "version": "1.0.0",
       "address": "localhost:25565",
       "minecraftVersion": "26.3",

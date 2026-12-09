@@ -4,7 +4,7 @@
     "version": "1.0.0",
     "name": "FarLandsModpack",
     "description": "FarLandsModpack",
-    "icon": "https://github.com/REALReczU/FarLandsLauncher/blob/main/icon.png",
+    "icon": "logo.png",
     "address": "localhost:25565",
     "mainServer": true,
     "autoconnect": true,

@@ -682,13 +682,13 @@
           }
         },
         {
-          "id": "punchymoves:punchy_moves:1.0.9-b@jar",
+          "id": "punchymoves:punchy_moves:1.1@jar",
           "name": "Punchy Moves",
           "type": "FabricMod",
           "artifact": {
-            "size": 1879880,
-            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/punchy-moves-1.0.9b-fabric-26.3.jar",
-            "MD5": "3e11e6ef7d2dfe036910a5407b6919b1"
+            "size": 1879877,
+            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/punchy-moves-1.1-fabric-26.3.jar",
+            "MD5": "54b2ed1604783c76d920949c16099a0b"
           }
         },
         {

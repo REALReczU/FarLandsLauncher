@@ -39,9 +39,6 @@ net.minecraft.client.gui.screens.options.MouseSettingsScreen {
 net.minecraft.client.gui.screens.options.controls.KeyBindsScreen {
 }
 
-dev.isxander.controlify.gui.screen.ControlifySettingsScreen {
-}
-
 net.minecraft.client.gui.screens.options.LanguageSelectScreen {
 }
 
@@ -100,5 +97,8 @@ net.minecraft.client.gui.screens.ConnectScreen {
 }
 
 net.minecraft.client.gui.screens.DisconnectedScreen {
+}
+
+org.betterLostItems.salts_anti_aliasing.client.gui.AntiAliasingConfigScreen {
 }
 

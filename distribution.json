@@ -13,7 +13,7 @@
       "description": "FarLandsModpack",
       "icon": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/logo.png",
       "version": "1.0.0",
-      "address": "localhost:25565",
+      "address": "farlands.datho.st",
       "minecraftVersion": "26.3",
       "mainServer": true,
       "autoconnect": true,
@@ -1672,9 +1672,9 @@
           "name": "title_screen_layout.txt",
           "type": "File",
           "artifact": {
-            "size": 66255,
+            "size": 66257,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/config/fancymenu/customization/title_screen_layout.txt",
-            "MD5": "fe3c30b07beff5acdd36f71f384c7c78",
+            "MD5": "1d37af87066deaa4b9a41d850a5e0c5b",
             "path": "config/fancymenu/customization/title_screen_layout.txt"
           }
         },

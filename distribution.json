@@ -176,6 +176,16 @@
           }
         },
         {
+          "id": "pl.slogerski.changeyourskin:change_your_skin:1.0.0@jar",
+          "name": "Change Your Skin",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 89333,
+            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/change-your-skin-mc26.3-fabric-1.0.0.jar",
+            "MD5": "2aa87a7c23642c62e641c31fdd537b23"
+          }
+        },
+        {
           "id": "com.thepoupybuters:christmasmusicdiscs:2.0.0@jar",
           "name": "Christmas Music Discs",
           "type": "FabricMod",

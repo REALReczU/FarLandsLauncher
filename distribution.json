@@ -1672,9 +1672,9 @@
           "name": "title_screen_layout.txt",
           "type": "File",
           "artifact": {
-            "size": 66257,
+            "size": 69175,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/config/fancymenu/customization/title_screen_layout.txt",
-            "MD5": "1d37af87066deaa4b9a41d850a5e0c5b",
+            "MD5": "2581ea6126ef76f9665bfa4d43e60b4c",
             "path": "config/fancymenu/customization/title_screen_layout.txt"
           }
         },
@@ -1727,9 +1727,9 @@
           "name": "options.txt",
           "type": "File",
           "artifact": {
-            "size": 5295,
+            "size": 5242,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/files/config/fancymenu/options.txt",
-            "MD5": "6fc1a22b7bad0f7a530137309f7cee6e",
+            "MD5": "1db1a073f9d0469bd4c1cb30d5c549a4",
             "path": "config/fancymenu/options.txt"
           }
         },

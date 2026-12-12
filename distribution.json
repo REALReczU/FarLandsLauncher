@@ -136,6 +136,16 @@
           }
         },
         {
+          "id": "com.backpacksog.loader:backpacksog:1.4.0@jar",
+          "name": "Backpacks OG",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 152023,
+            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/backpacksog-fabric-26.3-1.4.0.jar",
+            "MD5": "59a21420872de2db70196708c63dee33"
+          }
+        },
+        {
           "id": "betterblockentities:betterblockentities:1.4.1+mc26.3@jar",
           "name": "BBE",
           "type": "FabricMod",
@@ -659,6 +669,16 @@
             "size": 91389,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/ogcore-fabric-26.3-1.4.0.jar",
             "MD5": "b803942db9712ae2ee8afe33178206a8"
+          }
+        },
+        {
+          "id": "com.ogstorage.loader:ogstorage:1.1.0@jar",
+          "name": "OG Storage",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 68594,
+            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/ogstorage-fabric-26.3-1.1.0.jar",
+            "MD5": "d3182c751cd13c069a6b8cd6a86d58a0"
           }
         },
         {

@@ -662,6 +662,16 @@
           }
         },
         {
+          "id": "net.lopymine.mossylib.entrypoint:mossylib:2.0.0+26.3+fabric@jar",
+          "name": "MossyLib",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 231067,
+            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/MossyLib-2.0.0-26.3-fabric.jar",
+            "MD5": "a6e1353a4578954fd053c7eeac2fcb60"
+          }
+        },
+        {
           "id": "yalter.mousetweaks:mousetweaks:2.31@jar",
           "name": "Mouse Tweaks",
           "type": "FabricMod",

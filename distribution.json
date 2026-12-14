@@ -136,6 +136,16 @@
           }
         },
         {
+          "id": "earth.terrarium.athena.impl:athena:4.8.0@jar",
+          "name": "Athena",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 171387,
+            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/athena-4.8.0.jar",
+            "MD5": "c4e47351151eca1f30b961496846377b"
+          }
+        },
+        {
           "id": "com.backpacksog.loader:backpacksog:1.4.0@jar",
           "name": "Backpacks OG",
           "type": "FabricMod",
@@ -193,6 +203,16 @@
             "size": 229038,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/cape-provider-6.0.0.jar",
             "MD5": "c5f082e466c1cc89ebac52d2c30e1d79"
+          }
+        },
+        {
+          "id": "earth.terrarium:chipped:5.0.0@jar",
+          "name": "Chipped",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 13555477,
+            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/Chipped-9minecraft-Mod-Fabric-26.3.jar",
+            "MD5": "f7960e062617f9cba98ad98f0ff2aaaf"
           }
         },
         {
@@ -419,6 +439,16 @@
           }
         },
         {
+          "id": "com.minecraftdestined:applestat:1.7.5c@jar",
+          "name": "AppleStats",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 138082,
+            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/Fabric26.3-26.4rc1-AppleStats-1.7.5c_projectid-1611326.jar",
+            "MD5": "f2686e5d01785c18fa2e6617e7872bd1"
+          }
+        },
+        {
           "id": "de.keksuccino:fancymenu:3.11.0@jar",
           "name": "FancyMenu",
           "type": "FabricMod",
@@ -456,6 +486,16 @@
             "size": 609574,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar",
             "MD5": "a16f7b8b0f57d3f2fb2fb9d4adab070c"
+          }
+        },
+        {
+          "id": "com.supermartijn642:fusion:1.3.17@jar",
+          "name": "Fusion",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 959076,
+            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/fusion-1.3.17-fabric-mc26.3.jar",
+            "MD5": "e4628b4acd72a57b4443bf736bd9989d"
           }
         },
         {
@@ -792,6 +832,16 @@
           }
         },
         {
+          "id": "com.supermartijn642:rechiseled:1.3.0@jar",
+          "name": "Rechiseled",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 14219588,
+            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/rechiseled-1.3.0-fabric-mc26.3.jar",
+            "MD5": "b3933396bb5f1b0486f6e3151ce19289"
+          }
+        },
+        {
           "id": "generated.fabricmod:reeses-sodium-options:2.2.7-beta.2+mc26.3@jar",
           "name": "Reese's Sodium Options",
           "type": "FabricMod",
@@ -809,6 +859,26 @@
             "size": 51804,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/renice-shot-1.2.1+mc26.3.jar",
             "MD5": "d4f200902b71a17f954743ceaffd5f7a"
+          }
+        },
+        {
+          "id": "com.teamresourceful.resourcefulconfig.web.server:resourcefulconfig:6.0.2@jar",
+          "name": "Resourcefulconfig",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 444092,
+            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/ResourcefulConfig-6.0.2.jar",
+            "MD5": "f9817fe0bf73467af9c00eeaee420550"
+          }
+        },
+        {
+          "id": "com.teamresourceful:resourcefullib:6.0.1@jar",
+          "name": "Resourceful Lib",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 458351,
+            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/ResourcefulLib-6.0.1.jar",
+            "MD5": "d4e76949adf6fe78d54d46ec8bf8b9f2"
           }
         },
         {
@@ -929,6 +999,26 @@
             "size": 85579,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/sortog-fabric-26.3-1.0.4.jar",
             "MD5": "02f64c192763e9ab835a1ba0442c66c4"
+          }
+        },
+        {
+          "id": "com.supermartijn642.configlib:supermartijn642configlib:1.1.8+a@jar",
+          "name": "SuperMartijn642's Config Library",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 206151,
+            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/supermartijn642configlib-1.1.8a-fabric-mc26.3.jar",
+            "MD5": "849e247379278fa8e236ce0c7aff0c50"
+          }
+        },
+        {
+          "id": "com.supermartijn642.core:supermartijn642corelib:1.1.28@jar",
+          "name": "SuperMartijn642's Core Lib",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 717997,
+            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/supermartijn642corelib-1.1.28-fabric-mc26.3.jar",
+            "MD5": "7bbf4cdc0b29ab060a193c3bb43da449"
           }
         },
         {

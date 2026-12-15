@@ -1032,6 +1032,16 @@
           }
         },
         {
+          "id": "com.branders:spawnermod:1.2.9@jar",
+          "name": "Enhanced Mob Spawners",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 111128,
+            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/spawnermod-1.2.9.jar",
+            "MD5": "865c3baeeb99b1f53652ac1beb3f9765"
+          }
+        },
+        {
           "id": "com.supermartijn642.configlib:supermartijn642configlib:1.1.8+a@jar",
           "name": "SuperMartijn642's Config Library",
           "type": "FabricMod",
@@ -1089,6 +1099,16 @@
             "size": 741047,
             "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/travelers_lantern-0.4.22-26.3-fabric.jar",
             "MD5": "dae42bd96b1604d7201f4728aa879a89"
+          }
+        },
+        {
+          "id": "net.nanaky:ultimate_minecarts:26.3@jar",
+          "name": "Ultimate Minecarts",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 283145,
+            "url": "https://raw.githubusercontent.com/REALReczU/FarLandsLauncher/main/servers/FarLandsModpack-26.3/fabricmods/required/ultimate_minecarts-26.3.jar",
+            "MD5": "fe830eee1fc11f3e155d6a8f1fd2b32e"
           }
         },
         {
